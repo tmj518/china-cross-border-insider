@@ -99,6 +99,8 @@ For context on how China structures cross-border logistics and tracking, see [Ch
 
 **What would change my mind.** A second document from China Railway or a Russian rail operator stating the full weekly schedule, the fare structure for other classes, or the service's operating window would refine the picture. A document stating freight capacity on the train would change the assessment of whether the service moves goods. A document stating visa requirements for the border crossing would complete the cost picture for a traveler. Without those documents, the figures here rest on the single China Daily article.
 
+> Also read: [China's logistics plan targets 13.1 percent of GDP by 2030](/blog/china-logistics-cost-gdp-13-1-percent-2030/)
+
 ## For you
 
 - **Importers traveling between Beijing and Irkutsk:** book the hard sleeper at 2,411 yuan one-way if the 55-hour journey fits your schedule; the deluxe soft sleeper at 3,763 yuan is the premium option but the article does not state what the extra 1,352 yuan buys beyond the class difference.

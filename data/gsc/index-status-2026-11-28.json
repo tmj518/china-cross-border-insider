@@ -1,13 +1,19 @@
 {
-  "at": "2026-11-28T01:22:32.426Z",
+  "at": "2026-11-28T23:24:21.276Z",
   "site": "sc-domain:landedmath.com",
   "recentDays": 7,
-  "sampled": 11,
+  "sampled": 12,
   "counts": {
-    "URL is unknown to Google": 8,
+    "URL is unknown to Google": 9,
     "Discovered - currently not indexed": 3
   },
   "rows": [
+    {
+      "url": "https://www.landedmath.com/blog/china-logistics-cost-gdp-13-1-percent-2030/",
+      "state": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "lastCrawl": ""
+    },
     {
       "url": "https://www.landedmath.com/blog/china-lng-carrier-delivery-record-16-months-2026/",
       "state": "URL is unknown to Google",
@@ -64,13 +70,13 @@
     },
     {
       "url": "https://www.landedmath.com/blog/shenzhen-robot-exports-apec-7-5x-growth-first-3q-2026-importer/",
-      "state": "Discovered - currently not indexed",
+      "state": "URL is unknown to Google",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
     {
       "url": "https://www.landedmath.com/blog/china-asean-fta-3-0-december-2026-rules-alignment/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     }

@@ -164,6 +164,8 @@ Output:
 
 The per-tonne figure is constant because the additional tariff is ad valorem. The total exposure scales linearly with shipment size.
 
+For the same question approached from another angle, see [china logistics cost gdp 13 1 percent](/blog/china-logistics-cost-gdp-13-1-percent-2030/).
+
 ## The point
 
 The 55% additional tariff on Brazilian beef is now a fixed part of the landed cost for every shipment cleared on or after 1 October 2026. The arithmetic is simple — 55% of the customs value — but the cash exposure is not. Importers with cargo in transit must decide now whether to absorb the duty, divert the shipment, or renegotiate the contract. Importers planning future purchases must build the additional tariff into their sourcing decision or switch origins. The notice provides no transition period and no exemptions, so the only variable an importer controls is the timing of the customs declaration.

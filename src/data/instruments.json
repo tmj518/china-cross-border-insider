@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27",
+  "generated": "2026-11-28",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -1490,6 +1490,73 @@
       ],
       "articleSlugs": [
         "beijing-irkutsk-train-fares-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "china-federation-of-logistics-and-purchasing",
+      "source": "China Federation of Logistics and Purchasing",
+      "figures": [
+        {
+          "articleSlug": "china-logistics-cost-gdp-13-1-percent-2030",
+          "articleNum": 510,
+          "value": "312.4 trillion yuan",
+          "unit": "total value of national social logistics",
+          "period": "January to October 2026",
+          "source": "China Federation of Logistics and Purchasing",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "articleSlug": "china-logistics-cost-gdp-13-1-percent-2030",
+          "articleNum": 510,
+          "value": "4.8 percent",
+          "unit": "year-on-year growth in total social logistics value",
+          "period": "January to October 2026",
+          "source": "China Federation of Logistics and Purchasing",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "articleSlug": "china-logistics-cost-gdp-13-1-percent-2030",
+          "articleNum": 510,
+          "value": "94.5 yuan",
+          "unit": "operating costs per 100 yuan of revenue at major logistics enterprises",
+          "period": "January to October 2026",
+          "source": "China Federation of Logistics and Purchasing",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "articleSlug": "china-logistics-cost-gdp-13-1-percent-2030",
+          "articleNum": 510,
+          "value": "0.5 yuan",
+          "unit": "fall in operating costs per 100 yuan of revenue",
+          "period": "first three quarters to January-October 2026",
+          "source": "China Federation of Logistics and Purchasing",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "articleSlug": "china-logistics-cost-gdp-13-1-percent-2030",
+          "articleNum": 510,
+          "value": "35 percent",
+          "unit": "year-on-year growth in import logistics value of mechanical and electrical products",
+          "period": "January to October 2026",
+          "source": "China Federation of Logistics and Purchasing",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "articleSlug": "china-logistics-cost-gdp-13-1-percent-2030",
+          "articleNum": 510,
+          "value": "44.4 percent",
+          "unit": "year-on-year growth in import logistics value of high-tech products",
+          "period": "January to October 2026",
+          "source": "China Federation of Logistics and Purchasing",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "articleNums": [
+        510
+      ],
+      "articleSlugs": [
+        "china-logistics-cost-gdp-13-1-percent-2030"
       ],
       "modelOutput": false
     },
@@ -4601,6 +4668,37 @@
       ],
       "articleSlugs": [
         "china-asean-fta-3-0-december-2026-legal-rules-alignment"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "china-federation-of-logistics-and-purchasing-xinhua-logistic",
+      "source": "China Federation of Logistics and Purchasing / Xinhua, logistics network development plan",
+      "figures": [
+        {
+          "articleSlug": "china-logistics-cost-gdp-13-1-percent-2030",
+          "articleNum": 510,
+          "value": "13.1 percent",
+          "unit": "total social logistics costs as a share of GDP",
+          "period": "by 2030",
+          "source": "China Federation of Logistics and Purchasing / Xinhua, logistics network development plan",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "articleSlug": "china-logistics-cost-gdp-13-1-percent-2030",
+          "articleNum": 510,
+          "value": "0.8 percentage points",
+          "unit": "reduction in logistics costs as a share of GDP",
+          "period": "from end-2025 to 2030",
+          "source": "China Federation of Logistics and Purchasing / Xinhua, logistics network development plan",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "articleNums": [
+        510
+      ],
+      "articleSlugs": [
+        "china-logistics-cost-gdp-13-1-percent-2030"
       ],
       "modelOutput": false
     },

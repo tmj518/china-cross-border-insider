@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-11-27T23:21:11.787Z",
+  "lastRun": "2026-11-28T23:21:13.597Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-lng-carrier-delivery-record-16-months-2026",
-  "runs": 67,
-  "published": 52,
+  "lastArticle": "china-logistics-cost-gdp-13-1-percent-2030",
+  "runs": 68,
+  "published": 53,
   "lastUsage": {
-    "calls": 15,
-    "failed": 2,
-    "usd": 0.0347,
-    "promptTokens": 216301,
-    "completionTokens": 16083
+    "calls": 16,
+    "failed": 6,
+    "usd": 0.0538,
+    "promptTokens": 146165,
+    "completionTokens": 13006
   }
 }

@@ -81,6 +81,8 @@ Three consequences, and the third is the one that costs money.
 
 **How to use this.** Put the date in the booking system as a hard boundary, not as a note. The ships that matter are the ones whose port calls land in the first ten days of January.
 
+> Also read: [China's logistics plan targets 13.1 percent of GDP by 2030](/blog/china-logistics-cost-gdp-13-1-percent-2030/)
+
 ## For you
 
 **If you are an importer booking ocean freight.** Ask for the port call date, not the departure date. A booking through [a freight index linked contract](/blog/container-freight-index-publisher-change-2026/) will not show you this boundary; the calendar will.
