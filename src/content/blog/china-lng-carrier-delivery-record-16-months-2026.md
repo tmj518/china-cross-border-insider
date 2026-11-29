@@ -122,6 +122,8 @@ For context on how China's logistics infrastructure affects import costs, see [C
 
 **What would change my mind.** A second document from Hudong-Zhonghua or a classification society stating the standard build time across the order book, the delivery schedule for the 57 vessels, or the names of the charterers behind the 17 new orders would refine the picture. A document stating current LNG charter rates or global fleet utilization would turn the directional cost consequence into a priced one. A document stating the previous delivery record and the shipyard that held it would confirm whether the 16-month build is a step change or an incremental improvement. Without those documents, the figures here rest on the single China Daily article.
 
+> Also read: [China's electronics profits doubled in ten months as AI](/blog/china-industrial-profits-electronics-ai-computing-2026/)
+
 ## For you
 
 - **Charterers seeking LNG tonnage:** treat the 16-month build time as the current floor for lead times; if you need a vessel sooner, ask whether the shipyard can deliver ahead of schedule, as it did with the Petronas vessels at an average of 185 days early.

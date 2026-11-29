@@ -1427,6 +1427,82 @@
       "modelOutput": false
     },
     {
+      "id": "national-bureau-of-statistics-via-china-daily",
+      "source": "National Bureau of Statistics, via China Daily",
+      "figures": [
+        {
+          "articleSlug": "china-industrial-profits-electronics-ai-computing-2026",
+          "articleNum": 511,
+          "value": "16 percent",
+          "unit": "year-on-year growth in industrial profits above designated size",
+          "period": "January-October 2026",
+          "source": "National Bureau of Statistics, via China Daily",
+          "retrieved": "2026-11-29"
+        },
+        {
+          "articleSlug": "china-industrial-profits-electronics-ai-computing-2026",
+          "articleNum": 511,
+          "value": "20.1 percent",
+          "unit": "year-on-year growth in industrial profits",
+          "period": "October 2026 alone",
+          "source": "National Bureau of Statistics, via China Daily",
+          "retrieved": "2026-11-29"
+        },
+        {
+          "articleSlug": "china-industrial-profits-electronics-ai-computing-2026",
+          "articleNum": 511,
+          "value": "100 percent",
+          "unit": "year-on-year growth in electronics sector profits",
+          "period": "January-October 2026",
+          "source": "National Bureau of Statistics, via China Daily",
+          "retrieved": "2026-11-29"
+        },
+        {
+          "articleSlug": "china-industrial-profits-electronics-ai-computing-2026",
+          "articleNum": 511,
+          "value": "410 percent",
+          "unit": "year-on-year growth in computer makers' profits",
+          "period": "January-October 2026",
+          "source": "National Bureau of Statistics, via China Daily",
+          "retrieved": "2026-11-29"
+        },
+        {
+          "articleSlug": "china-industrial-profits-electronics-ai-computing-2026",
+          "articleNum": 511,
+          "value": "670 percent",
+          "unit": "year-on-year growth in optical fibre and optical cable makers' profits",
+          "period": "January-October 2026",
+          "source": "National Bureau of Statistics, via China Daily",
+          "retrieved": "2026-11-29"
+        },
+        {
+          "articleSlug": "china-industrial-profits-electronics-ai-computing-2026",
+          "articleNum": 511,
+          "value": "50.9 percent",
+          "unit": "year-on-year growth in high-tech manufacturing profits",
+          "period": "January-October 2026",
+          "source": "National Bureau of Statistics, via China Daily",
+          "retrieved": "2026-11-29"
+        },
+        {
+          "articleSlug": "china-industrial-profits-electronics-ai-computing-2026",
+          "articleNum": 511,
+          "value": "5.69 percent",
+          "unit": "profit margin on operating revenue",
+          "period": "January-October 2026",
+          "source": "National Bureau of Statistics, via China Daily",
+          "retrieved": "2026-11-29"
+        }
+      ],
+      "articleNums": [
+        511
+      ],
+      "articleSlugs": [
+        "china-industrial-profits-electronics-ai-computing-2026"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "china-daily-article-on-beijing-irkutsk-train-service",
       "source": "China Daily article on Beijing-Irkutsk train service",
       "figures": [

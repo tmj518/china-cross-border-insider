@@ -1,0 +1,151 @@
+{
+  "at": "2026-11-29T23:21:11.789Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "68 previous run(s), last 2026-11-28T23:21:13.597Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "9 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed china-industrial-profits-electronics-ai-computing-2026, 7 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "7 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-industrial-profits-electronics-ai-computing-2026.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "APPROVED: L5 5 issue(s), 5 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "5 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/china-industrial-profits-electronics-ai-computing-2026.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
+    }
+  ],
+  "verdict": "PUBLISHED-DEGRADED",
+  "reasons": [
+    "reviewer: 5 objection(s), advisory - published anyway"
+  ],
+  "article": "china-industrial-profits-electronics-ai-computing-2026",
+  "commit": null,
+  "usage": {
+    "calls": 16,
+    "failed": 6,
+    "usd": 0.0518,
+    "promptTokens": 141615,
+    "completionTokens": 12345
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 3,
+    "sourcing": 0,
+    "trade-policy": 4,
+    "supply-chain": 2,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 901 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3581 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1059 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4216 characters but no document structure, trying the next one",
+    "  spent   : ~0.0173  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : us-section-301-proposed-40-percent-chinese-goods-2026",
+    "  keyword : US Section 301 proposed tariff 40 percent Chinese goods 2026",
+    "  duplicate check: score 8 against eu-steel-safeguard-quota-2026-chinese-hrc-cost",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1037 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3956 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1084 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4092 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1130 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4377 characters but no document structure, trying the next one",
+    "  spent   : ~0.0351  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : china-industrial-profits-electronics-ai-computing-2026",
+    "  keyword : China industrial profits electronics AI computing 2026",
+    "  duplicate check: score 0",
+    "  slug    : china-industrial-profits-electronics-ai-computing-2026",
+    "  keyword : China industrial profits electronics AI computing 2026",
+    "  category: supply-chain",
+    "  figures : 7",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0351",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "reviewAdvisory": [
+    "The draft asserts a specific industry quoting and booking calendar as if it were established fact, but no supplied figure or document contains that timing, so it is invented experience.",
+    "The 5.7-point acceleration is stated as fact but no September growth figure is in the figure records, so the acceleration cannot be derived from the supplied numbers.",
+    "The draft never computes the non-electronics growth rate, and the supplied figures do not contain the revenue weights needed to derive it, so the 'far slower' claim is unsupported.",
+    "The source document states no capacity utilisation or allocation behaviour, so presenting allocation as an observed fact contradicts the article's own admission that capacity is unmeasured.",
+    "The draft invents a prior-year lead-time quote that no supplied figure or document contains."
+  ],
+  "seconds": 140
+}

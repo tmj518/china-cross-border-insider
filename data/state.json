@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-11-28T23:21:13.597Z",
+  "lastRun": "2026-11-29T23:21:11.789Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-logistics-cost-gdp-13-1-percent-2030",
-  "runs": 68,
-  "published": 53,
+  "lastArticle": "china-industrial-profits-electronics-ai-computing-2026",
+  "runs": 69,
+  "published": 54,
   "lastUsage": {
     "calls": 16,
     "failed": 6,
-    "usd": 0.0538,
-    "promptTokens": 146165,
-    "completionTokens": 13006
+    "usd": 0.0518,
+    "promptTokens": 141615,
+    "completionTokens": 12345
   }
 }

@@ -51,6 +51,8 @@ If a recruiter or adviser cites an industrial profit headline to justify a fee o
 This is not legal, tax or immigration advice. It does not tell you whether to relocate or what your application will cost.
 For anything binding on your status or your money, consult a qualified professional or the authority that issues the document you need.
 
+For the same question approached from another angle, see [china industrial profits electronics ai computing](/blog/china-industrial-profits-electronics-ai-computing-2026/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-11-29; confirm the current rule with the authority named in each source above before you rely on a deadline.

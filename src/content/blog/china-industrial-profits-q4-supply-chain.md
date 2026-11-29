@@ -214,6 +214,8 @@ China's industrial profit rose 15.7 per cent over eight months and the receivabl
 
 The industry spread decides which supplier you are facing. Electronics profit grew by more than double while ferrous metal smelting fell 62.4 per cent, in the same eight months, in the same country. And the monthly rate at 4.2 per cent against a cumulative 15.7 per cent says the pace is not what the headline implies, which matters most for anyone budgeting 2027 from a number published in September.
 
+For the same question approached from another angle, see [china industrial profits electronics ai computing](/blog/china-industrial-profits-electronics-ai-computing-2026/).
+
 ## FAQ
 
 ### What do China's industrial profit figures actually measure?
