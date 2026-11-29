@@ -595,7 +595,11 @@
       "why": "",
       "directionMix": {
         "within-china": 13
-      }
+      },
+      "produced": "published",
+      "producedAt": "2026-11-29",
+      "slug": "china-export-license-and-ecommerce-regulation-procedure",
+      "publishedOn": "2026-11-29"
     },
     {
       "moment": "policy",

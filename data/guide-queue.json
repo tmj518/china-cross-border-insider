@@ -3949,7 +3949,7 @@
       "unit": "one application",
       "title": "New growth drivers fuel China's industrial profit gains",
       "query": "New growth drivers fuel China's industrial profit gains",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"New growth drivers fuel China's industrial profit gains\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -3977,7 +3977,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-11-29"
     },
     {
       "slug": "high-speed-rails-in-china-s-yangtze-river-delta-top-8-500-km-as-three-",

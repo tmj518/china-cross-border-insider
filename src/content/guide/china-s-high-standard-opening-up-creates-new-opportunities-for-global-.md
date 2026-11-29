@@ -53,6 +53,8 @@ Ask what happens to fees if the application is refused or withdrawn. Get the ans
 Do not resign, ship belongings or sign a long lease until you hold a written confirmation that your application is accepted for processing.
 Keep copies of every submission and every reply. If a rule changes while your application is open, ask the deciding office whether it applies to you.
 
+For the same question approached from another angle, see [china services trade plan   importer export opportunities](/blog/china-services-trade-plan-2026-2030-importer-export-opportunities/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-11-29; confirm the current rule with the authority named in each source above before you rely on a deadline.
