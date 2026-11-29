@@ -3909,7 +3909,7 @@
       "unit": "one application",
       "title": "China's high-standard opening up creates new opportunities for global cooperation",
       "query": "China's high-standard opening up creates new opportunities for global cooperation",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"China's high-standard opening up creates new opportunities for global cooperation\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -3937,7 +3937,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-11-29"
     },
     {
       "slug": "new-growth-drivers-fuel-china-s-industrial-profit-gains",
@@ -4094,7 +4095,85 @@
         "pageImpressions": 0,
         "pagePosition": null
       }
+    },
+    {
+      "slug": "intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Intended deals top 175 bln yuan at China Hi-Tech Fair",
+      "query": "Intended deals top 175 bln yuan at China Hi-Tech Fair",
+      "status": "queued",
+      "evidence": "demand matrix: \"Intended deals top 175 bln yuan at China Hi-Tech Fair\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Intended",
+        "deals",
+        "yuan",
+        "China",
+        "Hi-Tech"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew",
+      "query": "Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew",
+      "status": "queued",
+      "evidence": "demand matrix: \"Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Pakistani",
+        "holds",
+        "space-ground",
+        "call",
+        "with"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
     }
   ],
-  "updatedAt": "2026-11-28T07:20:29.565Z"
+  "updatedAt": "2026-11-29T07:20:24.515Z"
 }

@@ -1,27 +1,27 @@
 {
-  "at": "2026-11-28T07:20:44.267Z",
+  "at": "2026-11-29T07:20:43.044Z",
   "streaks": {
     "fallback": {
       "verdict": "PUBLISHED",
-      "count": 6,
-      "at": "2026-11-28T01:21:22.228Z"
+      "count": 5,
+      "at": "2026-11-29T01:21:21.572Z"
     },
     "c": {
       "verdict": "PUBLISHED",
-      "count": 3,
-      "at": "2026-11-28T07:20:44.228Z"
+      "count": 4,
+      "at": "2026-11-29T07:20:42.987Z"
     },
     "script": {
       "verdict": "PUBLISHED-DEGRADED",
       "count": 1,
-      "at": "2026-11-27T23:21:11.787Z"
+      "at": "2026-11-28T23:21:13.597Z"
     }
   },
   "lastRun": {
-    "at": "2026-11-28T07:20:44.228Z",
+    "at": "2026-11-29T07:20:42.987Z",
     "route": "c",
     "verdict": "PUBLISHED",
-    "article": "china-launches-shenzhou-24-spaceship-opening-tiangong-space-station-to"
+    "article": "china-s-high-standard-opening-up-creates-new-opportunities-for-global-"
   },
   "metrics": {
     "files": 1,
@@ -42,8 +42,8 @@
     ]
   },
   "warnings": [
-    "fallback has ended PUBLISHED 6 runs in a row.",
-    "c has ended PUBLISHED 3 runs in a row.",
+    "fallback has ended PUBLISHED 5 runs in a row.",
+    "c has ended PUBLISHED 4 runs in a row.",
     "The last run had 212 failures no fallback recovered ({\"no provider key present\":205,\"HTTP 401\":6,\"network timeout\":1}). Recovered failures are a fact about the route; unrecovered ones are a fault in the run."
   ]
 }
