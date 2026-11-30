@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T01:24:48.575Z",
+  "at": "2026-11-30T23:26:15.847Z",
   "date": "2026-11-30",
   "persona": "bri",
   "moment": "buy",
@@ -11,9 +11,9 @@
     "import from china to bangladesh"
   ],
   "status": "ok",
-  "okCalls": 5,
-  "failCalls": 5,
-  "total": 42,
+  "okCalls": 10,
+  "failCalls": 0,
+  "total": 136,
   "rows": [
     {
       "query": "import from china to india custom duty",
@@ -63,7 +63,8 @@
     {
       "query": "import duty from china to india calculator",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "import from china to india duty"
@@ -106,9 +107,166 @@
       ]
     },
     {
+      "query": "import duty from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty",
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "import duty on machinery from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import duty on furniture from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import duty on toys from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import duty rates from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import duty on steel from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import duty on machines from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "custom duty from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import charges from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import goods from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "importing from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import duty from china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty",
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "machine import duty from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "duty from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
+      "query": "import duty on chinese products in india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty",
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "import duty from us to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to india duty"
+      ]
+    },
+    {
       "query": "import from china to nigeria",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "import from china to nigeria"
@@ -126,7 +284,8 @@
     {
       "query": "import cars from china to nigeria",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "import from china to nigeria"
@@ -196,6 +355,195 @@
       ]
     },
     {
+      "query": "how to import goods from china to nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "how to import from china to nigeria tutorial",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "what does nigeria import",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "fare to nigeria from china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "ship from china to nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "nigeria imports and exports",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "import and export license in nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "nigeria to china flight",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "cheap ticket nigeria to china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "major imports of nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "nigeria major imports and exports",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "shipping from china to nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "shipping companies from china to nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "free shipping from china to nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "cost of flight from nigeria to china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "importing companies in nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "china currency to nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "importing food from nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "import procedures in nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "import permit in nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
+      "query": "what are nigeria's main imports",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to nigeria"
+      ]
+    },
+    {
       "query": "china to pakistan import duty",
       "engines": [
         "google"
@@ -208,6 +556,132 @@
       "query": "china import duty rates",
       "engines": [
         "google"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "import duty from pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "how import duty works in pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "car import duty pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "import duty on vehicles in pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "import duty on cars in pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "pakistan import duty calculator",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "import from china to pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "current import duty for china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "import duty from pakistan to uk",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "regulatory duty on imports in pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "custom duty import from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "import duty on goods from china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "import duty on machinery from china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china import duty pakistan"
+      ]
+    },
+    {
+      "query": "custom duty in pakistan",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "china import duty pakistan"
@@ -234,7 +708,8 @@
     {
       "query": "import duty from china to malaysia",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "import from china to malaysia"
@@ -279,7 +754,8 @@
     {
       "query": "form e import from china to malaysia",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "import from china to malaysia"
@@ -304,9 +780,208 @@
       ]
     },
     {
+      "query": "import tax from china to malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "what malaysia import from china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "china import to malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "shipping china to malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "china passport to malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "import fees from malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "news malaysia to china trade",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "malaysian passport to china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "us imports from malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "major imports of malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "shipment from china to malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "shipping cost from china to malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "shipping from china to malaysia by sea",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "travel to china from malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "malaysia passport travel to china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "ship from china to malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "import and export malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "china to malaysia shipping time",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "how to apply import license in malaysia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "import export in malay",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "malaysia export import data",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
+      "query": "malaysia imports and exports",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to malaysia"
+      ]
+    },
+    {
       "query": "import from china to bangladesh",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "import from china to bangladesh"
@@ -388,6 +1063,186 @@
       "query": "best website to import from china to bangladesh",
       "engines": [
         "google"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "import products from china to bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "china bangladesh import hub",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "import from india to bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "china to bangladesh shipping",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "imports from bangladesh to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "bangladesh import by country",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "import and export of bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "china product importer in bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "china to bangladesh shipping agent",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "import company in bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "india export to bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "china to bangladesh cargo service",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "china to bd shipping",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "import registration certificate bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "export import business in bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "export import bank of bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "bangladesh to china flight",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "export item from bangladesh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "bangladesh key imports and exports",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "import from china to bangladesh"
+      ]
+    },
+    {
+      "query": "bangladesh export import co. ltd",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "import from china to bangladesh"

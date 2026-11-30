@@ -168,6 +168,8 @@ No conversion rate from intended deals to actual imports is published.
 No distribution of deals across exhibitors is published.
 ```
 
+For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan november](/blog/china-91-day-discount-treasury-600-billion-yuan-november-2026/).
+
 ## The point
 
 The ninth CIIE closed with a record $85.45 billion in intended deals, up 2.3 percent from the previous edition, with 4,142 overseas exhibitors and 480-plus product debuts. The figure is the strongest available signal that Chinese buyers remain active and willing to commit to foreign goods. It is not a contract, and the conversion rate is unknown, but the direction is clear: the world's largest import market is still buying. For an importer, the question is not whether the demand exists, but whether your product is in the room when the deals are signed.

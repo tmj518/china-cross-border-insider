@@ -158,6 +158,8 @@ cargo_tonnes_3 = 10
 saving_per_tonne_3 = saving_per_truck_3 / cargo_tonnes_3  # 6.30
 ```
 
+For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan november](/blog/china-91-day-discount-treasury-600-billion-yuan-november-2026/).
+
 ## The point
 
 The NDRC cut gasoline by 645 yuan per tonne and diesel by 625 yuan per tonne from 24:00 on November 12, 2026. The cut lowers the cost of moving goods inside China, which reduces the inland transport component of landed cost for importers. The saving is modest per tonne of cargo, but it applies to every road shipment and it is already in effect. Importers who arrange their own transport should recalculate budgets and ask carriers for revised quotes. Importers with fuel surcharge formulas in their contracts should request the downward adjustment. The next NDRC adjustment in the following 10-working-day cycle determines how long this price level lasts.

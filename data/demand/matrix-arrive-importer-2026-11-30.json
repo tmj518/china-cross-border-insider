@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T01:24:00.710Z",
+  "at": "2026-11-30T23:25:27.968Z",
   "date": "2026-11-30",
   "persona": "importer",
   "moment": "arrive",
@@ -10,9 +10,9 @@
     "china supplier visit visa"
   ],
   "status": "ok",
-  "okCalls": 4,
-  "failCalls": 4,
-  "total": 16,
+  "okCalls": 8,
+  "failCalls": 0,
+  "total": 43,
   "rows": [
     {
       "query": "china sourcing trip",
@@ -31,6 +31,15 @@
       "seeds": [
         "china sourcing trip",
         "visit china factory"
+      ]
+    },
+    {
+      "query": "china sourcing trading",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china sourcing trip"
       ]
     },
     {
@@ -70,9 +79,28 @@
       ]
     },
     {
+      "query": "china factory visit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "visit china factory"
+      ]
+    },
+    {
+      "query": "can we visit huawei factory in shenzhen china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "visit china factory"
+      ]
+    },
+    {
       "query": "china trade fair 2026",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china trade fair"
@@ -81,7 +109,8 @@
     {
       "query": "china trade fair",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china trade fair"
@@ -99,7 +128,8 @@
     {
       "query": "china trade fair 2026 dates",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china trade fair"
@@ -126,7 +156,8 @@
     {
       "query": "china trade fair 2026 schedule",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china trade fair"
@@ -144,7 +175,8 @@
     {
       "query": "china trade fair guangzhou",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china trade fair"
@@ -157,6 +189,222 @@
       ],
       "seeds": [
         "china trade fair"
+      ]
+    },
+    {
+      "query": "china trade fair 2025",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china trade fair"
+      ]
+    },
+    {
+      "query": "china trade fair 2025 dates",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china trade fair"
+      ]
+    },
+    {
+      "query": "china trade fair uae",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china trade fair"
+      ]
+    },
+    {
+      "query": "china trade fair sydney",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china trade fair"
+      ]
+    },
+    {
+      "query": "china visa type of business visit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "china visit visa application",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "visa for china service",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "travel to china visa information",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "visa for china visit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "china visa application services",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "china visitor visa application form",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "chinese tourist visa service",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "travel agency for china visa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "china tourist visa application",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "visa for visiting china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "visa application service center china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "china visas and travel",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "chinese visitor visa application",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "china visa business visit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "visitor visa to china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "china travel service visa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "china visa service centre",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "tourist visas for china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
+      ]
+    },
+    {
+      "query": "china visa official site",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china supplier visit visa"
       ]
     }
   ],

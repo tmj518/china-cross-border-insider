@@ -168,6 +168,8 @@ Not computed here:
   per-container saving  -> needs fuel share of quote, not published
 ```
 
+For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan november](/blog/china-91-day-discount-treasury-600-billion-yuan-november-2026/).
+
 ## The point
 
 The cut is real and it is per tonne, which means it lands on the fuel line inside every inland leg and every indexed factory surcharge. The importer who restates quotes against the November 12 ceiling captures it. The importer who leaves the old quote in place pays the old number and hands the difference to the carrier or the factory. Ask for the consumption ratio, apply 625 to diesel and 645 to gasoline, and put the restatement date in writing.

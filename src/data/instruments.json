@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -1970,6 +1970,73 @@
       ],
       "articleSlugs": [
         "macao-2027-policy-address-tourism-incentives-hengqin"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "ministry-of-finance-notice-2026-251",
+      "source": "Ministry of Finance, Notice 财办债〔2026〕251号",
+      "figures": [
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-november-2026",
+          "articleNum": 512,
+          "value": "600亿元",
+          "unit": "yuan (competitive tender face value total)",
+          "period": "auction 24 November 2026",
+          "source": "Ministry of Finance, Notice 财办债〔2026〕251号",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-november-2026",
+          "articleNum": 512,
+          "value": "2026年11月25日",
+          "unit": "date (interest start / issue date)",
+          "period": "25 November 2026",
+          "source": "Ministry of Finance, Notice 财办债〔2026〕251号",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-november-2026",
+          "articleNum": 512,
+          "value": "2027年2月24日",
+          "unit": "date (maturity / repayment at face value)",
+          "period": "24 February 2027",
+          "source": "Ministry of Finance, Notice 财办债〔2026〕251号",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-november-2026",
+          "articleNum": 512,
+          "value": "0.002元",
+          "unit": "yuan (bid price increment)",
+          "period": "auction 24 November 2026",
+          "source": "Ministry of Finance, Notice 财办债〔2026〕251号",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-november-2026",
+          "articleNum": 512,
+          "value": "2026年11月24日上午10:35至11:35",
+          "unit": "time window (competitive tender)",
+          "period": "24 November 2026",
+          "source": "Ministry of Finance, Notice 财办债〔2026〕251号",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-november-2026",
+          "articleNum": 512,
+          "value": "11月27日",
+          "unit": "date (listing / trading start)",
+          "period": "27 November 2026",
+          "source": "Ministry of Finance, Notice 财办债〔2026〕251号",
+          "retrieved": "2026-11-30"
+        }
+      ],
+      "articleNums": [
+        512
+      ],
+      "articleSlugs": [
+        "china-91-day-discount-treasury-600-billion-yuan-november-2026"
       ],
       "modelOutput": false
     },

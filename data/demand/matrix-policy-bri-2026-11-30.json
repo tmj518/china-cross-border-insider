@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T01:25:34.187Z",
+  "at": "2026-11-30T23:27:01.430Z",
   "date": "2026-11-30",
   "persona": "bri",
   "moment": "policy",
@@ -10,9 +10,9 @@
     "china duty free treatment africa"
   ],
   "status": "ok",
-  "okCalls": 4,
-  "failCalls": 4,
-  "total": 20,
+  "okCalls": 8,
+  "failCalls": 0,
+  "total": 62,
   "rows": [
     {
       "query": "china removes tariffs for african countries",
@@ -54,6 +54,78 @@
       "query": "tariff rates for china",
       "engines": [
         "google"
+      ],
+      "seeds": [
+        "china tariff for africa countries"
+      ]
+    },
+    {
+      "query": "china africa zero tariff",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china tariff for africa countries"
+      ]
+    },
+    {
+      "query": "china tariffs by country",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china tariff for africa countries"
+      ]
+    },
+    {
+      "query": "current tariff for china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china tariff for africa countries"
+      ]
+    },
+    {
+      "query": "tariff on china currently",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china tariff for africa countries"
+      ]
+    },
+    {
+      "query": "tariff percentage from china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china tariff for africa countries"
+      ]
+    },
+    {
+      "query": "what tariffs apply to china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china tariff for africa countries"
+      ]
+    },
+    {
+      "query": "what are the china tariffs",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china tariff for africa countries"
+      ]
+    },
+    {
+      "query": "tariffs imposed on china",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "china tariff for africa countries"
@@ -141,6 +213,114 @@
       ]
     },
     {
+      "query": "export policy of india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "india national export policy",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "china export to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "india china export import",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "india trade export policy",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "what does india export to china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "import duty from china to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "india export to china products list",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "china import to india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "export import policy of india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "new import export policy of india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
+      "query": "indian export to china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china export policy india"
+      ]
+    },
+    {
       "query": "africa china trade agreement",
       "engines": [
         "google"
@@ -177,7 +357,7 @@
       ]
     },
     {
-      "query": "south africa china trade deal",
+      "query": "south africa china free trade agreement",
       "engines": [
         "google"
       ],
@@ -186,12 +366,210 @@
       ]
     },
     {
-      "query": "south africa china free trade agreement",
+      "query": "china and africa trade",
       "engines": [
-        "google"
+        "bing"
       ],
       "seeds": [
         "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china trade with africa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "trade agreement with china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china free trade agreement",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china south africa trade deal",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china south africa trade",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "trade agreements in africa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china australia free trade agreement",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china trade agreement news",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "africa free trade agreement",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china africa economic partnership agreement",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "african free trade agreement",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "south africa and china trade agreement",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china africa trade news",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china and australia trade agreement",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "australia and china free trade agreement",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "africa china trade agreement"
+      ]
+    },
+    {
+      "query": "china duty free international",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china duty free treatment africa"
+      ]
+    },
+    {
+      "query": "china duty free international limited",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china duty free treatment africa"
+      ]
+    },
+    {
+      "query": "china duty free group",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china duty free treatment africa"
+      ]
+    },
+    {
+      "query": "cdf china duty free",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china duty free treatment africa"
+      ]
+    },
+    {
+      "query": "what is duty free treatment",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china duty free treatment africa"
+      ]
+    },
+    {
+      "query": "china duty free hk",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china duty free treatment africa"
+      ]
+    },
+    {
+      "query": "china duty free allowance",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china duty free treatment africa"
       ]
     }
   ],

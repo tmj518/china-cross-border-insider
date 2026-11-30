@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T01:26:26.674Z",
+  "at": "2026-11-30T23:27:53.974Z",
   "date": "2026-11-30",
   "persona": "expat",
   "moment": "buy",
@@ -10,9 +10,9 @@
     "car insurance china foreigner"
   ],
   "status": "ok",
-  "okCalls": 4,
-  "failCalls": 4,
-  "total": 20,
+  "okCalls": 8,
+  "failCalls": 0,
+  "total": 81,
   "rows": [
     {
       "query": "foreigner buy car in china",
@@ -45,6 +45,123 @@
       "query": "can foreigners invest in china",
       "engines": [
         "google"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "can foreigners buy a car in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "can a foreigner buy a car in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "buy a car in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "buying a car in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "buying a chinese car",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "buy a car from china online",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "used car in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "where to buy china cars",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "can you buy chinese cars in america",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "should i buy a chinese car",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "can an american buy a chinese car",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "selling a used chinese car",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy car in china foreigner"
+      ]
+    },
+    {
+      "query": "car rental for foreigners in china",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "buy car in china foreigner"
@@ -90,10 +207,12 @@
     {
       "query": "can foreigners buy property in china",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
-        "buy apartment in china foreigner"
+        "buy apartment in china foreigner",
+        "buy property in china"
       ]
     },
     {
@@ -115,12 +234,176 @@
       ]
     },
     {
+      "query": "can a foreigner buy an apartment in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "home buying in china for foreigners",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "can foreigners own property in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "apartment for rent in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "how much is an apartment in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "can americans buy property in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "apartments in china for rent",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "cheap apartments in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "apartment in china that holds 30000 people",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "buying a home in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "china apartments for sale",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
       "query": "buy property in china",
       "engines": [
+        "bing",
         "google"
       ],
       "seeds": [
+        "buy apartment in china foreigner",
         "buy property in china"
+      ]
+    },
+    {
+      "query": "apartment buildings in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "china buying property in usa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "buying property in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "japanese apartments for foreigners",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "foreigner buying property in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "buy a house in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
+      ]
+    },
+    {
+      "query": "foreign investment in real estate in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy apartment in china foreigner"
       ]
     },
     {
@@ -193,6 +476,276 @@
       ],
       "seeds": [
         "buy property in china"
+      ]
+    },
+    {
+      "query": "buy property in chicago",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy property in china"
+      ]
+    },
+    {
+      "query": "buy property in chennai",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy property in china"
+      ]
+    },
+    {
+      "query": "buy property in chandigarh",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy property in china"
+      ]
+    },
+    {
+      "query": "can singaporean buy property in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy property in china"
+      ]
+    },
+    {
+      "query": "can american buy property in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy property in china"
+      ]
+    },
+    {
+      "query": "can you buy property in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy property in china"
+      ]
+    },
+    {
+      "query": "can us citizens buy property in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy property in china"
+      ]
+    },
+    {
+      "query": "can i buy property in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "buy property in china"
+      ]
+    },
+    {
+      "query": "car insurance companies in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "auto insurance foreign car",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "auto insurance people's republic of china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "us car insurance for foreigners",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "top car insurance in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "us car insurance for foreign cars",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "does china have insurance",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "us car insurance for foreign license holders",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "travel insurance for china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "foreign driver car insurance",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "car insurance open to foreign license holders",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "insurance policy in chinese",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "insurance card in chinese",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "medical insurance in china for foreigners",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "health insurance in china for foreigners",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "china social insurance for foreigners",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "foreign car insurance uk",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "car insurance in japan for foreigners",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "travel insurance for chinese citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "insurance coverage in chinese",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "travel insurance in chinese",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
+      ]
+    },
+    {
+      "query": "insurance agent in chinese",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "car insurance china foreigner"
       ]
     }
   ],

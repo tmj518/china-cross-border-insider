@@ -1,0 +1,150 @@
+{
+  "at": "2026-11-30T23:21:16.658Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "69 previous run(s), last 2026-11-29T23:21:11.789Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "0 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed china-91-day-discount-treasury-600-billion-yuan-november-2026, 7 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "7 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-91-day-discount-treasury-600-billion-yuan-november-2026.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "APPROVED: L5 4 issue(s), 4 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "4 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/china-91-day-discount-treasury-600-billion-yuan-november-2026.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
+    }
+  ],
+  "verdict": "PUBLISHED-DEGRADED",
+  "reasons": [
+    "reviewer: 4 objection(s), advisory - published anyway"
+  ],
+  "article": "china-91-day-discount-treasury-600-billion-yuan-november-2026",
+  "commit": null,
+  "usage": {
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0353,
+    "promptTokens": 91830,
+    "completionTokens": 9509
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 0,
+    "sourcing": 0,
+    "trade-policy": 0,
+    "supply-chain": 0,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  ok    nea-article                 10994B  article archived",
+    "  ok    ccpit-article                6618B  article archived",
+    "  ok    ccpit-article                6331B  article archived",
+    "  ok    ccpit-article                6224B  article archived",
+    "  ok    mof-notices-article         17530B  article archived",
+    "  ok    mof-notices-article         21842B  article archived",
+    "  ok    mof-notices-article         16498B  article archived",
+    "  ok    gov-en-policies-article     15110B  article archived",
+    "  ok    gov-en-policies-article     17445B  article archived",
+    "  ok    gov-en-policies-article     17107B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-11-30",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 1245 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3612 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1194 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3437 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1256 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3603 characters but no document structure, trying the next one",
+    "  spent   : ~0.0190  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : china-91-day-discount-treasury-600-billion-yuan-november-2026",
+    "  keyword : China 91-day discount treasury bill 600 billion yuan November 2026",
+    "  duplicate check: score 0",
+    "  slug    : china-91-day-discount-treasury-600-billion-yuan-november-2026",
+    "  keyword : China 91-day discount treasury bill 600 billion yuan November 2026",
+    "  category: trade-policy",
+    "  figures : 7",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0190",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "reviewAdvisory": [
+    "The draft asserts a market-wide superlative ('shortest dated sovereign instrument in the market') that no supplied figure or notice supports, and it is not marked as inference.",
+    "The notice contains no cash-flow or liquidity data, so the claim that these periods 'pull cash out of corporate accounts' is an unsupported assertion presented as fact rather than flagged inference.",
+    "The draft converts the 600 billion yuan face value into a liquidity judgement the notice does not contain; size alone does not establish secondary-market liquidity.",
+    "The draft describes syndicate bidding and next-day settlement as established process, but the supplied figures carry only the auction window and interest-start date, not a settlement or syndicate rule."
+  ],
+  "seconds": 96
+}

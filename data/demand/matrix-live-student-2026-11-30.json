@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T01:26:01.585Z",
+  "at": "2026-11-30T23:27:28.901Z",
   "date": "2026-11-30",
   "persona": "student",
   "moment": "live",
@@ -10,9 +10,9 @@
     "china student health insurance"
   ],
   "status": "ok",
-  "okCalls": 4,
-  "failCalls": 4,
-  "total": 27,
+  "okCalls": 8,
+  "failCalls": 0,
+  "total": 89,
   "rows": [
     {
       "query": "cost of living in china for students",
@@ -54,6 +54,150 @@
       "query": "living cost in beijing for student",
       "engines": [
         "google"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "cost of living in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "cost of living in china per year",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "whats the cost of living in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "average cost of living in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "cost of living in china per month",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "average cost of college in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "cost of college in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "cost to live in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "cost of living in china vs usa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "how much does college cost in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "how much does china spend on education",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "chinese cost of living",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "student cost of living",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "average student cost of living",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "cost of living students",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "cost of living china student"
+      ]
+    },
+    {
+      "query": "average student living costs",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "cost of living china student"
@@ -108,6 +252,141 @@
       "query": "international student accommodation in china",
       "engines": [
         "google"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation cheap",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation chichester",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation canary wharf",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in potchefstroom",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in auckland park",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in stellenbosch",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in pretoria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in cape town",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in london",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in berlin",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in braamfontein",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in durban",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in exeter",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in johannesburg",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "student accommodation china"
+      ]
+    },
+    {
+      "query": "student accommodation in bloemfontein",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "student accommodation china"
@@ -195,6 +474,96 @@
       ]
     },
     {
+      "query": "part time job in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
+      "query": "part time in chinese",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
+      "query": "chinese teacher online part time job",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
+      "query": "part time working in china 28 hours",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
+      "query": "part time job student",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
+      "query": "japan part time jobs for students",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
+      "query": "part time job for students singapore",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
+      "query": "student part time jobs singapore",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
+      "query": "chinese tutor part time",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
+      "query": "singapore part time jobs for students",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "part time job china student"
+      ]
+    },
+    {
       "query": "china student health insurance",
       "engines": [
         "google"
@@ -252,6 +621,195 @@
       "query": "does china have health insurance",
       "engines": [
         "google"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "china student insurance",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "international student health insurance",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "health insurance in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "china health insurance system",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "international student health insurance usa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "health insurance for international students",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "health insurance in chinese",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "student health insurance usa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "best health insurance for chinese citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "student health insurance australia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "student health insurance texas",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "cigna international student health insurance",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "health insurance for student",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "cheap student health insurance",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "uk student health insurance",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "student health insurance cost",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "international students insurance us health",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "international student health insurance canada",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "student health insurance price",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "health insurance for canadian student in usa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china student health insurance"
+      ]
+    },
+    {
+      "query": "asisa student health insurance",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "china student health insurance"

@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T01:24:57.698Z",
+  "at": "2026-11-30T23:26:24.969Z",
   "date": "2026-11-30",
   "persona": "bri",
   "moment": "arrive",
@@ -10,14 +10,15 @@
     "china invitation letter business visa"
   ],
   "status": "ok",
-  "okCalls": 4,
-  "failCalls": 4,
-  "total": 38,
+  "okCalls": 8,
+  "failCalls": 0,
+  "total": 88,
   "rows": [
     {
       "query": "china business visa india",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china business visa india"
@@ -44,7 +45,8 @@
     {
       "query": "china business visa for indian fees",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china business visa india"
@@ -105,6 +107,105 @@
       ]
     },
     {
+      "query": "china business visa for indians",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "china business visa for indians cost",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "china business visa requirements for indian",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "china business visa for indians requirements",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "china business visa documents for indian",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "indian business visa for chinese citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "china visa in india",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "chinese business visa for indians",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "india business visa process for chinese",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "china business visa mumbai",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
+      "query": "china business visa application mumbai",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa india"
+      ]
+    },
+    {
       "query": "china visa for nigerian citizens",
       "engines": [
         "google"
@@ -125,7 +226,8 @@
     {
       "query": "china visa requirements for nigerian citizens",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china visa for nigerian citizens"
@@ -177,6 +279,141 @@
       ]
     },
     {
+      "query": "china visa application in nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "china visa fee for nigerians",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "china online visa application in nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "china business visa from nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "visa requirements for nigerian citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "nigerian visa for us citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "visa free for nigerian citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "visa requirements for nigeria citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "nigerian embassy in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "visa requirements for nigerians",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "chinese visa application for nigerians",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "chinese visa application in nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "china visa application form in nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "china visa application lagos nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
+      "query": "china embassy in nigeria",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa for nigerian citizens"
+      ]
+    },
+    {
       "query": "china business visa pakistan",
       "engines": [
         "google"
@@ -188,7 +425,8 @@
     {
       "query": "china business visa for pakistani",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china business visa pakistan"
@@ -267,9 +505,145 @@
       ]
     },
     {
+      "query": "china business visa from pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "china visa from pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "china visa form pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "china visa application from pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "china visa for pakistani citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "how to apply china visa from pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "china work visa for pakistani",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "visit visa for china from pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "china tourist visa for pakistani",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "china visit visa for pakistani",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "chinese visa for pakistani",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "business visa for pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "china visa for pakistani",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "chinese visa from pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
+      "query": "china visa for pakistani citizens from dubai",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china business visa pakistan"
+      ]
+    },
+    {
       "query": "china invitation letter for business visa pdf",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china invitation letter business visa"
@@ -278,7 +652,8 @@
     {
       "query": "china invitation letter for business visa",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china invitation letter business visa"
@@ -296,7 +671,8 @@
     {
       "query": "china business visa invitation letter sample",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china invitation letter business visa"
@@ -351,6 +727,87 @@
       "query": "how to get a business visa for china",
       "engines": [
         "google"
+      ],
+      "seeds": [
+        "china invitation letter business visa"
+      ]
+    },
+    {
+      "query": "china visa invitation letter",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china invitation letter business visa"
+      ]
+    },
+    {
+      "query": "china visa business letter",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china invitation letter business visa"
+      ]
+    },
+    {
+      "query": "china visa invitation letter sample",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china invitation letter business visa"
+      ]
+    },
+    {
+      "query": "invitation letter for china visa pdf",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china invitation letter business visa"
+      ]
+    },
+    {
+      "query": "china visa invitation letter format",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china invitation letter business visa"
+      ]
+    },
+    {
+      "query": "china visa letter of invitation template",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china invitation letter business visa"
+      ]
+    },
+    {
+      "query": "china tourist visa invitation letter",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china invitation letter business visa"
+      ]
+    },
+    {
+      "query": "chinese visa invitation letter",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china invitation letter business visa"
+      ]
+    },
+    {
+      "query": "china visa application invitation letter",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "china invitation letter business visa"

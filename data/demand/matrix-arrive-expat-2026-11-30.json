@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T01:26:38.058Z",
+  "at": "2026-11-30T23:28:05.371Z",
   "date": "2026-11-30",
   "persona": "expat",
   "moment": "arrive",
@@ -11,9 +11,9 @@
     "china digital nomad visa"
   ],
   "status": "ok",
-  "okCalls": 5,
-  "failCalls": 5,
-  "total": 45,
+  "okCalls": 10,
+  "failCalls": 0,
+  "total": 120,
   "rows": [
     {
       "query": "extend visa in china",
@@ -106,6 +106,178 @@
       ]
     },
     {
+      "query": "extend visa in canada",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "extended visa in canada for us citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "extend visa in indonesia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "will china extend 30 day visa free into 2027",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "will china extend visa free in 2027",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "did china extend visa free entry for 2027",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "will china extend visa free in 2027 for uk",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "how to extend visa in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "how to extend tourist visa in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "china visa extension application form",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "visa application in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china",
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "china extends visa free entry",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "how to apply visa in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "how to extend a visa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "visa to enter china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "chinese 10 year visa extension",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "china stay visa extension",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "china visa free extension",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
+      "query": "china visa new application",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "extend visa in china"
+      ]
+    },
+    {
       "query": "china work visa processing time",
       "engines": [
         "google"
@@ -162,7 +334,8 @@
     {
       "query": "china work visa requirements",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china work visa process"
@@ -196,6 +369,159 @@
       ]
     },
     {
+      "query": "work visa in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "working visa in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "how to get a chinese work visa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "work permit visa in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "visa process for china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "china visa application process",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "chinese visa for work trip",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "chinese work visa requirements",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "china work visa types",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "does visa work in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "chinese visa application process",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "china work visa application",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "china visa new process",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "china working visa requirements",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "china visa application procedure",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "procedure for china visa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
+      "query": "certificate of employment for china visa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china work visa process"
+      ]
+    },
+    {
       "query": "china residence permit application form",
       "engines": [
         "google"
@@ -207,7 +533,8 @@
     {
       "query": "china residence permit application",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china residence permit application"
@@ -268,9 +595,208 @@
       ]
     },
     {
+      "query": "china resident permit application form",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "china permanent residence permit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "china residence permit number",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "china residence permit for foreigners",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "temporary residence permit china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "how to get chinese permanent residence permit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "shanghai residence permit application process",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "shanghai residence permit application online",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "shanghai residence permit application form",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "shanghai residence permit application status",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "application for residence permit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "certificate of residence china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "china permit for hk residents",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "how to get permanent residence in china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "china return home permit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "china residence permit requirements",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "work permit and residence permit china",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "beijing residence permit application",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "residence permit china visa type",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "china travel permit application",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "renew china entry permit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
+      "query": "china permit for hong kong resident",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china residence permit application"
+      ]
+    },
+    {
       "query": "china visa on arrival",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china visa on arrival"
@@ -288,7 +814,8 @@
     {
       "query": "china visa on arrival for indians",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china visa on arrival"
@@ -306,7 +833,8 @@
     {
       "query": "china visa on arrival for australians",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china visa on arrival"
@@ -315,7 +843,8 @@
     {
       "query": "china visa on arrival countries",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china visa on arrival"
@@ -351,7 +880,26 @@
     {
       "query": "china visa on arrival for indonesian",
       "engines": [
-        "google"
+        "google",
+        "bing"
+      ],
+      "seeds": [
+        "china visa on arrival"
+      ]
+    },
+    {
+      "query": "china visa on arrival for pakistan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china visa on arrival"
+      ]
+    },
+    {
+      "query": "china on arrival visa for indian",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "china visa on arrival"
@@ -360,7 +908,8 @@
     {
       "query": "china digital nomad visa",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china digital nomad visa"
@@ -415,6 +964,141 @@
       "query": "which countries offer digital nomad visa",
       "engines": [
         "google"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visas in asia",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "what is the digital nomad visa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa explained",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa options",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "canada digital nomad visa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "canadian digital nomad visa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa usa",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa for us citizens",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa uk",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa chiang mai",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa taiwan",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa philippines",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa meaning",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "digital nomad visa application",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "china digital nomad visa"
+      ]
+    },
+    {
+      "query": "how to apply for digital nomad visa",
+      "engines": [
+        "bing"
       ],
       "seeds": [
         "china digital nomad visa"
