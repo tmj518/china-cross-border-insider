@@ -178,3 +178,5 @@ No derived figures were calculated because the report does not state:
 ## The point
 
 Hudong-Zhonghua's delivery record — 12 LNG carriers in 2026, 14 expected by year-end, and a 16-month build time — tells an importer that Chinese shipyard capacity for LNG carriers is real and expanding. The 57-vessel order book and 17 new orders in 2026 confirm the pipeline. The cost consequence is directional: more tonnage entering service means more chartering options and downward pressure on freight rates. The report does not provide the charter rate data needed to price that effect, so the value is in knowing that capacity is growing and lead times are shortening.
+
+For the paperwork and the cost in one place, see [Tetra Pak ordered to pay record damages in China antitrust case](/guide/tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case/).

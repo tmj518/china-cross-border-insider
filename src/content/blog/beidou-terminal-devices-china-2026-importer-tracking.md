@@ -193,3 +193,5 @@ For the paperwork and the cost in one place, see [China urges Japan to accelerat
 For the paperwork and the cost in one place, see [China's Nanjing Port sees surge in vehicle exports](/guide/china-s-nanjing-port-sees-surge-in-vehicle-exports/).
 
 For the paperwork and the cost in one place, see [New growth drivers fuel China's industrial profit gains](/guide/new-growth-drivers-fuel-china-s-industrial-profit-gains/).
+
+For the paperwork and the cost in one place, see [Tetra Pak ordered to pay record damages in China antitrust case](/guide/tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case/).

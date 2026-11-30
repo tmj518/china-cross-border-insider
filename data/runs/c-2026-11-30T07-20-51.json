@@ -1,0 +1,57 @@
+{
+  "at": "2026-11-30T07:20:51.871Z",
+  "runId": "46372916995",
+  "route": "c",
+  "verdict": "PUBLISHED",
+  "article": "tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case",
+  "seconds": 24,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.001
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "9 candidate(s)"
+    },
+    {
+      "name": "grounding tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "china-lng-carrier-delivery-record-16-months-2026, beidou-terminal-devices-china-2026-importer-tracking"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}
