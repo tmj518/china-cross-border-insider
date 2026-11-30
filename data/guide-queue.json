@@ -3989,7 +3989,7 @@
       "unit": "one application",
       "title": "High-speed rails in China's Yangtze River Delta top 8,500 km as three new lines open",
       "query": "High-speed rails in China's Yangtze River Delta top 8,500 km as three new lines open",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"High-speed rails in China's Yangtze River Delta top 8,500 km as three new lines open\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4017,7 +4017,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-11-30"
     },
     {
       "slug": "tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case",

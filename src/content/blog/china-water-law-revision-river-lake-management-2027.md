@@ -148,3 +148,5 @@ China's revised Water Law, effective 22 March 2027, adds a new chapter on river 
 For the paperwork and the cost in one place, see China's APEC moment: Xi's vision for an open, inclusive Asia-Pacific.
 
 For the paperwork and the cost in one place, see [China's mega water diversion project upgrades its "smart brain"](/guide/china-s-mega-water-diversion-project-upgrades-its-smart-brain/).
+
+For the paperwork and the cost in one place, see [High-speed rails in China's Yangtze River Delta top 8,500 km as three new lines open](/guide/high-speed-rails-in-china-s-yangtze-river-delta-top-8-500-km-as-three-/).

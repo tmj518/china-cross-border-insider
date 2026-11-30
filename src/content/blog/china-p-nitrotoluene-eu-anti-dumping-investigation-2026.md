@@ -200,3 +200,5 @@ For the paperwork and the cost in one place, see COP31 participants say China in
 For the paperwork and the cost in one place, see Xi says China-Vietnam top-level exchanges inject positive energy into regional peace, development.
 
 For the paperwork and the cost in one place, see China's APEC moment: Xi's vision for an open, inclusive Asia-Pacific.
+
+For the paperwork and the cost in one place, see [High-speed rails in China's Yangtze River Delta top 8,500 km as three new lines open](/guide/high-speed-rails-in-china-s-yangtze-river-delta-top-8-500-km-as-three-/).

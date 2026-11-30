@@ -1,0 +1,219 @@
+{
+  "at": "2026-11-30T01:22:54.710Z",
+  "date": "2026-11-30",
+  "persona": "platform-seller",
+  "moment": "arrive",
+  "seeds": [
+    "visit china supplier factory",
+    "china business trip supplier",
+    "canton fair visit",
+    "china factory tour"
+  ],
+  "status": "ok",
+  "okCalls": 5,
+  "failCalls": 3,
+  "total": 22,
+  "rows": [
+    {
+      "query": "canton fair visitor registration",
+      "engines": [
+        "google",
+        "bing"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair visitor registration online",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair visit",
+      "engines": [
+        "google",
+        "bing"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair visitors",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair visitors number",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair visitor pass",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair visitor badge",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair visit from india",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair visitor count",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair visitors 2025",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "canton fair 2025 online visit",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "can chinese national visit canton fair",
+      "engines": [
+        "bing"
+      ],
+      "seeds": [
+        "canton fair visit"
+      ]
+    },
+    {
+      "query": "china factory tour",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    },
+    {
+      "query": "china factory tours demand",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    },
+    {
+      "query": "china factory tour guide",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    },
+    {
+      "query": "china factory tourism",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    },
+    {
+      "query": "china manufacturing tour",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    },
+    {
+      "query": "belleek china factory tour ireland",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    },
+    {
+      "query": "china furniture factory tour",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    },
+    {
+      "query": "china car factory tour",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    },
+    {
+      "query": "duchess china factory tour",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    },
+    {
+      "query": "china tech factory tours surge",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china factory tour"
+      ]
+    }
+  ],
+  "seedQuality": "unambiguous"
+}

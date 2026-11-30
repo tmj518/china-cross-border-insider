@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30T01:24:18.954Z",
+  "date": "2026-11-30",
+  "persona": "importer",
+  "moment": "live",
+  "seeds": [
+    "cost of living in china for business",
+    "china office setup cost",
+    "expat package china cost",
+    "china business trip cost per day",
+    "china factory visit cost",
+    "china sourcing trip cost",
+    "hotel cost china business travel",
+    "china interpreter cost business"
+  ],
+  "status": "failed",
+  "okCalls": 8,
+  "failCalls": 8,
+  "total": 0,
+  "rows": [],
+  "seedQuality": "unambiguous"
+}
