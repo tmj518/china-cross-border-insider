@@ -962,6 +962,91 @@
       "modelOutput": false
     },
     {
+      "id": "ministry-of-finance-notice-on-2026-book-entry-discount",
+      "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
+      "figures": [
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+          "articleNum": 513,
+          "value": "600亿元",
+          "unit": "yuan (competitive bidding face value total)",
+          "period": "2026-12-02 auction",
+          "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
+          "retrieved": "2026-12-01"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+          "articleNum": 513,
+          "value": "91天",
+          "unit": "days (bond term)",
+          "period": "2026-12-03 to 2027-03-04",
+          "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
+          "retrieved": "2026-12-01"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+          "articleNum": 513,
+          "value": "2026年12月3日",
+          "unit": "date (interest accrual start)",
+          "period": "2026-12-03",
+          "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
+          "retrieved": "2026-12-01"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+          "articleNum": 513,
+          "value": "2027年3月4日",
+          "unit": "date (maturity/repayment)",
+          "period": "2027-03-04",
+          "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
+          "retrieved": "2026-12-01"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+          "articleNum": 513,
+          "value": "2026年12月2日上午10:35至11:35",
+          "unit": "date and time (auction window)",
+          "period": "2026-12-02",
+          "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
+          "retrieved": "2026-12-01"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+          "articleNum": 513,
+          "value": "0.002元",
+          "unit": "yuan (bid price increment)",
+          "period": "2026-12-02 auction",
+          "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
+          "retrieved": "2026-12-01"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+          "articleNum": 513,
+          "value": "60个、50个和50个标位",
+          "unit": "bid points (removal and difference limits)",
+          "period": "2026-12-02 auction",
+          "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
+          "retrieved": "2026-12-01"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+          "articleNum": 513,
+          "value": "2026年12月3日前（含12月3日）",
+          "unit": "date (payment deadline)",
+          "period": "2026-12-03",
+          "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
+          "retrieved": "2026-12-01"
+        }
+      ],
+      "articleNums": [
+        513
+      ],
+      "articleSlugs": [
+        "china-91-day-discount-treasury-600-billion-yuan-december-2026"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "ministry-of-natural-resources-via-china-daily",
       "source": "Ministry of Natural Resources via China Daily",
       "figures": [

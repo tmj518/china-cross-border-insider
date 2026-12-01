@@ -1,0 +1,153 @@
+{
+  "at": "2026-12-01T23:21:16.256Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "70 previous run(s), last 2026-11-30T23:21:16.658Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "1 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed china-91-day-discount-treasury-600-billion-yuan-december-2026, 8 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "8 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-91-day-discount-treasury-600-billion-yuan-december-2026.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "APPROVED: L5 10 issue(s), 10 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "10 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
+    }
+  ],
+  "verdict": "PUBLISHED-DEGRADED",
+  "reasons": [
+    "repaired 1 dangling link(s) in other articles before judging this draft",
+    "reviewer: 10 objection(s), advisory - published anyway"
+  ],
+  "article": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+  "commit": null,
+  "usage": {
+    "calls": 18,
+    "failed": 2,
+    "usd": 0.0422,
+    "promptTokens": 276819,
+    "completionTokens": 17786
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 0,
+    "sourcing": 0,
+    "trade-policy": 1,
+    "supply-chain": 0,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 3 of 6)...",
+    "  stream      : SSE, 835 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2955 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1084 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3241 characters but no document structure, trying the next one",
+    "  stream      : SSE, 851 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3064 characters but no document structure, trying the next one",
+    "  spent   : ~0.0220  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : china-pps-anti-dumping-duties-extended-five-years-2026",
+    "  keyword : China PPS anti-dumping duty extension 2026",
+    "  duplicate check: score 9 against china-zero-tariff-20-african-countries-2026",
+    "      shared institution(s): article",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 4 of 6)...",
+    "  stream      : SSE, 852 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3001 characters but no document structure, trying the next one",
+    "  stream      : SSE, 838 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2967 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1357 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4047 characters but no document structure, trying the next one",
+    "  spent   : ~0.0294  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : china-91-day-discount-treasury-600-billion-yuan-december-2026",
+    "  keyword : China 91-day discount treasury bond auction 600 billion yuan December 2026",
+    "  duplicate check: score 0",
+    "  slug    : china-91-day-discount-treasury-600-billion-yuan-december-2026",
+    "  keyword : China 91-day discount treasury bond auction 600 billion yuan December 2026",
+    "  category: trade-policy",
+    "  figures : 8",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0294",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "reviewAdvisory": [
+    "The notice contains no reserve, interbank rate or trade-finance rate figure, so the claim that this auction tightens reserves and raises trade finance costs is an unsupported causal assertion, not a calculation from the supplied figures.",
+    "No figure in the draft establishes that the 91-day discount yield sets a floor for interbank three-month rates or that it is the base for trade finance quotes; this is asserted market structure the evidence does not carry.",
+    "The draft supplies no figure or document for the claim that Chinese banks typically manage year-end liquidity positions, so it is an unsourced generalisation presented as context.",
+    "The draft gives no date for the 2027 Chinese New Year, so the assertion that 4 March falls after it is not derivable from the figures supplied.",
+    "The confidence section labels the liquidity effect an inference, while the body states it as fact and builds specific rate and financing-cost conclusions on it, so the two sections contradict each other.",
+    "The draft has no figure showing that bank quotes will reflect a tighter market, so this tells the reader a specific outcome the evidence does not support."
+  ],
+  "seconds": 378
+}

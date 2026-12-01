@@ -119,6 +119,8 @@ The fourth use is the beef figure. The 500 million Canadian dollars projected fo
 
 > Also read: [China's 2026-2030 Services Trade Plan: What Importers Can](/blog/china-services-trade-plan-2026-2030-importer-export-opportunities/)
 
+> Also read: [China to auction 600 billion yuan of 91-day discount](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/)
+
 ## For you
 
 - **Canadian importers of Chinese steel and aluminium:** rebuild the duty line in your landed-cost model to run the remission through 2028 and carry the full duty from 2029, so the cliff is visible in the model rather than discovered at renewal.

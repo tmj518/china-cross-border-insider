@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-11-30T23:21:16.658Z",
+  "lastRun": "2026-12-01T23:21:16.256Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-91-day-discount-treasury-600-billion-yuan-november-2026",
-  "runs": 70,
-  "published": 55,
+  "lastArticle": "china-91-day-discount-treasury-600-billion-yuan-december-2026",
+  "runs": 71,
+  "published": 56,
   "lastUsage": {
-    "calls": 13,
-    "failed": 6,
-    "usd": 0.0353,
-    "promptTokens": 91830,
-    "completionTokens": 9509
+    "calls": 18,
+    "failed": 2,
+    "usd": 0.0422,
+    "promptTokens": 276819,
+    "completionTokens": 17786
   }
 }
