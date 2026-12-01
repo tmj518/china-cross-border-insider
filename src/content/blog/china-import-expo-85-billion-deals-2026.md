@@ -185,3 +185,5 @@ For the paperwork and the cost in one place, see China's import expo tells a lar
 For the paperwork and the cost in one place, see China willing to further boost political mutual trust with Thailand, says Chinese premier.
 
 For the paperwork and the cost in one place, see China's APEC journey witnesses quarter-century pursuit of shared prosperity with wider world.
+
+For the paperwork and the cost in one place, see [Intended deals top 175 bln yuan at China Hi-Tech Fair](/guide/intended-deals-top-175-bln-yuan-at-china-hi-tech-fair/).

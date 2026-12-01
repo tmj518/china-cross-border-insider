@@ -1,27 +1,27 @@
 {
-  "at": "2026-11-30T07:20:51.929Z",
+  "at": "2026-12-01T07:20:54.429Z",
   "streaks": {
     "fallback": {
       "verdict": "PUBLISHED",
       "count": 5,
-      "at": "2026-11-30T01:21:30.491Z"
+      "at": "2026-12-01T01:21:30.174Z"
     },
     "c": {
       "verdict": "PUBLISHED",
       "count": 4,
-      "at": "2026-11-30T07:20:51.871Z"
+      "at": "2026-12-01T07:20:54.390Z"
     },
     "script": {
       "verdict": "PUBLISHED-DEGRADED",
       "count": 1,
-      "at": "2026-11-29T23:21:11.789Z"
+      "at": "2026-11-30T23:21:16.658Z"
     }
   },
   "lastRun": {
-    "at": "2026-11-30T07:20:51.871Z",
+    "at": "2026-12-01T07:20:54.390Z",
     "route": "c",
     "verdict": "PUBLISHED",
-    "article": "tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case"
+    "article": "intended-deals-top-175-bln-yuan-at-china-hi-tech-fair"
   },
   "metrics": {
     "files": 1,

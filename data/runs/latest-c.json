@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-01T01:21:30.174Z",
-  "runId": "46552562204",
-  "route": "fallback",
+  "at": "2026-12-01T07:20:54.390Z",
+  "runId": "46597497815",
+  "route": "c",
   "verdict": "PUBLISHED",
-  "article": "beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm",
-  "seconds": 26,
+  "article": "intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
+  "seconds": 20,
   "usage": {
     "calls": 2,
     "failed": 0,
@@ -23,32 +23,32 @@
     {
       "name": "queue",
       "ok": true,
-      "detail": "8 candidate(s)"
+      "detail": "7 candidate(s)"
     },
     {
-      "name": "grounding beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm",
+      "name": "grounding intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
       "ok": true,
       "detail": "procedural, no figures"
     },
     {
-      "name": "gates beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm",
+      "name": "gates intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm",
+      "name": "build intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
     {
       "name": "inbound links",
       "ok": true,
-      "detail": "beidou-terminal-devices-china-2026-importer-tracking, beijing-irkutsk-train-fares-2026"
+      "detail": "china-import-expo-85-billion-deals-2026, beijing-irkutsk-train-fares-2026"
     },
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm/"
+      "detail": "/guide/intended-deals-top-175-bln-yuan-at-china-hi-tech-fair/"
     }
   ],
   "researchLog": [

@@ -154,3 +154,5 @@ For the paperwork and the cost in one place, see [China unveils roadmap for next
 For the paperwork and the cost in one place, see [China urges Japan to accelerate destruction of abandoned chemical weapons](/guide/china-urges-japan-to-accelerate-destruction-of-abandoned-chemical-weap/).
 
 For the paperwork and the cost in one place, see [Beyond the gibbons, China's tropical rainforest regains its rhythm](/guide/beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm/).
+
+For the paperwork and the cost in one place, see [Intended deals top 175 bln yuan at China Hi-Tech Fair](/guide/intended-deals-top-175-bln-yuan-at-china-hi-tech-fair/).
