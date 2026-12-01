@@ -229,3 +229,5 @@ For the paperwork and the cost in one place, see Chinese medical team conducts h
 For the paperwork and the cost in one place, see Chinese VP attends COP31 Antalya Leaders' Summit.
 
 For the paperwork and the cost in one place, see [Xi says joint space exploration by Chinese, Pakistani astronauts vivid embodiment of deep-rooted friendship](/guide/xi-says-joint-space-exploration-by-chinese-pakistani-astronauts-vivid-/).
+
+For the paperwork and the cost in one place, see [Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew](/guide/pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr/).

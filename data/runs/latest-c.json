@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-01T07:20:54.390Z",
-  "runId": "46597497815",
-  "route": "c",
+  "at": "2026-12-01T12:24:15.109Z",
+  "runId": "46645211262",
+  "route": "fallback",
   "verdict": "PUBLISHED",
-  "article": "intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
-  "seconds": 20,
+  "article": "pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
+  "seconds": 16,
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0004
+    "usd": 0.0013999999999999985
   },
   "providers": [
     "volces"
@@ -23,32 +23,32 @@
     {
       "name": "queue",
       "ok": true,
-      "detail": "7 candidate(s)"
+      "detail": "6 candidate(s)"
     },
     {
-      "name": "grounding intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
+      "name": "grounding pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
       "ok": true,
       "detail": "procedural, no figures"
     },
     {
-      "name": "gates intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
+      "name": "gates pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
+      "name": "build pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
     {
       "name": "inbound links",
       "ok": true,
-      "detail": "china-import-expo-85-billion-deals-2026, beijing-irkutsk-train-fares-2026"
+      "detail": "china-import-expo-85-billion-deals-2026, eaeu-anti-dumping-oil-well-pipe-2026"
     },
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/intended-deals-top-175-bln-yuan-at-china-hi-tech-fair/"
+      "detail": "/guide/pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr/"
     }
   ],
   "researchLog": [

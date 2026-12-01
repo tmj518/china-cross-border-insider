@@ -4149,7 +4149,7 @@
       "unit": "one application",
       "title": "Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew",
       "query": "Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4177,7 +4177,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-12-01"
     },
     {
       "slug": "dprk-top-leader-to-pay-state-visit-to-china",

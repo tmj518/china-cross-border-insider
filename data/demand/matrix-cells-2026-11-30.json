@@ -545,7 +545,11 @@
       "why": "",
       "directionMix": {
         "within-china": 79
-      }
+      },
+      "produced": "published",
+      "producedAt": "2026-12-01",
+      "slug": "china-work-permit-visa-policy-change-procedure",
+      "publishedOn": "2026-12-01"
     },
     {
       "moment": "policy",

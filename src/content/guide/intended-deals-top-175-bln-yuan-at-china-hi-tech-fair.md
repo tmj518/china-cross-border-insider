@@ -46,6 +46,8 @@ Monitor any official announcements about the fair's total intended deals, but do
 Keep a checklist of milestones from initial expression of interest to signed contract, and update it after each communication.
 If a partner goes silent, re-engage politely but do not assume the deal is progressing without confirmation.
 
+For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan november](/blog/china-91-day-discount-treasury-600-billion-yuan-november-2026/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-12-01; confirm the current rule with the authority named in each source above before you rely on a deadline.
