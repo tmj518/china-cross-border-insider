@@ -152,3 +152,5 @@ For the paperwork and the cost in one place, see China urges U.S. to revoke prop
 For the paperwork and the cost in one place, see [China unveils roadmap for next-generation communication networks](/guide/china-unveils-roadmap-for-next-generation-communication-networks/).
 
 For the paperwork and the cost in one place, see [China urges Japan to accelerate destruction of abandoned chemical weapons](/guide/china-urges-japan-to-accelerate-destruction-of-abandoned-chemical-weap/).
+
+For the paperwork and the cost in one place, see [Beyond the gibbons, China's tropical rainforest regains its rhythm](/guide/beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm/).

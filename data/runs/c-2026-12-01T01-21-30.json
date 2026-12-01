@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-01T01:21:30.174Z",
+  "runId": "46552562204",
+  "route": "fallback",
+  "verdict": "PUBLISHED",
+  "article": "beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm",
+  "seconds": 26,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0004
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "8 candidate(s)"
+    },
+    {
+      "name": "grounding beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "beidou-terminal-devices-china-2026-importer-tracking, beijing-irkutsk-train-fares-2026"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}

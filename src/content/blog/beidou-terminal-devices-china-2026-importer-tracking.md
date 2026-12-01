@@ -195,3 +195,5 @@ For the paperwork and the cost in one place, see [China's Nanjing Port sees surg
 For the paperwork and the cost in one place, see [New growth drivers fuel China's industrial profit gains](/guide/new-growth-drivers-fuel-china-s-industrial-profit-gains/).
 
 For the paperwork and the cost in one place, see [Tetra Pak ordered to pay record damages in China antitrust case](/guide/tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case/).
+
+For the paperwork and the cost in one place, see [Beyond the gibbons, China's tropical rainforest regains its rhythm](/guide/beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm/).

@@ -183,6 +183,8 @@ Substitute your own FOB and packing quantity. A low unit price does not mean a l
 
 For the same question approached from another angle, see [section 301 exclusions extended january](/blog/section-301-exclusions-extended-january-2027/).
 
+For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan november](/blog/china-91-day-discount-treasury-600-billion-yuan-november-2026/).
+
 ## The point
 
 The exclusions were never a permanent feature of these products. They were a temporary carve-out with a date attached, and the date is now close enough to plan against rather than argue about. Confirm which headings you actually clear under, price the snapback at your own volume, and treat a further extension as upside rather than a baseline.
