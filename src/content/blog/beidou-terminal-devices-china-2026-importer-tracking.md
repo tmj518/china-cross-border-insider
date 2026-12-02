@@ -199,3 +199,5 @@ For the paperwork and the cost in one place, see Tetra Pak ordered to pay record
 For the paperwork and the cost in one place, see Beyond the gibbons, China's tropical rainforest regains its rhythm.
 
 For the paperwork and the cost in one place, see [DPRK top leader to pay state visit to China](/guide/dprk-top-leader-to-pay-state-visit-to-china/).
+
+For the paperwork and the cost in one place, see [China's manufacturing PMI edges up as production returns to expansion](/guide/china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion/).

@@ -1,27 +1,27 @@
 {
-  "at": "2026-12-01T07:20:54.429Z",
+  "at": "2026-12-02T07:21:39.670Z",
   "streaks": {
-    "fallback": {
-      "verdict": "PUBLISHED",
-      "count": 5,
-      "at": "2026-12-01T01:21:30.174Z"
-    },
     "c": {
       "verdict": "PUBLISHED",
       "count": 4,
-      "at": "2026-12-01T07:20:54.390Z"
+      "at": "2026-12-02T07:21:39.631Z"
+    },
+    "fallback": {
+      "verdict": "PUBLISHED",
+      "count": 5,
+      "at": "2026-12-02T01:21:37.878Z"
     },
     "script": {
       "verdict": "PUBLISHED-DEGRADED",
       "count": 1,
-      "at": "2026-11-30T23:21:16.658Z"
+      "at": "2026-12-01T23:21:16.256Z"
     }
   },
   "lastRun": {
-    "at": "2026-12-01T07:20:54.390Z",
+    "at": "2026-12-02T07:21:39.631Z",
     "route": "c",
     "verdict": "PUBLISHED",
-    "article": "intended-deals-top-175-bln-yuan-at-china-hi-tech-fair"
+    "article": "china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion"
   },
   "metrics": {
     "files": 1,
@@ -42,8 +42,8 @@
     ]
   },
   "warnings": [
-    "fallback has ended PUBLISHED 5 runs in a row.",
     "c has ended PUBLISHED 4 runs in a row.",
+    "fallback has ended PUBLISHED 5 runs in a row.",
     "The last run had 212 failures no fallback recovered ({\"no provider key present\":205,\"HTTP 401\":6,\"network timeout\":1}). Recovered failures are a fact about the route; unrecovered ones are a fault in the run."
   ]
 }

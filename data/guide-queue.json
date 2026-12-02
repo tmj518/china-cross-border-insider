@@ -4268,7 +4268,7 @@
       "unit": "one application",
       "title": "China's manufacturing PMI edges up as production returns to expansion",
       "query": "China's manufacturing PMI edges up as production returns to expansion",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"China's manufacturing PMI edges up as production returns to expansion\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4296,7 +4296,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-12-02"
     },
     {
       "slug": "xi-urges-advancing-rule-of-law-to-a-higher-level-in-china",
@@ -4375,7 +4376,123 @@
         "pageImpressions": 0,
         "pagePosition": null
       }
+    },
+    {
+      "slug": "xi-replies-to-friends-of-understanding-china",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Xi replies to Friends of Understanding China",
+      "query": "Xi replies to Friends of Understanding China",
+      "status": "queued",
+      "evidence": "demand matrix: \"Xi replies to Friends of Understanding China\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "replies",
+        "Friends",
+        "Understanding",
+        "China"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "xi-peng-liyuan-have-tea-chat-with-kim-and-his-wife",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Xi, Peng Liyuan have tea chat with Kim and his wife",
+      "query": "Xi, Peng Liyuan have tea chat with Kim and his wife",
+      "status": "queued",
+      "evidence": "demand matrix: \"Xi, Peng Liyuan have tea chat with Kim and his wife\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Peng",
+        "Liyuan",
+        "have",
+        "chat",
+        "with"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "china-remains-committed-to-integrating-with-world-economy-for-shared-d",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China remains committed to integrating with world economy for shared development: premier",
+      "query": "China remains committed to integrating with world economy for shared development: premier",
+      "status": "queued",
+      "evidence": "demand matrix: \"China remains committed to integrating with world economy for shared development: premier\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China",
+        "remains",
+        "committed",
+        "integrating",
+        "with"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
     }
   ],
-  "updatedAt": "2026-12-01T07:20:34.010Z"
+  "updatedAt": "2026-12-02T07:20:34.946Z"
 }

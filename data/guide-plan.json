@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-01T07:20:34.526Z",
+  "at": "2026-12-02T07:20:35.453Z",
   "days": 90,
   "gsc": true,
   "plan": [
@@ -25,123 +25,6 @@
         "building",
         "North",
         "China's"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "intended-deals-top-175-bln-yuan-at-china-hi-tech-fair",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Intended deals top 175 bln yuan at China Hi-Tech Fair",
-      "query": "Intended deals top 175 bln yuan at China Hi-Tech Fair",
-      "status": "queued",
-      "evidence": "demand matrix: \"Intended deals top 175 bln yuan at China Hi-Tech Fair\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Intended",
-        "deals",
-        "yuan",
-        "China",
-        "Hi-Tech"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew",
-      "query": "Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew",
-      "status": "queued",
-      "evidence": "demand matrix: \"Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Pakistani",
-        "holds",
-        "space-ground",
-        "call",
-        "with"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "dprk-top-leader-to-pay-state-visit-to-china",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "DPRK top leader to pay state visit to China",
-      "query": "DPRK top leader to pay state visit to China",
-      "status": "queued",
-      "evidence": "demand matrix: \"DPRK top leader to pay state visit to China\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "DPRK",
-        "leader",
-        "state",
-        "visit",
-        "China"
       ],
       "facts": [],
       "mustSay": [],
@@ -298,6 +181,122 @@
         "revitalizing",
         "China's",
         "intangible"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "xi-replies-to-friends-of-understanding-china",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Xi replies to Friends of Understanding China",
+      "query": "Xi replies to Friends of Understanding China",
+      "status": "queued",
+      "evidence": "demand matrix: \"Xi replies to Friends of Understanding China\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "replies",
+        "Friends",
+        "Understanding",
+        "China"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "xi-peng-liyuan-have-tea-chat-with-kim-and-his-wife",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Xi, Peng Liyuan have tea chat with Kim and his wife",
+      "query": "Xi, Peng Liyuan have tea chat with Kim and his wife",
+      "status": "queued",
+      "evidence": "demand matrix: \"Xi, Peng Liyuan have tea chat with Kim and his wife\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Peng",
+        "Liyuan",
+        "have",
+        "chat",
+        "with"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "china-remains-committed-to-integrating-with-world-economy-for-shared-d",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China remains committed to integrating with world economy for shared development: premier",
+      "query": "China remains committed to integrating with world economy for shared development: premier",
+      "status": "queued",
+      "evidence": "demand matrix: \"China remains committed to integrating with world economy for shared development: premier\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China",
+        "remains",
+        "committed",
+        "integrating",
+        "with"
       ],
       "facts": [],
       "mustSay": [],
