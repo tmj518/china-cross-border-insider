@@ -159,7 +159,7 @@ Bid increment: 0.002 yuan
 Bid removal limits: 60 / 50 / 50 bid points
 ```
 
-For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan november](/blog/china-91-day-discount-treasury-600-billion-yuan-november-2026/).
+For the same question approached from another angle, see china 91 day discount treasury 600 billion yuan november.
 
 ## The point
 
