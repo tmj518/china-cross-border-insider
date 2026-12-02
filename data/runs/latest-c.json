@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-01T12:24:15.109Z",
-  "runId": "46645211262",
+  "at": "2026-12-02T01:21:37.878Z",
+  "runId": "46786426898",
   "route": "fallback",
   "verdict": "PUBLISHED",
-  "article": "pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
-  "seconds": 16,
+  "article": "dprk-top-leader-to-pay-state-visit-to-china",
+  "seconds": 30,
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0013999999999999985
+    "usd": 0.0006
   },
   "providers": [
     "volces"
@@ -23,32 +23,32 @@
     {
       "name": "queue",
       "ok": true,
-      "detail": "6 candidate(s)"
+      "detail": "5 candidate(s)"
     },
     {
-      "name": "grounding pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
+      "name": "grounding dprk-top-leader-to-pay-state-visit-to-china",
       "ok": true,
       "detail": "procedural, no figures"
     },
     {
-      "name": "gates pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
+      "name": "gates dprk-top-leader-to-pay-state-visit-to-china",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr",
+      "name": "build dprk-top-leader-to-pay-state-visit-to-china",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
     {
       "name": "inbound links",
       "ok": true,
-      "detail": "china-import-expo-85-billion-deals-2026, eaeu-anti-dumping-oil-well-pipe-2026"
+      "detail": "china-sourcing-trip-factory-visit-procedure, beidou-terminal-devices-china-2026-importer-tracking"
     },
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr/"
+      "detail": "/guide/dprk-top-leader-to-pay-state-visit-to-china/"
     }
   ],
   "researchLog": [

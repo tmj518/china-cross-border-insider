@@ -197,3 +197,5 @@ For the paperwork and the cost in one place, see New growth drivers fuel China's
 For the paperwork and the cost in one place, see Tetra Pak ordered to pay record damages in China antitrust case.
 
 For the paperwork and the cost in one place, see Beyond the gibbons, China's tropical rainforest regains its rhythm.
+
+For the paperwork and the cost in one place, see [DPRK top leader to pay state visit to China](/guide/dprk-top-leader-to-pay-state-visit-to-china/).

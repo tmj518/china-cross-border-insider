@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-02T01:21:37.878Z",
+  "runId": "46786426898",
+  "route": "fallback",
+  "verdict": "PUBLISHED",
+  "article": "dprk-top-leader-to-pay-state-visit-to-china",
+  "seconds": 30,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0006
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "5 candidate(s)"
+    },
+    {
+      "name": "grounding dprk-top-leader-to-pay-state-visit-to-china",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates dprk-top-leader-to-pay-state-visit-to-china",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build dprk-top-leader-to-pay-state-visit-to-china",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "china-sourcing-trip-factory-visit-procedure, beidou-terminal-devices-china-2026-importer-tracking"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/dprk-top-leader-to-pay-state-visit-to-china/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}

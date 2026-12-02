@@ -151,6 +151,8 @@ Announcement No. 74 of 2026 covers the China–Malaysia corridor specifically. I
 
 Yes. The announcement explicitly preserves paper declaration, and an importer choosing that route submits the paper origin certificate at the time of declaration. What paper does not do is exempt you from the data question. The electronic exchange concerns the data behind the certificate, not the medium you file in, and a paper certificate whose underlying record has not been transmitted runs into the same verification problem. The safe assumption is that the data requirement is independent of the filing format.
 
+For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan december](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/).
+
 ## The point
 
 The deadline is 30 November 2026, and it closes a fallback rather than opening a restriction. The guarantee that replaces it is inexpensive enough to be a rounding error, which is precisely why it is the wrong thing to prepare for. Prepare for the certificate that does not verify, because that is where the money is — and it is decided weeks earlier, by whether somebody transmitted a record before the ship left.
