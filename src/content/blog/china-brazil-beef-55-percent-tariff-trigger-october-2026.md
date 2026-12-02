@@ -170,15 +170,15 @@ For the same question approached from another angle, see [china logistics cost g
 
 The 55% additional tariff on Brazilian beef is now a fixed part of the landed cost for every shipment cleared on or after 1 October 2026. The arithmetic is simple — 55% of the customs value — but the cash exposure is not. Importers with cargo in transit must decide now whether to absorb the duty, divert the shipment, or renegotiate the contract. Importers planning future purchases must build the additional tariff into their sourcing decision or switch origins. The notice provides no transition period and no exemptions, so the only variable an importer controls is the timing of the customs declaration.
 
-For the paperwork and the cost in one place, see [China residence permit for foreigners](/guide/residence-permit-foreigners/).
+For the paperwork and the cost in one place, see China residence permit for foreigners.
 
-For the paperwork and the cost in one place, see [240-Hour Visa-Free Transit in China: Who Qualifies Now](/guide/china-240-hour-visa-free-transit/).
+For the paperwork and the cost in one place, see 240-Hour Visa-Free Transit in China: Who Qualifies Now.
 
-For the paperwork and the cost in one place, see [Work permit visa in china](/guide/work-permit-visa/).
+For the paperwork and the cost in one place, see Work permit visa in china.
 
-For the paperwork and the cost in one place, see [China permanent residence permit](/guide/permanent-residence-permit/).
+For the paperwork and the cost in one place, see China permanent residence permit.
 
-For the paperwork and the cost in one place, see [China residence permit number](/guide/residence-permit-number/).
+For the paperwork and the cost in one place, see China residence permit number.
 
 For the paperwork and the cost in one place, see Economic Watch: Beyond market size, European firms tap China's growth, innovation potential.
 
@@ -186,7 +186,7 @@ For the paperwork and the cost in one place, see China's CPI up 0.7 pct in Octob
 
 For the paperwork and the cost in one place, see China extends suspension of 24 pct additional tariff on U.S. goods for two months.
 
-For the paperwork and the cost in one place, see [Temporary residence permit china](/guide/temporary-residence-permit/).
+For the paperwork and the cost in one place, see Temporary residence permit china.
 
 For the paperwork and the cost in one place, see "council regulation (eu) 2026/382".
 
@@ -204,7 +204,7 @@ For the paperwork and the cost in one place, see China's 3rd APEC hosting comes 
 
 For the paperwork and the cost in one place, see High-frequency data show improving trend in Chinese economy in October.
 
-For the paperwork and the cost in one place, see [China steps up coverage of innovative drugs under medical insurance](/guide/china-steps-up-coverage-of-innovative-drugs-under-medical-insurance/).
+For the paperwork and the cost in one place, see China steps up coverage of innovative drugs under medical insurance.
 
 For the paperwork and the cost in one place, see APEC host China's evolving role in regional economic cooperation.
 

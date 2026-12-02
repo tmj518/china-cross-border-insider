@@ -66,6 +66,21 @@ const ROOT = resolve(import.meta.dirname, "..");
     };
 const QUEUE_FILE = join(ROOT, "data", "guide-queue.json");
 /*
+ * THREE GUIDES A WEEK, NOT SEVEN.
+ *
+ * The operator's decision on 2026-12-02: the guide line published a 233-406 word news summary every day for
+ * three days running and none of them earned an index entry. Three a week is the quota. This guard lives in the
+ * line itself rather than in the workflow because the fallback calls the same line - one place, both exits.
+ */
+const C_LINE_DAYS = new Set([1, 3, 5]);
+const ANY_DAY = process.env.C_LINE_ANY_DAY === "1";
+const todayDow = new Date().getUTCDay();
+if (!ANY_DAY && !C_LINE_DAYS.has(todayDow)) {
+  console.log("C LINE\n" + "=".repeat(84));
+  console.log("  not a guide day (" + todayDow + ") - the quota is Monday, Wednesday, Friday");
+  process.exit(0);
+}
+/*
  * A GUIDE UNDER 900 WORDS IS A NEWS SUMMARY.
  *
  * 2026-11-29..12-01 the C line and the fallback published seven guides of 233-406 words carrying no figures and no

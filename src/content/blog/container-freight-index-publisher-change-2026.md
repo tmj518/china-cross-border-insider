@@ -125,7 +125,7 @@ Eight dollars on a container is noise. Seventy-nine dollars on every container, 
 
 > Work it out: [the landed cost calculator](/calculator/)
 
-> Before you move: [China Move: Verify Price per Cubic Metre](/guide/relocation-cost-per-cubic-metre/)
+> Before you move: China Move: Verify Price per Cubic Metre
 
 > Also read: [China cuts diesel and gasoline wholesale prices by 625 and](/blog/china-fuel-price-cut-november-12-2026-diesel-per-tonne/)
 

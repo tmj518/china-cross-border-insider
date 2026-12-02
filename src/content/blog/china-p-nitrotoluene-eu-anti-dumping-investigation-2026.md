@@ -185,9 +185,9 @@ NOTE
 
 The announcement does not tell an importer what the duty will be. It tells the importer that a clock started on 3 October 2026 and that the clock is 20 days long. Everything an importer does after that — the questionnaire, the response, the argument about whether a price was dumped — depends on being on the record before the window closes. The cost of registering is an administrative act. The cost of not registering is a year of exposure with no voice in it, on a tariff line the importer already buys.
 
-For the paperwork and the cost in one place, see [Renting in China: Contract, Deposit and Registration](/guide/china-renting-apartment-deposit/).
+For the paperwork and the cost in one place, see Renting in China: Contract, Deposit and Registration.
 
-For the paperwork and the cost in one place, see [Open chinese bank account](/guide/open-chinese-bank-account/).
+For the paperwork and the cost in one place, see Open chinese bank account.
 
 For the paperwork and the cost in one place, see APEC-year momentum fuels robust CIIE presence as Asia-Pacific economies tap China's open market.
 
@@ -201,4 +201,4 @@ For the paperwork and the cost in one place, see Xi says China-Vietnam top-level
 
 For the paperwork and the cost in one place, see China's APEC moment: Xi's vision for an open, inclusive Asia-Pacific.
 
-For the paperwork and the cost in one place, see [High-speed rails in China's Yangtze River Delta top 8,500 km as three new lines open](/guide/high-speed-rails-in-china-s-yangtze-river-delta-top-8-500-km-as-three-/).
+For the paperwork and the cost in one place, see High-speed rails in China's Yangtze River Delta top 8,500 km as three new lines open.

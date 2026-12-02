@@ -184,16 +184,16 @@ For the paperwork and the cost in one place, see China urges U.S. to revoke prop
 
 For the paperwork and the cost in one place, see China rolls out plan to improve eldercare, childcare services.
 
-For the paperwork and the cost in one place, see [China's mega water diversion project upgrades its "smart brain"](/guide/china-s-mega-water-diversion-project-upgrades-its-smart-brain/).
+For the paperwork and the cost in one place, see China's mega water diversion project upgrades its "smart brain".
 
-For the paperwork and the cost in one place, see [China unveils roadmap for next-generation communication networks](/guide/china-unveils-roadmap-for-next-generation-communication-networks/).
+For the paperwork and the cost in one place, see China unveils roadmap for next-generation communication networks.
 
-For the paperwork and the cost in one place, see [China urges Japan to accelerate destruction of abandoned chemical weapons](/guide/china-urges-japan-to-accelerate-destruction-of-abandoned-chemical-weap/).
+For the paperwork and the cost in one place, see China urges Japan to accelerate destruction of abandoned chemical weapons.
 
-For the paperwork and the cost in one place, see [China's Nanjing Port sees surge in vehicle exports](/guide/china-s-nanjing-port-sees-surge-in-vehicle-exports/).
+For the paperwork and the cost in one place, see China's Nanjing Port sees surge in vehicle exports.
 
-For the paperwork and the cost in one place, see [New growth drivers fuel China's industrial profit gains](/guide/new-growth-drivers-fuel-china-s-industrial-profit-gains/).
+For the paperwork and the cost in one place, see New growth drivers fuel China's industrial profit gains.
 
-For the paperwork and the cost in one place, see [Tetra Pak ordered to pay record damages in China antitrust case](/guide/tetra-pak-ordered-to-pay-record-damages-in-china-antitrust-case/).
+For the paperwork and the cost in one place, see Tetra Pak ordered to pay record damages in China antitrust case.
 
-For the paperwork and the cost in one place, see [Beyond the gibbons, China's tropical rainforest regains its rhythm](/guide/beyond-the-gibbons-china-s-tropical-rainforest-regains-its-rhythm/).
+For the paperwork and the cost in one place, see Beyond the gibbons, China's tropical rainforest regains its rhythm.

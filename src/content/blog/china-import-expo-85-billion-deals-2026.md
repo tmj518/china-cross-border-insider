@@ -186,6 +186,6 @@ For the paperwork and the cost in one place, see China willing to further boost 
 
 For the paperwork and the cost in one place, see China's APEC journey witnesses quarter-century pursuit of shared prosperity with wider world.
 
-For the paperwork and the cost in one place, see [Intended deals top 175 bln yuan at China Hi-Tech Fair](/guide/intended-deals-top-175-bln-yuan-at-china-hi-tech-fair/).
+For the paperwork and the cost in one place, see Intended deals top 175 bln yuan at China Hi-Tech Fair.
 
-For the paperwork and the cost in one place, see [Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew](/guide/pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr/).
+For the paperwork and the cost in one place, see Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew.

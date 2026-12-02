@@ -175,4 +175,4 @@ Before the rules apply on **17 January 2028**, the numbers point to a clear plan
 
 The notification volumes behind this forecast are in [2025 EU FDI screening notification volumes and 15-day closure rates](/blog/eu-fdi-screening-2025-notification-rates-importer-compliance-2026/) and in [the 40 percent jump in notifications](/blog/eu-fdi-screening-2025-notification-rates-importer-compliance-2026/).
 
-For the paperwork and the cost in one place, see [Getting a Chinese Phone Number as a Foreigner](/guide/china-sim-card-phone-number-foreigner/).
+For the paperwork and the cost in one place, see Getting a Chinese Phone Number as a Foreigner.

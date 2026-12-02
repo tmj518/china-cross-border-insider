@@ -131,18 +131,18 @@ The table in the section above maps each question in a return to the party who a
 
 The refund on a return to China is the supplier's, and the only thing the seller controls is how the goods are declared on the way back. Get that wrong and nothing else can be fixed; get it right and the commercial conversation with the supplier is about freight and replacement price, which is a conversation the seller can actually win.
 
-For the paperwork and the cost in one place, see [The Health Check Behind a China Residence Permit](/guide/foreigner-health-check-residence-permit/).
+For the paperwork and the cost in one place, see The Health Check Behind a China Residence Permit.
 
-For the paperwork and the cost in one place, see [China residence permit application form](/guide/residence-permit-application-form/).
+For the paperwork and the cost in one place, see China residence permit application form.
 
-For the paperwork and the cost in one place, see [China tax refund foreigners](/guide/tax-refund-foreigners/).
+For the paperwork and the cost in one place, see China tax refund foreigners.
 
-For the paperwork and the cost in one place, see [China residence permit application](/guide/residence-permit-application/).
+For the paperwork and the cost in one place, see China residence permit application.
 
-For the paperwork and the cost in one place, see [China home permit application](/guide/home-permit-application/).
+For the paperwork and the cost in one place, see China home permit application.
 
-For the paperwork and the cost in one place, see [China home return permit application](/guide/home-return-permit-application/).
+For the paperwork and the cost in one place, see China home return permit application.
 
-For the paperwork and the cost in one place, see [China home return permit application hong kong](/guide/home-return-permit-application-hong-kong/).
+For the paperwork and the cost in one place, see China home return permit application hong kong.
 
-For the paperwork and the cost in one place, see [Alipay application](/guide/alipay-application/).
+For the paperwork and the cost in one place, see Alipay application.

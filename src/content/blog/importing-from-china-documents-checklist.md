@@ -229,4 +229,4 @@ So the document set is no longer administration. It is the cheapest part of the 
 
 For the paperwork and the cost in one place, see China's second homegrown large cruise ship starts first trial voyage.
 
-For the paperwork and the cost in one place, see [China launches Shenzhou-24 spaceship, opening Tiangong space station to first foreign astronaut](/guide/china-launches-shenzhou-24-spaceship-opening-tiangong-space-station-to/).
+For the paperwork and the cost in one place, see China launches Shenzhou-24 spaceship, opening Tiangong space station to first foreign astronaut.

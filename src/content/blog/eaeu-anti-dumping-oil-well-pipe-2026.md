@@ -212,22 +212,22 @@ A ten-year-old rate range that did not change is not the story, and reading the 
 
 For an importer, the question is not what the duty is. It is which rate your supplier attracts, whether that supplier still holds an undertaking, and what the answer does to your landed cost before the order is placed. Ask it in writing, and ask it about the exporting entity rather than the brand.
 
-For the paperwork and the cost in one place, see [Renewing a Chinese Driving Licence](/guide/china-driving-licence-renewal/).
+For the paperwork and the cost in one place, see Renewing a Chinese Driving Licence.
 
-For the paperwork and the cost in one place, see [Getting a Chinese Phone Number as a Foreigner](/guide/china-sim-card-phone-number-foreigner/).
+For the paperwork and the cost in one place, see Getting a Chinese Phone Number as a Foreigner.
 
-For the paperwork and the cost in one place, see [Open chinese bank account](/guide/open-chinese-bank-account/).
+For the paperwork and the cost in one place, see Open chinese bank account.
 
-For the paperwork and the cost in one place, see [Chinese residence permit requirements](/guide/residence-permit-requirements/).
+For the paperwork and the cost in one place, see Chinese residence permit requirements.
 
 For the paperwork and the cost in one place, see Chinese motorcycle brands rev up European market, forging deeper industrial ties.
 
-For the paperwork and the cost in one place, see [Chinese residence permit](/guide/chinese-residence-permit/).
+For the paperwork and the cost in one place, see Chinese residence permit.
 
 For the paperwork and the cost in one place, see Chinese medical team conducts health outreach in Sierra Leone.
 
 For the paperwork and the cost in one place, see Chinese VP attends COP31 Antalya Leaders' Summit.
 
-For the paperwork and the cost in one place, see [Xi says joint space exploration by Chinese, Pakistani astronauts vivid embodiment of deep-rooted friendship](/guide/xi-says-joint-space-exploration-by-chinese-pakistani-astronauts-vivid-/).
+For the paperwork and the cost in one place, see Xi says joint space exploration by Chinese, Pakistani astronauts vivid embodiment of deep-rooted friendship.
 
-For the paperwork and the cost in one place, see [Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew](/guide/pakistani-pm-holds-space-ground-call-with-pakistani-astronaut-sends-gr/).
+For the paperwork and the cost in one place, see Pakistani PM holds space-ground call with Pakistani astronaut, sends greetings to Chinese crew.
