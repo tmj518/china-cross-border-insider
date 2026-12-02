@@ -213,6 +213,8 @@ term:
 
 Substitute the standard rate for your own tariff line, and the value of your own consignment. The zero is the published part; everything else follows from those two inputs.
 
+For the same question approached from another angle, see [china visa free 49 countries extended](/blog/china-visa-free-49-countries-extended-2028/).
+
 ## The point
 
 The announcement is four sentences and the substance is in a 147-page annex, which is why the headline travels and the coverage does not. Read the annex and the measure is narrower and more specific than "China opens its market to Africa": 1,344 lines, all in the farm and food chapters, 20 named countries, and a term that ends on 30 April 2028.

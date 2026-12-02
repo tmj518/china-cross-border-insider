@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -1718,6 +1718,73 @@
       ],
       "articleSlugs": [
         "china-logistics-cost-gdp-13-1-percent-2030"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "counterpoint-research",
+      "source": "Counterpoint Research",
+      "figures": [
+        {
+          "articleSlug": "china-export-controls-legged-robots-december-2026",
+          "articleNum": 515,
+          "value": "35,000 units",
+          "unit": "global quadruped robot shipments in H1 2026",
+          "period": "H1 2026",
+          "source": "Counterpoint Research",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-export-controls-legged-robots-december-2026",
+          "articleNum": 515,
+          "value": "46,000",
+          "unit": "global quadruped robot shipments in 2025",
+          "period": "2025",
+          "source": "Counterpoint Research",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-export-controls-legged-robots-december-2026",
+          "articleNum": 515,
+          "value": "90 percent",
+          "unit": "Chinese manufacturers' share of global quadruped robot market",
+          "period": "H1 2026",
+          "source": "Counterpoint Research",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-export-controls-legged-robots-december-2026",
+          "articleNum": 515,
+          "value": "37 percent",
+          "unit": "Unitree Robotics' share of global quadruped robot market",
+          "period": "H1 2026",
+          "source": "Counterpoint Research",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-export-controls-legged-robots-december-2026",
+          "articleNum": 515,
+          "value": "90,000 units",
+          "unit": "expected global quadruped robot shipments in 2026",
+          "period": "2026",
+          "source": "Counterpoint Research",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-export-controls-legged-robots-december-2026",
+          "articleNum": 515,
+          "value": "$1.5 billion",
+          "unit": "annual industry revenue forecast",
+          "period": "2026",
+          "source": "Counterpoint Research",
+          "retrieved": "2026-12-02"
+        }
+      ],
+      "articleNums": [
+        515
+      ],
+      "articleSlugs": [
+        "china-export-controls-legged-robots-december-2026"
       ],
       "modelOutput": false
     },
@@ -3856,6 +3923,55 @@
       ],
       "articleSlugs": [
         "vietnam-polyester-yarn-sunset-review-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "2026-12-01",
+      "source": "外交部领事服务网通知，2026-12-01",
+      "figures": [
+        {
+          "articleSlug": "china-visa-free-49-countries-extended-2028",
+          "articleNum": 505,
+          "value": "49",
+          "unit": "countries on the unilateral visa-free list",
+          "period": "extension published 1 December 2026",
+          "source": "外交部领事服务网通知，2026-12-01",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-visa-free-49-countries-extended-2028",
+          "articleNum": 505,
+          "value": "31",
+          "unit": "December 2028, 24:00, the new end of the policy",
+          "period": "extension published 1 December 2026",
+          "source": "外交部领事服务网通知，2026-12-01",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-visa-free-49-countries-extended-2028",
+          "articleNum": 505,
+          "value": "30",
+          "unit": "days, maximum visa-free stay",
+          "period": "per entry, from the notice",
+          "source": "外交部领事服务网通知，2026-12-01",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-visa-free-49-countries-extended-2028",
+          "articleNum": 505,
+          "value": "5",
+          "unit": "permitted purposes: business, tourism, visiting relatives, exchange visits, transit",
+          "period": "from the notice",
+          "source": "外交部领事服务网通知，2026-12-01",
+          "retrieved": "2026-12-02"
+        }
+      ],
+      "articleNums": [
+        505
+      ],
+      "articleSlugs": [
+        "china-visa-free-49-countries-extended-2028"
       ],
       "modelOutput": false
     },

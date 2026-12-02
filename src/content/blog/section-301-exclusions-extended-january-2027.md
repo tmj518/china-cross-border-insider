@@ -127,6 +127,8 @@ The extension is 178 exclusions, two HTSUS headings, and a window that runs from
 
 For the same question approached from another angle, see [us port fees chinese ships suspended january](/blog/us-port-fees-chinese-ships-suspended-january-2027/).
 
+For the same question approached from another angle, see [china visa free 49 countries extended](/blog/china-visa-free-49-countries-extended-2028/).
+
 ## Related reading
 
 The duty arithmetic behind a landed-cost quote is worked through in [EU CBAM cost per tonne for Chinese steel and aluminium](/blog/eu-cbam-cost-per-tonne-chinese-steel-aluminium-2026/), and the earlier exclusion deadline was covered when it fell due. If your goods move by post rather than by entry, [the US low-value shipment entry rule](/blog/us-low-value-shipment-entry-rule-2026/) covers the parallel change.

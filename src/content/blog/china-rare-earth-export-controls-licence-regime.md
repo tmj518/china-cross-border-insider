@@ -181,6 +181,8 @@ Substitute your own value, capital cost and storage rate. The larger number is n
 
 For the same question approached from another angle, see [china services trade plan   importer export opportunities](/blog/china-services-trade-plan-2026-2030-importer-export-opportunities/).
 
+For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
+
 ## The point
 
 China has turned strategic materials into a licence-administered supply chain, and the administration is the point. It does not need a dramatic ban to change behaviour: a licence file, a traceability record and a cautious exporter do the work quietly, and they do it per shipment rather than per announcement. The November 2026 window is the next scheduled decision, and the correct preparation for it is not a legal watch — it is knowing, in writing, what your supplier needs from you before they will quote at all.

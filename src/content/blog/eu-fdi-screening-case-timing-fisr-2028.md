@@ -137,6 +137,8 @@ Importers should therefore put the 15-day figure in the base closing timetable o
 
 > Also read: [China to auction 600 billion yuan of 91-day discount](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/)
 
+> Also read: [China's new export controls on legged robots: what](/blog/china-export-controls-legged-robots-december-2026/)
+
 ## For you
 
 - **Importers signing an EU acquisition before 17 January 2028:** place the 15-day fast-closure figure in the base timetable and add a separate completion condition for in-depth assessment.

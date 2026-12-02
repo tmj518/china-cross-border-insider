@@ -82,6 +82,8 @@ The fee is published by the individual mission or visa application service centr
 
 For the commercial side of the same trip — what the goods you are going to inspect will cost once they land — see China's 2026-2030 services trade plan, which sets out the direction of China's services opening over the plan period.
 
+For the same question approached from another angle, see [china visa free 49 countries extended](/blog/china-visa-free-49-countries-extended-2028/).
+
 ## How confident
 
 - **What we know:** The M visa is the business and commercial category, and the fee is levied by the mission or visa application service centre handling the application rather than set as one national price. The document set and the step order above follow the standard application procedure, and the blocking conditions are the ordinary intake failures.

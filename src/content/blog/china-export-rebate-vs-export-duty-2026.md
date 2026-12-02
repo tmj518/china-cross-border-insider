@@ -158,6 +158,8 @@ For an importer the practical difference is which of the two reaches your line. 
 
 For the same question approached from another angle, see [china services trade plan   importer export opportunities](/blog/china-services-trade-plan-2026-2030-importer-export-opportunities/).
 
+For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
+
 ## FAQ
 
 ### Is an export duty the same thing as removing an export tax rebate?
