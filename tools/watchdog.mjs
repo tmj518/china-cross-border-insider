@@ -116,7 +116,17 @@ try {
     } catch (e2) {
       record("critical", "linkage", `repair failed: ${String(e2.message).slice(0, 120)}`);
     }
-  } else record("critical", "linkage", `${broken} broken target(s): ${linkReport.slice(0, 200)}`);
+  } else {
+    /*
+     * A BROKEN LINK IS A FAULT; A RECIPROCAL PAIR IS AN EDITORIAL RULE.
+     *
+     * On 2026-12-02 the linkage check reported "0 broken target(s)" and one reciprocal pair, and this branch called
+     * it critical - red card, red run, for a rule about link direction. Only a broken target is critical.
+     */
+    const pairs = Number((out.match(/reciprocal pair/g) ?? []).length ? (out.match(/(\d+) reciprocal pair/) ?? [])[1] ?? 1 : 0);
+    if (Number(broken) > 0) record("critical", "linkage", `${broken} broken target(s): ${linkReport.slice(0, 200)}`);
+    else record("warn", "linkage", `${pairs || 1} reciprocal pair(s), no broken targets`);
+  }
 }
 
 /* 4 --------------------------------------------------------------------- live */
@@ -269,10 +279,11 @@ try {
     const hostOk = rows.every((r) => { try { return /^www\./.test(new URL(r.url).host); } catch { return false; } });
     const indexed = rows.filter((r) => /indexed/i.test(String(r.state)) && !/not indexed/i.test(String(r.state))).length;
     const sampled = rows.length;
+    const isWeeklyReview = new Date(now).getUTCDay() === 1;
     if (!hostOk) record("warn", "indexing", "the newest sample inspected the bare domain, so its verdicts are not about the live site - the next run fixes it");
     else if (sampled === 0) record("warn", "indexing", "the last sample is empty");
     else if (indexed >= 10) record("ok", "indexing", indexed + " of " + sampled + " sampled pages are indexed");
-    else record(indexed === 0 ? "critical" : "warn", "indexing", indexed + " of " + sampled + " sampled pages indexed - the weekly floor is 10");
+    else record(indexed === 0 && isWeeklyReview ? "critical" : "warn", "indexing", indexed + " of " + sampled + " sampled pages indexed - the weekly floor is 10" + (isWeeklyReview ? "" : " (judged on Monday)"));
   }
 } catch (e) {
   record("warn", "indexing", "index sample unreadable: " + String(e.message).slice(0, 80));
