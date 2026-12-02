@@ -65,6 +65,15 @@ const ROOT = resolve(import.meta.dirname, "..");
       return kept.length ? kept : ["relocating"];
     };
 const QUEUE_FILE = join(ROOT, "data", "guide-queue.json");
+/*
+ * A GUIDE UNDER 900 WORDS IS A NEWS SUMMARY.
+ *
+ * 2026-11-29..12-01 the C line and the fallback published seven guides of 233-406 words carrying no figures and no
+ * sources - Xinhua-style event copy. The operator's read was right: Google is not indexing them because they are
+ * not worth indexing. The length floor was written into qa-check on 2026-12-01, but the rule keys on publishDate
+ * and these files carry none, so it never fired. This is the gate that cannot be skipped.
+ */
+const GUIDE_MIN_WORDS = 900;
 const DRAFT_DIR = join(ROOT, "data", "drafts-c");
 const GUIDE_DIR = join(ROOT, "src", "content", "guide");
 const RUN_DIR = join(ROOT, "data", "runs");
@@ -618,6 +627,15 @@ async function attempt(topic) {
     '  "steps": [{"action": "short imperative", "detail": "one sentence"}]',
     "}",
     "Three to five sections. Five to eight steps.",
+    /*
+     * THE LENGTH IS PART OF THE BRIEF, NOT A CHECK APPLIED AFTERWARDS.
+     *
+     * The line produced 233-406 word guides for three days because nothing in the brief asked for more. A guide
+     * has to be long enough to answer the question: 900 to 1,200 words of prose, which is roughly five sections
+     * of 180-240 words each. The refusal in buildGuide is the backstop, not the plan.
+     */
+    "Total prose: 900-1,200 words. Each section 180-240 words. Do not pad: if a section cannot carry that many",
+    "words of substance, write a different section that can.",
   ].join("\n");
 
   const writeOnce = async (extra) => {
@@ -774,6 +792,19 @@ async function attempt(topic) {
   }
 
   mkdirSync(DRAFT_DIR, { recursive: true });
+  /*
+   * THE LENGTH FLOOR IS ENFORCED HERE, BEFORE ANYTHING IS WRITTEN.
+   *
+   * Seven guides of 233-406 words shipped between 2026-11-29 and 2026-12-01. A guide that short is a news
+   * summary with a procedural label, and it is the reason the index has stayed at zero. The qa-check rule cannot
+   * carry this for old files, so the refusal happens at the moment of writing.
+   */
+  const proseWords = (markdown.replace(/^---[\s\S]*?---/, "").match(/\b[A-Za-z][A-Za-z'-]*\b/g) ?? []).length;
+  if (proseWords < GUIDE_MIN_WORDS) {
+    log(`  refused: ${proseWords} prose words, the floor is ${GUIDE_MIN_WORDS} - a shorter page is a news summary`);
+    return { ok: false, slug: topic.slug, reason: "too short: " + proseWords + " words" };
+  }
+
   writeFileSync(join(DRAFT_DIR, `${topic.slug}.md`), markdown, "utf8");
 
   mkdirSync(GUIDE_DIR, { recursive: true });
