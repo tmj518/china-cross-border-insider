@@ -72,6 +72,8 @@ An application stops when the employer is not eligible to sponsor, when the posi
 
 Applications come back most often for document defects rather than for substantive refusal: a passport that does not match the name on the other records, a qualification that has not been authenticated or translated, an employer document that does not tie the candidate to the specific position, or a file assembled in the wrong sequence. Each of these is correctable, which is why the procedure is worth following in order rather than assembling the file and hoping it passes.
 
+For the same question approached from another angle, see [china visa free 49 countries extended](/blog/china-visa-free-49-countries-extended-2028/).
+
 ## How confident
 
 - **What we know:** The route is a two-part process - a work permit sponsored by the employer, followed by a work visa and residence permit - administered by the foreign expert authority and the exit-entry authority. The file is built from the candidate's identity documents, the candidate's qualification and experience records, and the employer's registration and sponsorship documents, and the position's category determines the exact contents. These are the structural facts of the route as described above.

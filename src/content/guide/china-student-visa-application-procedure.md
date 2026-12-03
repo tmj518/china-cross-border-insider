@@ -90,6 +90,8 @@ The fee for the visa itself is set by the mission that receives the application,
 - **What we do not know:** the fee, the processing time, and the validity period granted. The official pages reached in this run did not publish these, and no figure is stated here rather than an estimate being supplied.
 - **How to check:** the fee schedule and document list published by the Chinese embassy or consulate that will receive the application, and the admissions office of the accepting institution, which issues the study-related document.
 
+For the same question approached from another angle, see [china visa free 49 countries extended](/blog/china-visa-free-49-countries-extended-2028/).
+
 ## Related reading
 
 This procedure sits alongside the site's work on Chinese import controls, which follows the same discipline of reading the primary document rather than a summary of it: China dual-use export control suspension extension.
