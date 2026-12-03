@@ -619,7 +619,11 @@
       "why": "",
       "directionMix": {
         "within-china": 54
-      }
+      },
+      "produced": "published",
+      "producedAt": "2026-12-03",
+      "slug": "china-student-visa-x-application-procedure-2026-12",
+      "publishedOn": "2026-12-03"
     }
   ],
   "intents": [

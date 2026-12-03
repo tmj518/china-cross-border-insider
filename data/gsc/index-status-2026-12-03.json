@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-03T01:22:42.528Z",
+  "at": "2026-12-03T12:25:10.834Z",
   "site": "sc-domain:landedmath.com",
   "recentDays": 7,
   "sampled": 13,
   "counts": {
-    "URL is unknown to Google": 10,
-    "Discovered - currently not indexed": 3
+    "URL is unknown to Google": 9,
+    "Discovered - currently not indexed": 4
   },
   "rows": [
     {
@@ -40,13 +40,13 @@
     },
     {
       "url": "https://www.landedmath.com/blog/china-logistics-cost-gdp-13-1-percent-2030/",
-      "state": "Discovered - currently not indexed",
+      "state": "URL is unknown to Google",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
     {
       "url": "https://www.landedmath.com/blog/china-lng-carrier-delivery-record-16-months-2026/",
-      "state": "Discovered - currently not indexed",
+      "state": "URL is unknown to Google",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
@@ -58,13 +58,13 @@
     },
     {
       "url": "https://www.landedmath.com/blog/beijing-irkutsk-train-fares-2026/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
     {
       "url": "https://www.landedmath.com/blog/section-301-exclusions-extended-january-2027/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
@@ -76,7 +76,7 @@
     },
     {
       "url": "https://www.landedmath.com/blog/tris-antidumping-scope-third-country-reprocessing-2026/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },

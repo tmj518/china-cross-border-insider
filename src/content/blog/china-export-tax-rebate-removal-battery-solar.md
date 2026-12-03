@@ -183,6 +183,8 @@ Substitute your own unit FOB and your supplier's passthrough share. The $3.60 fi
 
 For the same question approached from another angle, see [china services trade plan   importer export opportunities](/blog/china-services-trade-plan-2026-2030-importer-export-opportunities/).
 
+For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
+
 ## The point
 
 This is a domestic Chinese tax decision whose cost lands on an importer's invoice, which is precisely why it escapes notice. The first three points went by quietly in April. The remaining six arrive on 1 January 2027, and unlike most price movements this one is published, dated, and known to both sides of the table. That makes the next few weeks the cheapest window you will get to fix the number, because a supplier pricing a committed order today is making a different decision from one pricing a spot enquiry in January.
