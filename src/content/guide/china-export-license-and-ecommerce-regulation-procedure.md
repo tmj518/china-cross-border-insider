@@ -74,6 +74,8 @@ None of these is a question of eligibility. Each is a question of sequence and o
 
 For the same question approached from another angle, see [china services trade plan   importer export opportunities](/blog/china-services-trade-plan-2026-2030-importer-export-opportunities/).
 
+For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
+
 ## What this means for a purchase order
 
 Before confirming an order with a Chinese seller, ask for the business licence and check that its scope covers the goods. Then ask which of the two regimes applies: goods leaving China, goods sold inside China, or both. A seller who answers only the first question has not answered the second, and the gap surfaces at the port or at the platform, not at the negotiation.

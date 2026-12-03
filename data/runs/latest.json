@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T23:21:22.444Z",
+  "at": "2026-12-03T23:21:16.658Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "71 previous run(s), last 2026-12-01T23:21:16.256Z (PUBLISHED-DEGRADED)"
+      "detail": "72 previous run(s), last 2026-12-02T23:21:22.444Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "3 of 15 net-new this week"
+      "detail": "4 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,12 +28,12 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-export-controls-legged-robots-december-2026, 7 verified figure(s)"
+      "detail": "proposed china-91-day-discount-treasury-december-2026-yield, 6 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "inbound precheck",
@@ -43,37 +43,22 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-export-controls-legged-robots-december-2026.md"
-    },
-    {
-      "name": "reviewer",
-      "ok": false,
-      "detail": "REJECTED: L1 1 gate failure(s): structural gates — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
-    },
-    {
-      "name": "inbound precheck",
-      "ok": true,
-      "detail": "every internal link resolves"
-    },
-    {
-      "name": "writer (revision 1)",
-      "ok": true,
-      "detail": "draft at /data/drafts/china-export-controls-legged-robots-december-2026.md"
-    },
-    {
-      "name": "reviewer (revision 1)",
-      "ok": true,
-      "detail": "APPROVED: L5 10 issue(s), 10 with a citation"
+      "detail": "draft at /data/drafts/china-91-day-discount-treasury-december-2026-yield.md"
     },
     {
       "name": "reviewer",
       "ok": true,
-      "detail": "10 objection(s), advisory only - publishing"
+      "detail": "APPROVED: L5 8 issue(s), 8 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "8 objection(s), advisory only - publishing"
     },
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/china-export-controls-legged-robots-december-2026.md"
+      "detail": "staged at src/content/blog/china-91-day-discount-treasury-december-2026-yield.md"
     },
     {
       "name": "registry",
@@ -93,75 +78,75 @@
   ],
   "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "reviewer: 10 objection(s), advisory - published anyway"
+    "reviewer: 8 objection(s), advisory - published anyway"
   ],
-  "article": "china-export-controls-legged-robots-december-2026",
+  "article": "china-91-day-discount-treasury-december-2026-yield",
   "commit": null,
   "usage": {
-    "calls": 10,
-    "failed": 2,
-    "usd": 0.0213,
-    "promptTokens": 100427,
-    "completionTokens": 12621
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0394,
+    "promptTokens": 95890,
+    "completionTokens": 12292
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 0,
-    "trade-policy": 3,
+    "trade-policy": 4,
     "supply-chain": 0,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    ccpit-article                6331B  article archived",
-    "  ok    ccpit-article                6224B  article archived",
     "  skip  mof-notices-article             0B  not usable",
     "  ok    mof-notices-article         19907B  article archived",
-    "  skip  mof-notices-article             0B  not usable",
+    "  ok    mof-notices-article         20850B  article archived",
+    "  ok    gov-en-policies-article     16197B  article archived",
     "  ok    gov-en-policies-article     15110B  article archived",
     "  ok    gov-en-policies-article     17445B  article archived",
-    "  ok    gov-en-policies-article     17107B  article archived",
     "  ok    gov-disclosure-article      67395B  article archived",
     "  ok    gov-disclosure-article      36367B  article archived",
     "  ok    gov-disclosure-article      34871B  article archived",
     "  ok    eu-trade-news-article       76282B  article archived",
-    "  ok    eu-trade-news-article       77653B  article archived",
-    "  fresh     : 1 article(s) dated today, newest 2026-12-03",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-03",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 959 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3513 characters but no document structure, trying the next one",
-    "  stream      : SSE, 928 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3349 characters but no document structure, trying the next one",
-    "  stream      : SSE, 981 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3598 characters but no document structure, trying the next one",
-    "  spent   : ~0.0067  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 1038 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2967 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1171 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3339 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1069 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3161 characters but no document structure, trying the next one",
+    "  spent   : ~0.0196  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : china-export-controls-legged-robots-december-2026",
-    "  keyword : China legged robot export controls December 2026",
+    "  slug    : china-91-day-discount-treasury-december-2026-yield",
+    "  keyword : China 91-day discount treasury bill December 2026 600 billion yuan",
     "  duplicate check: score 0",
-    "  slug    : china-export-controls-legged-robots-december-2026",
-    "  keyword : China legged robot export controls December 2026",
+    "  slug    : china-91-day-discount-treasury-december-2026-yield",
+    "  keyword : China 91-day discount treasury bill December 2026 600 billion yuan",
     "  category: trade-policy",
-    "  figures : 7",
+    "  figures : 6",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0067",
+    "  spend this run: ~$0.0196",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
   "reviewAdvisory": [
-    "The draft converts a market-share figure into a claim that a specific importer's shipment is 'in scope', but the announcement does not define scope and the 37 percent share says nothing about whether any given product is controlled.",
-    "The 90 percent share is a market-share figure, not a measure of how much supply falls under the controls, and the draft presents it as if it established that most shipments are covered.",
-    "The body repeatedly says the announcement's text and technical criteria are not available and that the account rests on a China Daily report, yet the confidence section labels the issuance and effective date as 'Confirmed' rather than as reported second-hand.",
-    "The single-source disclosure appears only in the confidence section while the body states the market figures as established fact; the disclosure belongs where the figures are first used.",
-    "The draft asserts how Chinese export controls are enforced and that a shipment 'is likely to be held', a process claim the supplied evidence does not contain and the announcement is said to be silent on.",
-    "Storage and demurrage costs are asserted as a consequence without any figure or document supporting them, and the article elsewhere declares it carries no cost figures."
+    "The draft links to a November 2026 article on the same instrument, but the supplied evidence contains no such page and the figures given cover only the December 78th issue, so the link target is unverified and the article risks being a second piece on an event already covered.",
+    "The five-part figure record requires a unit (days), but the record gives a description of what the number measures instead, so the 91-day value has no unit record.",
+    "The record for 600亿元 gives a description rather than a unit (yuan), so the face-value figure lacks its unit record.",
+    "The record for 2026年12月3日 gives a description rather than a unit (date), so the accrual date lacks its unit record.",
+    "The record for 2027年3月4日 gives a description rather than a unit (date), so the maturity date lacks its unit record.",
+    "The record for 2026年12月7日 gives a description rather than a unit (date), so the listing date lacks its unit record."
   ],
-  "seconds": 332
+  "seconds": 104
 }

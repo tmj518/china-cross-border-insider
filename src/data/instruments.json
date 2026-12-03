@@ -2126,6 +2126,73 @@
       "modelOutput": false
     },
     {
+      "id": "ministry-of-finance-of-the-prc-notice-2026-255",
+      "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
+      "figures": [
+        {
+          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
+          "articleNum": 516,
+          "value": "91天",
+          "unit": "tenor of the discount treasury bill",
+          "period": "December 2026 issuance",
+          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
+          "retrieved": "2026-12-03"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
+          "articleNum": 516,
+          "value": "600亿元",
+          "unit": "competitive-tender face value total",
+          "period": "December 2026 issuance",
+          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
+          "retrieved": "2026-12-03"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
+          "articleNum": 516,
+          "value": "2026年12月3日",
+          "unit": "interest accrual start date",
+          "period": "December 2026 issuance",
+          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
+          "retrieved": "2026-12-03"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
+          "articleNum": 516,
+          "value": "2027年3月4日",
+          "unit": "maturity / redemption date at par",
+          "period": "December 2026 issuance",
+          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
+          "retrieved": "2026-12-03"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
+          "articleNum": 516,
+          "value": "0.002元",
+          "unit": "bid price increment",
+          "period": "December 2026 issuance",
+          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
+          "retrieved": "2026-12-03"
+        },
+        {
+          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
+          "articleNum": 516,
+          "value": "2026年12月7日",
+          "unit": "listing / trading start date",
+          "period": "December 2026 issuance",
+          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
+          "retrieved": "2026-12-03"
+        }
+      ],
+      "articleNums": [
+        516
+      ],
+      "articleSlugs": [
+        "china-91-day-discount-treasury-december-2026-yield"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "ministry-of-finance-notice-2026-251",
       "source": "Ministry of Finance, Notice 财办债〔2026〕251号",
       "figures": [

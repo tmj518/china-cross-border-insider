@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-02T23:21:22.444Z",
+  "lastRun": "2026-12-03T23:21:16.658Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-export-controls-legged-robots-december-2026",
-  "runs": 72,
-  "published": 57,
+  "lastArticle": "china-91-day-discount-treasury-december-2026-yield",
+  "runs": 73,
+  "published": 58,
   "lastUsage": {
-    "calls": 10,
-    "failed": 2,
-    "usd": 0.0213,
-    "promptTokens": 100427,
-    "completionTokens": 12621
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0394,
+    "promptTokens": 95890,
+    "completionTokens": 12292
   }
 }

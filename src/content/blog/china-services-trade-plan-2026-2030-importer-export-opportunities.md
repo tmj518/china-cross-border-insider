@@ -170,6 +170,8 @@ Offshore R&D services: 86.56 billion yuan, up 8.3% (China Daily)
 No additional arithmetic performed. All figures are as stated in the source articles.
 ```
 
+For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
+
 ## The point
 
 China's 2026-2030 services trade plan sets the direction for a market that reached 5,768.77 billion yuan in the first three quarters of 2026. The figures show growth — 8.5 percent overall, 14.8 percent for exports — and a deficit of 1,225.97 billion yuan that signals demand for foreign services. The plan does not state specific prices or market access terms. It signals where the market is going: knowledge-intensive services, R&D, and exports. An importer or service provider should size the opportunity from the figures and watch for the plan's implementation details.

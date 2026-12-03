@@ -123,6 +123,8 @@ The fourth use is the beef figure. The 500 million Canadian dollars projected fo
 
 > Also read: [China's new export controls on legged robots: what](/blog/china-export-controls-legged-robots-december-2026/)
 
+> Also read: [China's 91-day discount treasury bill of December](/blog/china-91-day-discount-treasury-december-2026-yield/)
+
 ## For you
 
 - **Canadian importers of Chinese steel and aluminium:** rebuild the duty line in your landed-cost model to run the remission through 2028 and carry the full duty from 2029, so the cliff is visible in the model rather than discovered at renewal.
