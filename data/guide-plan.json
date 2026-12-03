@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T07:20:35.453Z",
+  "at": "2026-12-03T07:20:33.935Z",
   "days": 90,
   "gsc": true,
   "plan": [
@@ -64,45 +64,6 @@
         "jointly",
         "explore",
         "paths"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China's manufacturing PMI edges up as production returns to expansion",
-      "query": "China's manufacturing PMI edges up as production returns to expansion",
-      "status": "queued",
-      "evidence": "demand matrix: \"China's manufacturing PMI edges up as production returns to expansion\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China's",
-        "manufacturing",
-        "edges",
-        "production",
-        "returns"
       ],
       "facts": [],
       "mustSay": [],
@@ -297,6 +258,45 @@
         "committed",
         "integrating",
         "with"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China's top political advisor accompanies DPRK top leader on visit to Tianjin",
+      "query": "China's top political advisor accompanies DPRK top leader on visit to Tianjin",
+      "status": "queued",
+      "evidence": "demand matrix: \"China's top political advisor accompanies DPRK top leader on visit to Tianjin\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China's",
+        "political",
+        "advisor",
+        "accompanies",
+        "DPRK"
       ],
       "facts": [],
       "mustSay": [],

@@ -1,27 +1,27 @@
 {
-  "at": "2026-12-02T07:21:39.670Z",
+  "at": "2026-12-03T07:20:34.254Z",
   "streaks": {
-    "c": {
-      "verdict": "PUBLISHED",
-      "count": 4,
-      "at": "2026-12-02T07:21:39.631Z"
-    },
     "fallback": {
       "verdict": "PUBLISHED",
-      "count": 5,
+      "count": 4,
       "at": "2026-12-02T01:21:37.878Z"
+    },
+    "c": {
+      "verdict": "PUBLISHED",
+      "count": 3,
+      "at": "2026-12-02T07:21:39.631Z"
     },
     "script": {
       "verdict": "PUBLISHED-DEGRADED",
       "count": 1,
-      "at": "2026-12-01T23:21:16.256Z"
+      "at": "2026-12-02T23:21:22.444Z"
     }
   },
   "lastRun": {
-    "at": "2026-12-02T07:21:39.631Z",
-    "route": "c",
-    "verdict": "PUBLISHED",
-    "article": "china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion"
+    "at": "2026-12-02T23:21:22.444Z",
+    "route": "script",
+    "verdict": "PUBLISHED-DEGRADED",
+    "article": "china-export-controls-legged-robots-december-2026"
   },
   "metrics": {
     "files": 1,
@@ -42,8 +42,8 @@
     ]
   },
   "warnings": [
-    "c has ended PUBLISHED 4 runs in a row.",
-    "fallback has ended PUBLISHED 5 runs in a row.",
+    "fallback has ended PUBLISHED 4 runs in a row.",
+    "c has ended PUBLISHED 3 runs in a row.",
     "The last run had 212 failures no fallback recovered ({\"no provider key present\":205,\"HTTP 401\":6,\"network timeout\":1}). Recovered failures are a fact about the route; unrecovered ones are a fault in the run."
   ]
 }
