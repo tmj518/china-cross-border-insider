@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-03T07:20:34.254Z",
+  "at": "2026-12-04T07:20:48.358Z",
   "streaks": {
     "fallback": {
       "verdict": "PUBLISHED",
-      "count": 4,
-      "at": "2026-12-02T01:21:37.878Z"
+      "count": 5,
+      "at": "2026-12-04T01:21:26.587Z"
     },
     "c": {
       "verdict": "PUBLISHED",
@@ -14,14 +14,14 @@
     "script": {
       "verdict": "PUBLISHED-DEGRADED",
       "count": 1,
-      "at": "2026-12-02T23:21:22.444Z"
+      "at": "2026-12-03T23:21:16.658Z"
     }
   },
   "lastRun": {
-    "at": "2026-12-02T23:21:22.444Z",
-    "route": "script",
-    "verdict": "PUBLISHED-DEGRADED",
-    "article": "china-export-controls-legged-robots-december-2026"
+    "at": "2026-12-04T01:21:26.587Z",
+    "route": "fallback",
+    "verdict": "PUBLISHED",
+    "article": "china-asean-jointly-explore-new-paths-for-promoting-health-through-spo"
   },
   "metrics": {
     "files": 1,
@@ -42,7 +42,7 @@
     ]
   },
   "warnings": [
-    "fallback has ended PUBLISHED 4 runs in a row.",
+    "fallback has ended PUBLISHED 5 runs in a row.",
     "c has ended PUBLISHED 3 runs in a row.",
     "The last run had 212 failures no fallback recovered ({\"no provider key present\":205,\"HTTP 401\":6,\"network timeout\":1}). Recovered failures are a fact about the route; unrecovered ones are a fault in the run."
   ]

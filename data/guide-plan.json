@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T07:20:33.935Z",
+  "at": "2026-12-04T07:20:31.512Z",
   "days": 90,
   "gsc": true,
   "plan": [
@@ -25,45 +25,6 @@
         "building",
         "North",
         "China's"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "china-asean-jointly-explore-new-paths-for-promoting-health-through-spo",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China, ASEAN jointly explore new paths for promoting health through sports",
-      "query": "China, ASEAN jointly explore new paths for promoting health through sports",
-      "status": "queued",
-      "evidence": "demand matrix: \"China, ASEAN jointly explore new paths for promoting health through sports\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China,",
-        "ASEAN",
-        "jointly",
-        "explore",
-        "paths"
       ],
       "facts": [],
       "mustSay": [],
@@ -297,6 +258,45 @@
         "advisor",
         "accompanies",
         "DPRK"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "flu-cases-rise-across-china-as-three-strains-circulate-schools-suspend",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts",
+      "query": "Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts",
+      "status": "queued",
+      "evidence": "demand matrix: \"Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "cases",
+        "rise",
+        "across",
+        "China",
+        "three"
       ],
       "facts": [],
       "mustSay": [],
