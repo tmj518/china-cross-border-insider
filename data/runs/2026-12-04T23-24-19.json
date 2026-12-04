@@ -1,0 +1,193 @@
+{
+  "at": "2026-12-04T23:21:19.940Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "73 previous run(s), last 2026-12-03T23:21:16.658Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "5 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed china-7-year-treasury-reissue-1-49-percent-december-2026, 7 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "7 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1-49-percent-december-2026.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1-49-percent-december-2026.md"
+    },
+    {
+      "name": "reviewer (revision 1)",
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1-49-percent-december-2026.md"
+    },
+    {
+      "name": "reviewer (revision 2)",
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict REJECTED"
+    }
+  ],
+  "verdict": "REJECTED",
+  "reasons": [
+    "L1: 1 gate failure(s): internal links — dist rebuilt with the draft staged",
+    "L5: not run - an earlier layer failed",
+    "no attempt improved on the first (scores 200 -> 200 -> 200), so the objections are probably not mechanical"
+  ],
+  "article": null,
+  "commit": null,
+  "usage": {
+    "calls": 11,
+    "failed": 2,
+    "usd": 0.0245,
+    "promptTokens": 141636,
+    "completionTokens": 17607
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 0,
+    "sourcing": 0,
+    "trade-policy": 5,
+    "supply-chain": 0,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  stream      : SSE, 1043 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2937 characters but no document structure, trying the next one",
+    "  stream      : SSE, 962 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2789 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1257 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3454 characters but no document structure, trying the next one",
+    "  spent   : ~0.0067  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug already published: china-91-day-discount-treasury-december-2026-yield - retrying with another subject",
+    "  slug    : china-91-day-discount-treasury-december-2026-yield",
+    "  keyword : China 91-day discount treasury December 2026 yield",
+    "  duplicate check: score 99 against china-91-day-discount-treasury-december-2026-yield",
+    "      the slug china-91-day-discount-treasury-december-2026-yield is already in src/content/blog",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  stream      : SSE, 1184 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3733 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1039 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3504 characters but no document structure, trying the next one",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 1443 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4408 characters but no document structure, trying the next one",
+    "  spent   : ~0.0176  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : china-7-year-treasury-reissue-1-49-percent-december-2026",
+    "  keyword : China 7-year treasury bond 1.49% coupon December 2026 reissue",
+    "  duplicate check: score 0",
+    "  slug    : china-7-year-treasury-reissue-1-49-percent-december-2026",
+    "  keyword : China 7-year treasury bond 1.49% coupon December 2026 reissue",
+    "  category: trade-policy",
+    "  figures : 7",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0176",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": 200,
+      "verdict": "REJECTED",
+      "issues": []
+    },
+    {
+      "attempt": 2,
+      "score": 200,
+      "verdict": "REJECTED",
+      "issues": []
+    },
+    {
+      "attempt": 3,
+      "score": 200,
+      "verdict": "REJECTED",
+      "issues": []
+    }
+  ],
+  "qa": {
+    "verdict": "REJECTED",
+    "layers": {
+      "L1": {
+        "pass": false,
+        "detail": "1 gate failure(s): internal links — dist rebuilt with the draft staged"
+      },
+      "advisory": {
+        "pass": true,
+        "detail": "csp, structured data and the reviewer found nothing"
+      },
+      "L5": {
+        "pass": false,
+        "detail": "not run - an earlier layer failed"
+      }
+    }
+  },
+  "seconds": 179
+}

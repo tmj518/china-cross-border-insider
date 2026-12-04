@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T23:21:16.658Z",
+  "at": "2026-12-04T23:21:19.940Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "72 previous run(s), last 2026-12-02T23:21:22.444Z (PUBLISHED-DEGRADED)"
+      "detail": "73 previous run(s), last 2026-12-03T23:21:16.658Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "4 of 15 net-new this week"
+      "detail": "5 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,12 +28,12 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-91-day-discount-treasury-december-2026-yield, 6 verified figure(s)"
+      "detail": "proposed china-7-year-treasury-reissue-1-49-percent-december-2026, 7 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "inbound precheck",
@@ -43,110 +43,151 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-91-day-discount-treasury-december-2026-yield.md"
+      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1-49-percent-december-2026.md"
     },
     {
       "name": "reviewer",
-      "ok": true,
-      "detail": "APPROVED: L5 8 issue(s), 8 with a citation"
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
     },
     {
-      "name": "reviewer",
+      "name": "inbound precheck",
       "ok": true,
-      "detail": "8 objection(s), advisory only - publishing"
+      "detail": "every internal link resolves"
     },
     {
-      "name": "publish",
+      "name": "writer (revision 1)",
       "ok": true,
-      "detail": "staged at src/content/blog/china-91-day-discount-treasury-december-2026-yield.md"
+      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1-49-percent-december-2026.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
+      "name": "reviewer (revision 1)",
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
     },
     {
-      "name": "inbound links",
+      "name": "inbound precheck",
       "ok": true,
-      "detail": "2 older article(s) now link here"
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1-49-percent-december-2026.md"
+    },
+    {
+      "name": "reviewer (revision 2)",
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict PUBLISHED-DEGRADED"
+      "detail": "verdict REJECTED"
     }
   ],
-  "verdict": "PUBLISHED-DEGRADED",
+  "verdict": "REJECTED",
   "reasons": [
-    "reviewer: 8 objection(s), advisory - published anyway"
+    "L1: 1 gate failure(s): internal links — dist rebuilt with the draft staged",
+    "L5: not run - an earlier layer failed",
+    "no attempt improved on the first (scores 200 -> 200 -> 200), so the objections are probably not mechanical"
   ],
-  "article": "china-91-day-discount-treasury-december-2026-yield",
+  "article": null,
   "commit": null,
   "usage": {
-    "calls": 13,
-    "failed": 6,
-    "usd": 0.0394,
-    "promptTokens": 95890,
-    "completionTokens": 12292
+    "calls": 11,
+    "failed": 2,
+    "usd": 0.0245,
+    "promptTokens": 141636,
+    "completionTokens": 17607
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 0,
-    "trade-policy": 4,
+    "trade-policy": 5,
     "supply-chain": 0,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  skip  mof-notices-article             0B  not usable",
-    "  ok    mof-notices-article         19907B  article archived",
-    "  ok    mof-notices-article         20850B  article archived",
-    "  ok    gov-en-policies-article     16197B  article archived",
-    "  ok    gov-en-policies-article     15110B  article archived",
-    "  ok    gov-en-policies-article     17445B  article archived",
-    "  ok    gov-disclosure-article      67395B  article archived",
-    "  ok    gov-disclosure-article      36367B  article archived",
-    "  ok    gov-disclosure-article      34871B  article archived",
-    "  ok    eu-trade-news-article       76282B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-03",
-    "  articles : 24 followed from the listings",
-    "  ledger: 36 published subject(s) to avoid repeating",
-    "  proposing a subject from 8 archived document(s)...",
+    "  stream      : SSE, 1043 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2937 characters but no document structure, trying the next one",
+    "  stream      : SSE, 962 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2789 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1257 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3454 characters but no document structure, trying the next one",
+    "  spent   : ~0.0067  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug already published: china-91-day-discount-treasury-december-2026-yield - retrying with another subject",
+    "  slug    : china-91-day-discount-treasury-december-2026-yield",
+    "  keyword : China 91-day discount treasury December 2026 yield",
+    "  duplicate check: score 99 against china-91-day-discount-treasury-december-2026-yield",
+    "      the slug china-91-day-discount-treasury-december-2026-yield is already in src/content/blog",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  stream      : SSE, 1184 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3733 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1039 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3504 characters but no document structure, trying the next one",
     "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 1038 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 2967 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1171 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3339 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1069 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3161 characters but no document structure, trying the next one",
-    "  spent   : ~0.0196  (ceiling 0.40)",
+    "  stream      : SSE, 1443 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4408 characters but no document structure, trying the next one",
+    "  spent   : ~0.0176  (ceiling 0.40)",
     "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : china-91-day-discount-treasury-december-2026-yield",
-    "  keyword : China 91-day discount treasury bill December 2026 600 billion yuan",
+    "  slug    : china-7-year-treasury-reissue-1-49-percent-december-2026",
+    "  keyword : China 7-year treasury bond 1.49% coupon December 2026 reissue",
     "  duplicate check: score 0",
-    "  slug    : china-91-day-discount-treasury-december-2026-yield",
-    "  keyword : China 91-day discount treasury bill December 2026 600 billion yuan",
+    "  slug    : china-7-year-treasury-reissue-1-49-percent-december-2026",
+    "  keyword : China 7-year treasury bond 1.49% coupon December 2026 reissue",
     "  category: trade-policy",
-    "  figures : 6",
+    "  figures : 7",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0196",
+    "  spend this run: ~$0.0176",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
-  "reviewAdvisory": [
-    "The draft links to a November 2026 article on the same instrument, but the supplied evidence contains no such page and the figures given cover only the December 78th issue, so the link target is unverified and the article risks being a second piece on an event already covered.",
-    "The five-part figure record requires a unit (days), but the record gives a description of what the number measures instead, so the 91-day value has no unit record.",
-    "The record for 600亿元 gives a description rather than a unit (yuan), so the face-value figure lacks its unit record.",
-    "The record for 2026年12月3日 gives a description rather than a unit (date), so the accrual date lacks its unit record.",
-    "The record for 2027年3月4日 gives a description rather than a unit (date), so the maturity date lacks its unit record.",
-    "The record for 2026年12月7日 gives a description rather than a unit (date), so the listing date lacks its unit record."
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": 200,
+      "verdict": "REJECTED",
+      "issues": []
+    },
+    {
+      "attempt": 2,
+      "score": 200,
+      "verdict": "REJECTED",
+      "issues": []
+    },
+    {
+      "attempt": 3,
+      "score": 200,
+      "verdict": "REJECTED",
+      "issues": []
+    }
   ],
-  "seconds": 104
+  "qa": {
+    "verdict": "REJECTED",
+    "layers": {
+      "L1": {
+        "pass": false,
+        "detail": "1 gate failure(s): internal links — dist rebuilt with the draft staged"
+      },
+      "advisory": {
+        "pass": true,
+        "detail": "csp, structured data and the reviewer found nothing"
+      },
+      "L5": {
+        "pass": false,
+        "detail": "not run - an earlier layer failed"
+      }
+    }
+  },
+  "seconds": 179
 }
