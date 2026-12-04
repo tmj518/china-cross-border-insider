@@ -3,7 +3,7 @@ title: "The EU Registered Your Cellulose Ether Imports, and the Duty Comes Later
 subtitle: "Case AD760 will decide a duty on Chinese cellulose ethers by November 2027, and the Commission has already said it will register imports"
 description: "The EU opened an anti-dumping case on Chinese cellulose ethers on 24 September 2026 and intends to register imports, which is how a later duty reaches backwards. No duty exists and none can before 24 April 2027. On one 20-foot container the exposure runs from nothing to a five-figure bill."
 publishDate: 2026-10-15
-reviewBy: 2026-12-03
+reviewBy: 2027-06-02
 stakes: priced
 category: "trade-policy"
 audience: "importer"

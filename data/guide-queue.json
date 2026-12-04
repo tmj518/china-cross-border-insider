@@ -4229,7 +4229,7 @@
       "unit": "one application",
       "title": "China, ASEAN jointly explore new paths for promoting health through sports",
       "query": "China, ASEAN jointly explore new paths for promoting health through sports",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"China, ASEAN jointly explore new paths for promoting health through sports\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4257,7 +4257,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-12-04"
     },
     {
       "slug": "china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion",

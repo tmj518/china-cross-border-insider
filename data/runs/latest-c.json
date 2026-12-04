@@ -1,21 +1,19 @@
 {
-  "at": "2026-12-02T07:21:39.631Z",
-  "runId": "46831796731",
-  "route": "c",
+  "at": "2026-12-04T01:21:26.587Z",
+  "runId": "47242637932",
+  "route": "fallback",
   "verdict": "PUBLISHED",
-  "article": "china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion",
-  "seconds": 64,
+  "article": "china-asean-jointly-explore-new-paths-for-promoting-health-through-spo",
+  "seconds": 23,
   "usage": {
-    "calls": 4,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0014
+    "usd": 0.0026
   },
   "providers": [
     "volces"
   ],
-  "reasons": [
-    "china-asean-jointly-explore-new-paths-for-promoting-health-through-spo: the model returned no JSON object"
-  ],
+  "reasons": [],
   "steps": [
     {
       "name": "credentials",
@@ -33,34 +31,24 @@
       "detail": "procedural, no figures"
     },
     {
-      "name": "skipped china-asean-jointly-explore-new-paths-for-promoting-health-through-spo",
-      "ok": false,
-      "detail": "the model returned no JSON object"
-    },
-    {
-      "name": "grounding china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion",
-      "ok": true,
-      "detail": "procedural, no figures"
-    },
-    {
-      "name": "gates china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion",
+      "name": "gates china-asean-jointly-explore-new-paths-for-promoting-health-through-spo",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion",
+      "name": "build china-asean-jointly-explore-new-paths-for-promoting-health-through-spo",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
     {
       "name": "inbound links",
       "ok": true,
-      "detail": "china-return-shipping-refund-procedure-2026, beidou-terminal-devices-china-2026-importer-tracking"
+      "detail": "china-asean-fta-3-0-december-2026-legal-rules-alignment, china-asean-fta-3-0-december-2026-rules-alignment"
     },
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion/"
+      "detail": "/guide/china-asean-jointly-explore-new-paths-for-promoting-health-through-spo/"
     }
   ],
   "researchLog": [

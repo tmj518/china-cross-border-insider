@@ -159,6 +159,8 @@ Funding-cost effect                 = NOT COMPUTABLE from this notice
 
 For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan december](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/).
 
+For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
+
 ## The point
 
 Notice 财办债〔2026〕255号 gives an importer a dated, sovereign-backed reference for short-term yuan: 600 billion yuan of 91-day discount bills, accruing from 3 December 2026, redeemed at par on 4 March 2027, tradable from 7 December 2026. It fixes the calendar and the size and stops there. The yield is set at the tender, and the notice does not publish it, so the honest use of this document is to match a funding need to the 91-day window and to time settlement around the distribution and listing dates — not to price a return the notice never states.

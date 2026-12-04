@@ -175,3 +175,5 @@ For the paperwork and the cost in one place, see Looking forward to a new chapte
 For the paperwork and the cost in one place, see Central government spokesperson hails Hong Kong's 2026 Election Committee subsector elections.
 
 For the paperwork and the cost in one place, see China's high-standard opening up creates new opportunities for global cooperation.
+
+For the paperwork and the cost in one place, see [China, ASEAN jointly explore new paths for promoting health through sports](/guide/china-asean-jointly-explore-new-paths-for-promoting-health-through-spo/).
