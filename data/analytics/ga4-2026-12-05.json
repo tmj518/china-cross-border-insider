@@ -1,0 +1,27 @@
+{
+  "property": "properties/559378568",
+  "account": "",
+  "days": 28,
+  "totals": {
+    "activeUsers": 129,
+    "newUsers": 127,
+    "screenPageViews": 149,
+    "sessions": 145,
+    "eventCount": 482
+  },
+  "channels": [
+    {
+      "channel": "Direct",
+      "sessions": 121
+    },
+    {
+      "channel": "Organic Search",
+      "sessions": 22
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": 3
+    }
+  ],
+  "at": "2026-12-05T01:21:11.219Z"
+}

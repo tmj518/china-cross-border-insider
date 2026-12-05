@@ -3,7 +3,7 @@ title: "Vietnam Renewed Its Yarn Duty, and the Default Rate Is the Highest One"
 subtitle: "Vietnam kept anti-dumping duties on Chinese polyester filament yarn for five more years from 16 October 2026, and an unnamed mill pays the top rate"
 description: "Vietnam sunset review kept duties of 3.36 to 17.45 per cent on Chinese polyester filament yarn for five more years. The rate is set per named producer, and the catch-all row for everyone unnamed sits at the top."
 publishDate: 2026-10-16
-reviewBy: 2026-12-04
+reviewBy: 2027-06-03
 stakes: priced
 category: "trade-policy"
 audience: "importer"

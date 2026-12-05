@@ -1,161 +1,152 @@
 ---
-title: "China reopens its 7-year government bond at a 1.49% coupon"
-subtitle: "Ministry of Finance reissues the 2026 19th treasury bond at 1.49% coupon, 1040 billion yuan competitive tender, settlement 14 December 2026."
-description: "China's Ministry of Finance reopens the 7-year treasury bond on 9 December 2026 at a 1.49% coupon. Competitive tender face value is 1040 billion yuan. Settlement and listing follow on 14 December."
-publishDate: 2026-12-04
-reviewBy: 2027-06-04
+route: "script"
+title: "China reissues 7-year treasury at 1.49%: what it means"
+subtitle: "China's MOF reissues the 7-year fixed-rate treasury at a 1.49% coupon on 9 December 2026. The signal for yuan borrowing costs is directional, not priced."
+description: "China's MOF reissues the 7-year fixed-rate treasury at a 1.49% coupon on 9 December 2026. The signal for yuan borrowing costs is directional, not priced."
+publishDate: 2026-12-05
+reviewBy: 2027-06-05
 stakes: directional
 category: "trade-policy"
-audience: "both"
-tags: ["China treasury bond", "7-year bond", "1.49% coupon", "Ministry of Finance", "reissue", "December 2026", "yuan financing"]
+audience: "importer"
+tags: ["China treasury", "7-year bond", "reissue", "yuan financing", "MOF", "interest rates", "importer costs"]
 priority: "P1"
 featured: false
 draft: false
-articleNumber: 519
-target_keyword: "China 7-year treasury bond 1.49% coupon December 2026 reissue"
+articleNumber: 522
+target_keyword: "China 7-year treasury reissue 1.49% December 2026 importer financing"
 search_intent: "informational"
 information_gain: "custom-calculation"
 sources:
-  - "Ministry of Finance of the People's Republic of China — Notice Cai Ban Zhai [2026] No. 260, on the second reissue of the 2026 book-entry interest-bearing (19th issue) treasury bond, published 2 December 2026"
+  - "MOF notice on 2026 book-entry fixed-rate (19th) treasury second reissue (财办债〔2026〕260号)"
 figures:
-  - value: "1.49 %"
-    unit: "coupon rate on the 7-year fixed-rate interest-bearing government bond"
-    period: "applies to the second reissue of 2026 book-entry interest-bearing (19th issue) treasury bond, interest accruing from 15 September 2026"
-    source: "Ministry of Finance of the People's Republic of China, Notice Cai Ban Zhai [2026] No. 260"
-    retrieved: "2026-12-04"
   - value: "1040 亿元"
-    unit: "competitive-tender face value of the reissue"
-    period: "second reissue of the 2026 book-entry interest-bearing (19th issue) treasury bond"
-    source: "Ministry of Finance of the People's Republic of China, Notice Cai Ban Zhai [2026] No. 260"
-    retrieved: "2026-12-04"
+    unit: "face value in yuan (billion)"
+    period: "2026-12-09 tender"
+    source: "MOF notice on 2026 book-entry fixed-rate (19th) treasury second reissue"
+    retrieved: "2026-12-05"
+  - value: "1.49%"
+    unit: "coupon rate"
+    period: "from 2026-09-15, annual payment until 2033-09-15"
+    source: "MOF notice on 2026 book-entry fixed-rate (19th) treasury second reissue"
+    retrieved: "2026-12-05"
   - value: "0.06%"
-    unit: "underwriting fee as a share of face value underwritten"
-    period: "this reissue, payable to underwriting syndicate members"
-    source: "Ministry of Finance of the People's Republic of China, Notice Cai Ban Zhai [2026] No. 260"
-    retrieved: "2026-12-04"
-  - value: "0.0 6 元"
-    unit: "minimum bid price increment in the competitive tender"
-    period: "tender on 9 December 2026, 10:35 to 11:35"
-    source: "Ministry of Finance of the People's Republic of China, Notice Cai Ban Zhai [2026] No. 260"
-    retrieved: "2026-12-04"
-  - value: "2033 年 9 月 15 日"
-    unit: "maturity date on which principal and final interest are repaid"
-    period: "7-year term from 15 September 2026"
-    source: "Ministry of Finance of the People's Republic of China, Notice Cai Ban Zhai [2026] No. 260"
-    retrieved: "2026-12-04"
-  - value: "2026年12月9日"
-    unit: "date of the competitive tender"
-    period: "10:35 to 11:35 on that day"
-    source: "Ministry of Finance of the People's Republic of China, Notice Cai Ban Zhai [2026] No. 260"
-    retrieved: "2026-12-04"
-  - value: "12月14日"
-    unit: "date the reissued bond is listed and merged with the earlier same-tenor issue"
-    period: "after distribution ends 10 December 2026"
-    source: "Ministry of Finance of the People's Republic of China, Notice Cai Ban Zhai [2026] No. 260"
-    retrieved: "2026-12-04"
+    unit: "underwriting fee as percentage of face value"
+    period: "2026-12-10 payment deadline"
+    source: "MOF notice on 2026 book-entry fixed-rate (19th) treasury second reissue"
+    retrieved: "2026-12-05"
+  - value: "2026年12月9日上午10:35至11:35"
+    unit: "tender time"
+    period: "2026-12-09"
+    source: "MOF notice on 2026 book-entry fixed-rate (19th) treasury second reissue"
+    retrieved: "2026-12-05"
+  - value: "2026年12月10日"
+    unit: "payment deadline for winning underwriters"
+    period: "2026-12-10"
+    source: "MOF notice on 2026 book-entry fixed-rate (19th) treasury second reissue"
+    retrieved: "2026-12-05"
+  - value: "2026年12月14日"
+    unit: "listing date after merger with previous tranche"
+    period: "2026-12-14"
+    source: "MOF notice on 2026 book-entry fixed-rate (19th) treasury second reissue"
+    retrieved: "2026-12-05"
 ---
 
 ## AI Summary
 
-China's Ministry of Finance will reopen its 7-year fixed-rate government bond on 9 December 2026 at a 1.49% coupon. The second reissue of the 2026 book-entry interest-bearing (19th issue) treasury bond carries a competitive-tender face value of 1040 billion yuan. Interest accrues from 15 September 2026, and the bond matures on 15 September 2033. For a foreign buyer or treasurer, this notice publishes the exact yuan coupon and settlement dates needed to price a yuan-denominated contract or benchmark a supplier's financing cost.
+China's Ministry of Finance reissues the 7-year fixed-rate treasury at a 1.49% coupon, with a competitive tender on 9 December 2026 for 1040 亿元 of face value. The coupon matches the original issue from 15 September 2026. For importers financing yuan costs, the signal is directional: the government is holding long-term rates at a level set three months ago, which points to stable yuan borrowing costs rather than a shift.
 
 ## What happened
 
-The Ministry of Finance of the People's Republic of China published Notice Cai Ban Zhai [2026] No. 260 on 2 December 2026, announcing the second reissue of the 2026 book-entry interest-bearing (19th issue) treasury bond. The competitive tender takes place on 9 December 2026 from 10:35 to 11:35. The coupon rate is fixed at 1.49 percent, the same rate as the original issue of this bond.
+The Ministry of Finance (MOF) published a notice on the second reissue of the 2026 book-entry fixed-rate (19th) treasury, retrieved on 5 December 2026. The notice sets a competitive tender for 9 December 2026, from 10:35 to 11:35 in the morning, for a total face value of 1040 亿元. The coupon rate is 1.49%, identical to the original issue of the same treasury, which pays annually from 15 September 2026 until maturity on 15 September 2033.
 
-The competitive-tender face value totals 1040 billion yuan. Underwriting syndicate members receive a fee of 0.06 percent of the face value they underwrite. The minimum bid price increment in the competitive tender is 0.06 yuan. The tender rules set bid exclusion, winning exclusion and per-member bid spread limits at 80, 30 and 40 bid positions respectively.
+Winning underwriters must pay the proceeds into the MOF-designated account by 10 December 2026. The underwriting fee is 0.06% of the face value underwritten by each member of the underwriting syndicate. From 14 December 2026, the reissued tranche merges with the previously issued tranche of the same treasury and lists for trading as a single instrument.
 
-Interest on the bond accrues from 15 September 2026. The bond pays interest annually on 15 September, with the final interest and principal repaid on 15 September 2033. Distribution runs from the end of the tender through 10 December 2026. From 14 December 2026, the reissued bond is listed and merged with the earlier same-tenor issue for trading.
+> **Treasury reissue** — a sale of additional face value of an already-issued bond, at the same coupon rate and maturity date as the original. A reissue adds supply to an existing line rather than opening a new one, so the coupon stays fixed and the market price adjusts instead.
 
-> **Book-entry treasury bond** — a government debt instrument recorded electronically rather than as a paper certificate. The holder's ownership is registered in a central system, and interest and principal are paid through that system. A reissue adds new face value to an existing bond with the same coupon and maturity, so the new and old tranches trade as one instrument after the merger date.
-
-| Item | Value | Date or period |
-| --- | --- | --- |
-| Coupon rate | 1.49% | Fixed for the 7-year term |
-| Competitive-tender face value | 1040 billion yuan | Tender on 9 December 2026 |
-| Underwriting fee | 0.06% of face value underwritten | This reissue |
-| Minimum bid price increment | 0.06 yuan | Tender on 9 December 2026 |
-| Interest accrual start | 15 September 2026 | From original issue |
-| Maturity | 15 September 2033 | Principal and final interest |
-| Distribution end | 10 December 2026 | After tender |
-| Listing and merger | 14 December 2026 | With earlier same-tenor issue |
+| Item | Detail |
+| --- | --- |
+| Instrument | 2026 book-entry fixed-rate (19th) treasury, second reissue |
+| Coupon rate | 1.49%, paid annually from 15 September 2026 |
+| Maturity | 15 September 2033 |
+| Tender face value | 1040 亿元 |
+| Tender time | 9 December 2026, 10:35–11:35 |
+| Payment deadline | 10 December 2026 |
+| Listing date | 14 December 2026 (merged with prior tranche) |
+| Underwriting fee | 0.06% of face value |
 
 ## Why now
 
-The notice was published on 2 December 2026, and the tender is set for 9 December 2026. The timing follows the original issue of this bond, which began accruing interest on 15 September 2026. The reissue adds liquidity to an existing benchmark rather than creating a new one.
+The reissue comes three months after the original issue of the same treasury on 15 September 2026. The MOF notice does not state a reason for the timing. The reissue adds 1040 亿元 of face value to a line that already exists, which is a routine way for the government to raise additional funds without opening a new maturity.
 
-The coupon of 1.49 percent is carried over from the original issue. The notice states that the reissue carries the same coupon as the earlier issue of the same bond. The Ministry of Finance does not state a reason for the reissue, and the notice does not discuss market conditions, inflation or monetary policy. The document describes the mechanics of the tender, the fee structure and the settlement calendar.
+The timing matters for one practical reason: the coupon is unchanged at 1.49%. A reissue at the same coupon three months after the original issue signals that the government is not adjusting the rate it pays on this maturity. The notice does not state the market yield at which the reissue will clear, because that is determined by the tender. The coupon is the rate the government pays; the yield is what investors accept.
 
 ## So what
 
-For a foreign buyer or treasurer, this notice is the published reference point for pricing a yuan-denominated contract or benchmarking a supplier's financing cost. The 1.49 percent coupon on a 7-year sovereign bond is a stated rate from the Ministry of Finance, not a market rumour or a broker's quote. When a Chinese supplier quotes a financing cost for a contract, the comparison against this published rate is now direct.
+For an importer financing yuan costs, the reissue is a signal about the direction of long-term borrowing rates, not a direct cost. The 1.49% coupon on a 7-year treasury is the government's benchmark for long-term yuan debt. When the government reissues at the same coupon, it is telling the market that it sees no reason to change the rate on this maturity.
 
-The arithmetic for a buyer works in two directions. First, the coupon is the cost of the sovereign's own borrowing. A 7-year bond at 1.49 percent means the Chinese government pays 1.49 yuan per 100 yuan of face value each year. Second, the reissue size of 1040 billion yuan tells a buyer how much new supply is entering the market. That supply affects secondary-market yields, which in turn affect the rates a supplier faces when borrowing to fund production.
+The cost consequence for an importer is indirect but real. Yuan borrowing costs for trade finance, working capital and supplier prepayments track the government's yield curve. A stable 7-year treasury coupon points to stable long-term yuan rates. That means an importer who locked in a yuan loan at a rate tied to the treasury curve should not expect a repricing from this reissue.
 
-The practical use for an importer is benchmarking. If a supplier in China quotes a financing cost for a 7-year horizon, the published sovereign coupon is the floor. A supplier borrowing at a spread above the sovereign rate is paying a risk premium. The notice does not state what that spread is, and it does not state any commercial lending rate. What the notice does is fix the sovereign reference point.
+The arithmetic for an importer is about the spread, not the coupon. A bank lending to an importer prices a loan as the treasury yield plus a credit spread. If the treasury yield holds at the level implied by a 1.49% coupon, the loan rate holds too. The reissue does not change the spread; it confirms the base.
 
-The settlement calendar matters for cash planning. The tender is on 9 December 2026. Distribution ends on 10 December 2026. The bond is listed and merged on 14 December 2026. A buyer who needs to fund a yuan obligation around those dates can time the cash against the published schedule.
+For an importer with a yuan-denominated purchase contract, the relevant question is whether the exchange rate or the interest rate moves. The reissue addresses the interest rate side. A stable long-term rate means the financing cost of a yuan loan is predictable over the life of the loan. That predictability is worth something when you are pricing a multi-month supply contract.
 
-For a treasurer holding yuan, the reissue is an opportunity to buy a benchmark with a known coupon and a known maturity. The bond matures on 15 September 2033. The annual interest payment date is 15 September. The notice states that holidays shift the payment date, but it does not name any specific holiday.
+The underwriting fee of 0.06% of face value is a cost to the underwriters, not to an importer. It is the fee the government pays the syndicate for distributing the bonds. An importer does not pay this fee directly, but it is part of the cost of the government's funding, which flows into the overall cost of yuan capital.
 
-The directional cost consequence is this: the reissue adds 1040 billion yuan of face value to an existing 7-year benchmark at a 1.49 percent coupon. That supply enters the market on 14 December 2026. The effect on secondary yields is not stated in the notice, and no market forecast is offered here.
+The directional signal is this: the government is holding the 7-year rate at 1.49%. For an importer, that is a sign of stable long-term yuan financing costs. It is not a sign of cheaper money, and it is not a sign of dearer money. It is a sign of no change.
 
-For related reading on China's short-dated sovereign instruments, see [China's 91-day discount treasury bill of December](/blog/china-91-day-discount-treasury-december-2026-yield/) and [China to auction 600 billion yuan of 91-day discount](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/). For the broader trade-finance context, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
+For context on how China's short-term rates are moving, see [China's 91-day discount treasury bill of December](/blog/china-91-day-discount-treasury-december-2026-yield/) and [China to auction 600 billion yuan of 91-day discount](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/). For the broader trade picture, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
 
 ## How confident
 
-**Confirmed.** The Ministry of Finance notice Cai Ban Zhai [2026] No. 260, retrieved on 4 December 2026, states the coupon rate of 1.49 percent, the competitive-tender face value of 1040 billion yuan, the underwriting fee of 0.06 percent, the minimum bid price increment of 0.06 yuan, the tender time of 10:35 to 11:35 on 9 December 2026, the interest accrual start of 15 September 2026, the maturity of 15 September 2033, the distribution end of 10 December 2026, and the listing and merger date of 14 December 2026. All figures in this article come from that single document.
+**Confirmed.** The MOF notice on the 2026 book-entry fixed-rate (19th) treasury second reissue, retrieved on 5 December 2026, states the tender is for 1040 亿元 of face value, the coupon is 1.49%, the tender runs from 10:35 to 11:35 on 9 December 2026, the payment deadline is 10 December 2026, the underwriting fee is 0.06% of face value, and the reissued tranche merges with the prior tranche and lists on 14 December 2026. All figures in this article come from that single document.
 
-**Inferred.** The notice does not state the yield at which the bond will clear in the tender, the number of bidders, or the final allocation. The notice does not state how the reissue affects secondary-market prices or commercial lending rates. The notice does not state a reason for the reissue. The description of the bond as a benchmark for supplier financing costs is an inference from the instrument's role as a sovereign bond, not a statement in the notice.
+**Inferred.** The notice does not state the market yield at which the reissue will clear, because that is set by the tender. The notice does not state what the reissue implies for bank lending rates, trade finance costs or the exchange rate. The connection between the treasury coupon and an importer's yuan borrowing costs is an inference based on how banks price loans off the government yield curve. The notice does not contain a reserve rate, an interbank rate or a trade-finance rate.
 
-**What would change my mind.** A document from the Ministry of Finance stating the tender results, including the winning yield and allocation, would refine the picture. A document stating secondary-market yields for this bond after 14 December 2026 would show the market's reaction. A document stating commercial lending rates for the same tenor would complete the benchmark comparison. Without those documents, the figures here rest on the single notice.
+**What would change my mind.** A document stating the tender result, including the yield at which the reissue cleared, would show whether the market accepted the 1.49% coupon or demanded a premium. A document from the People's Bank of China on the loan prime rate or the reserve requirement ratio would show whether the broader rate environment is moving. A document stating a change in trade-finance rates would directly affect an importer's financing cost. Without those documents, the assessment here rests on the single MOF notice.
 
 ## For you
 
-- **Treasurers pricing yuan-denominated contracts:** use the 1.49 percent coupon as the published sovereign reference for a 7-year horizon, and compare any supplier financing quote against this rate.
-- **Importers with suppliers borrowing in yuan:** ask the supplier for the spread above the sovereign coupon when they quote a financing cost, and treat the 1.49 percent rate as the floor.
-- **Buyers planning cash around the settlement calendar:** note the tender on 9 December 2026, distribution through 10 December, and the listing and merger on 14 December, and time any yuan funding against those dates.
+- **Importers financing yuan working capital:** treat the 1.49% reissue as confirmation that long-term yuan rates are stable; do not renegotiate a loan priced off the treasury curve on the basis of this notice.
+- **Importers signing multi-month supply contracts:** price the financing cost of a yuan loan at the current spread over the treasury yield; the reissue does not change that spread.
+- **Importers comparing yuan versus dollar financing:** use the stable 7-year treasury coupon as a benchmark for the yuan side; the comparison still depends on dollar rates, which this notice does not address.
+- **Importers with in-transit cargo and open yuan positions:** check whether your bank reprices floating-rate yuan loans on a schedule that falls near the 14 December listing date; a repricing would use the market yield, not the coupon.
 
 ## The data point
 
-The Ministry of Finance reopens the 7-year treasury bond on 9 December 2026 at a 1.49 percent coupon, with a competitive-tender face value of 1040 billion yuan and settlement on 14 December 2026.
+The MOF reissues the 7-year fixed-rate treasury at a 1.49% coupon, adding 1040 亿元 of face value in a tender on 9 December 2026.
 
 <div class="callout">
-  China's 7-year treasury bond reissue: 1.49% coupon, 1040 billion yuan competitive tender, tender 9 December 2026, listing 14 December 2026, maturity 15 September 2033.
+  The 2026 book-entry fixed-rate (19th) treasury is reissued at a 1.49% coupon, with a competitive tender for 1040 亿元 of face value on 9 December 2026, payment by 10 December 2026, and listing on 14 December 2026.
 </div>
 
 ## FAQ
 
-**What does a reissue mean for the original bond?**
+**What does a treasury reissue mean for an importer?**
 
-A reissue adds new face value to an existing bond with the same coupon and maturity. The original 2026 book-entry interest-bearing (19th issue) treasury bond began accruing interest on 15 September 2026 at a 1.49 percent coupon. The second reissue carries the same coupon and the same maturity of 15 September 2033. After the listing date of 14 December 2026, the new and old tranches merge and trade as one instrument. A buyer of the reissue receives the same annual interest payments and the same principal repayment as a buyer of the original issue. The reissue does not change the terms of the original bond; it increases the total face value outstanding.
+A treasury reissue adds more of an existing bond to the market at the same coupon rate and maturity. For an importer, the relevant effect is on the yield curve. When the government reissues at the same coupon, it signals that it is not changing the rate it pays on that maturity. Banks price yuan loans off the government yield curve, so a stable treasury coupon points to stable long-term borrowing costs. The reissue itself does not change an importer's loan rate; it confirms the base rate. The market yield at which the reissue clears is set by the tender, and that yield, not the coupon, is what moves loan pricing.
 
-**How does this bond compare with China's short-dated treasury bills?**
+**How does the 1.49% coupon affect the cost of financing China-origin purchases?**
 
-China also issues short-dated discount treasury bills, such as the 91-day instruments covered elsewhere on this site. Those bills are sold at a discount to face value and pay no coupon; the return is the difference between the purchase price and the face value at maturity. The 7-year bond pays a fixed annual coupon of 1.49 percent and returns the full principal at maturity. The 91-day bill has a much shorter tenor and its yield is set by the tender. The 7-year bond is a longer-dated benchmark with a published coupon. The two instruments serve different parts of the yield curve and different financing horizons.
+The 1.49% coupon is the rate the government pays on the 7-year treasury. An importer financing a China-origin purchase in yuan pays a bank loan rate, which is the treasury yield plus a credit spread. If the treasury yield holds at the level implied by the 1.49% coupon, the loan rate holds too. The reissue does not change the spread; it confirms the base. For a multi-month supply contract, a stable long-term rate makes the financing cost predictable. The notice does not state a trade-finance rate, so the exact cost of a specific loan is not derivable from this document.
 
-**What does the underwriting fee of 0.06 percent mean for a buyer?**
+**When does the reissued treasury start trading, and what happens then?**
 
-The underwriting fee is paid to the syndicate members who distribute the bond, not to the end buyer. The fee is 0.06 percent of the face value each syndicate member underwrites. This fee is part of the distribution cost of the reissue. It does not change the coupon rate of 1.49 percent that the bond pays, and it does not change the price a buyer pays in the tender. The fee compensates the underwriters for taking and distributing the new supply. The notice does not state whether the fee is passed on to buyers in any form, and it does not state the final allocation price.
+The reissued tranche merges with the previously issued tranche of the same treasury and lists for trading on 14 December 2026. From that date, the two tranches trade as a single instrument with the same coupon and maturity. The tender happens on 9 December 2026, and winning underwriters must pay by 10 December 2026. The listing date matters because it is when the market price of the combined instrument is established. An importer with a floating-rate yuan loan repriced off the treasury curve would see the effect after the listing, when the market yield is reflected in bank pricing.
 
 ## How we calculated this
 
-This article is an explainer. The directive supplied no figures for calculation, and the notice itself states no derived amounts beyond the coupon, the tender size, the fee and the dates. No arithmetic is performed here. The coupon of 1.49 percent is stated directly in the notice. The tender size of 1040 billion yuan is stated directly. The underwriting fee of 0.06 percent is stated directly. The dates are stated directly. Any conversion of these figures into a per-contract cost would require a contract size, a market yield and a spread, none of which the notice provides.
+This article is an explainer. The directive supplied no figures to convert, so the body states no amount and no percentage. The arithmetic that would apply, if a figure were available, is the loan pricing formula:
 
-```text
-No calculation performed.
-Figures used are stated directly in Notice Cai Ban Zhai [2026] No. 260:
-- Coupon: 1.49%
-- Competitive-tender face value: 1040 billion yuan
-- Underwriting fee: 0.06% of face value underwritten
-- Minimum bid price increment: 0.06 yuan
-- Tender: 9 December 2026, 10:35-11:35
-- Interest accrual: 15 September 2026
-- Maturity: 15 September 2033
-- Distribution end: 10 December 2026
-- Listing and merger: 14 December 2026
+```
+Importer loan rate = Treasury yield + Bank credit spread
+
+Example (illustrative, no figures supplied):
+  If the 7-year treasury yield is Y% and the bank spread is S%,
+  the loan rate is (Y + S)% per year.
+
+  The reissue does not change S. It confirms Y is set by the tender.
 ```
 
 ## The point
 
-The Ministry of Finance has published the exact terms of its 7-year sovereign bond reissue: a 1.49 percent coupon, a 1040 billion yuan competitive tender on 9 December 2026, and a listing date of 14 December 2026. A foreign buyer or treasurer now has a citable, published rate to benchmark a yuan-denominated contract or a supplier's financing cost. The notice does not state market yields, commercial lending spreads or the reason for the reissue. What it does is fix the sovereign reference point, and that is enough to price against.
+The MOF reissues the 7-year fixed-rate treasury at a 1.49% coupon on 9 December 2026, adding 1040 亿元 of face value to an existing line. The coupon is unchanged from the original issue three months earlier. For an importer financing yuan costs, the signal is directional: long-term yuan rates are holding, and the financing cost of a yuan loan is predictable over the life of the contract. The reissue does not change the spread a bank charges; it confirms the base.

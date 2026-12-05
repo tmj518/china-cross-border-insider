@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T23:21:19.940Z",
+  "at": "2026-12-05T01:21:11.764Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,7 +13,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "73 previous run(s), last 2026-12-03T23:21:16.658Z (PUBLISHED-DEGRADED)"
+      "detail": "74 previous run(s), last 2026-12-04T23:21:19.940Z (REJECTED)"
     },
     {
       "name": "weekly ceiling",
@@ -28,12 +28,12 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-7-year-treasury-reissue-1-49-percent-december-2026, 7 verified figure(s)"
+      "detail": "proposed china-7-year-treasury-reissue-1-49-percent-december-2026, 6 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "inbound precheck",
@@ -95,11 +95,11 @@
   "article": null,
   "commit": null,
   "usage": {
-    "calls": 11,
-    "failed": 2,
-    "usd": 0.0245,
-    "promptTokens": 141636,
-    "completionTokens": 17607
+    "calls": 6,
+    "failed": 0,
+    "usd": 0.013,
+    "promptTokens": 86528,
+    "completionTokens": 12379
   },
   "route": "script",
   "categoryActivity": {
@@ -111,45 +111,45 @@
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  stream      : SSE, 1043 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 2937 characters but no document structure, trying the next one",
-    "  stream      : SSE, 962 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 2789 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1257 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3454 characters but no document structure, trying the next one",
-    "  spent   : ~0.0067  (ceiling 0.40)",
+    "  ok    china-daily-china-article    56572B  article archived",
+    "  ok    mof-notices-article         21891B  article archived",
+    "  ok    mof-notices-article         17066B  article archived",
+    "  ok    mof-notices-article         19907B  article archived",
+    "  ok    gov-en-policies-article     16197B  article archived",
+    "  ok    gov-en-policies-article     15110B  article archived",
+    "  ok    gov-en-policies-article     17445B  article archived",
+    "  ok    gov-disclosure-article      67395B  article archived",
+    "  ok    gov-disclosure-article      36367B  article archived",
+    "  ok    gov-disclosure-article      34871B  article archived",
+    "  ok    eu-trade-news-article       77765B  article archived",
+    "  ok    eu-trade-news-article       76266B  article archived",
+    "  ok    eu-trade-news-article       77637B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-04",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  stream      : SSE, 888 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2743 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1035 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3245 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1022 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3071 characters but no document structure, trying the next one",
+    "  spent   : ~0.0066  (ceiling 0.40)",
     "  model   : volces/ep-20251220173606-gzxdg",
     "  feasible: true",
-    "  slug already published: china-91-day-discount-treasury-december-2026-yield - retrying with another subject",
-    "  slug    : china-91-day-discount-treasury-december-2026-yield",
-    "  keyword : China 91-day discount treasury December 2026 yield",
-    "  duplicate check: score 99 against china-91-day-discount-treasury-december-2026-yield",
-    "      the slug china-91-day-discount-treasury-december-2026-yield is already in src/content/blog",
-    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
-    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
-    "  stream      : SSE, 1184 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3733 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1039 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3504 characters but no document structure, trying the next one",
-    "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 1443 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4408 characters but no document structure, trying the next one",
-    "  spent   : ~0.0176  (ceiling 0.40)",
-    "  model   : deepseek/deepseek-chat",
-    "  feasible: true",
     "  slug    : china-7-year-treasury-reissue-1-49-percent-december-2026",
-    "  keyword : China 7-year treasury bond 1.49% coupon December 2026 reissue",
+    "  keyword : China 7-year treasury reissue 1.49% December 2026 importer financing",
     "  duplicate check: score 0",
     "  slug    : china-7-year-treasury-reissue-1-49-percent-december-2026",
-    "  keyword : China 7-year treasury bond 1.49% coupon December 2026 reissue",
+    "  keyword : China 7-year treasury reissue 1.49% December 2026 importer financing",
     "  category: trade-policy",
-    "  figures : 7",
+    "  figures : 6",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0176",
+    "  spend this run: ~$0.0066",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
   "attempts": [
@@ -189,5 +189,5 @@
       }
     }
   },
-  "seconds": 179
+  "seconds": 156
 }
