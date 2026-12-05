@@ -156,7 +156,7 @@ Market context figures are cited as reported, not converted into costs.
 
 For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan december](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/).
 
-For the same question approached from another angle, see [china 91 day discount treasury december  yield](/blog/china-91-day-discount-treasury-december-2026-yield/).
+For the same question approached from another angle, see china 91 day discount treasury december  yield.
 
 ## The point
 
