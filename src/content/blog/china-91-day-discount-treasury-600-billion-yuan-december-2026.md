@@ -161,7 +161,7 @@ Bid removal limits: 60 / 50 / 50 bid points
 
 For the same question approached from another angle, see china 91 day discount treasury 600 billion yuan november.
 
-For the same question approached from another angle, see [china 91 day discount treasury december  yield](/blog/china-91-day-discount-treasury-december-2026-yield/).
+For the same question approached from another angle, see china 91 day discount treasury december  yield.
 
 ## The point
 
