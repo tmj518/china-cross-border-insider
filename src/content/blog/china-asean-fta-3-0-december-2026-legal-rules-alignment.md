@@ -166,6 +166,8 @@ Therefore:
 
 For the same question approached from another angle, see [china 91 day discount treasury december  yield](/blog/china-91-day-discount-treasury-december-2026-yield/).
 
+For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
+
 ## The point
 
 The China-ASEAN FTA 3.0 Upgrade Protocol applies from 1 December 2026, and the Chongqing forum pledged that the legal rules and standards around it will align across the region. The report gives a date and a direction, and it gives the size of the trade the protocol governs at $744.41 billion for January through July 2026. It gives no rate. An importer's job before the date is documentary: complete origin evidence, contract terms that name the governing law and forum, and a clear map of which shipments sit inside the rule change. Price the duty when the protocol's text is published, not before.
@@ -176,4 +178,4 @@ For the paperwork and the cost in one place, see Central government spokesperson
 
 For the paperwork and the cost in one place, see China's high-standard opening up creates new opportunities for global cooperation.
 
-For the paperwork and the cost in one place, see [China, ASEAN jointly explore new paths for promoting health through sports](/guide/china-asean-jointly-explore-new-paths-for-promoting-health-through-spo/).
+For the paperwork and the cost in one place, see China, ASEAN jointly explore new paths for promoting health through sports.

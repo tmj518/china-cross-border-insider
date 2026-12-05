@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-05",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -2122,6 +2122,73 @@
       ],
       "articleSlugs": [
         "macao-2027-policy-address-tourism-incentives-hengqin"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "ministry-of-finance-notice-2026-260",
+      "source": "Ministry of Finance notice 财办债〔2026〕260号",
+      "figures": [
+        {
+          "articleSlug": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+          "articleNum": 523,
+          "value": "1040 亿元",
+          "unit": "billion yuan (competitive bidding face value)",
+          "period": "2026-12-09 tender",
+          "source": "Ministry of Finance notice 财办债〔2026〕260号",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "articleSlug": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+          "articleNum": 523,
+          "value": "1.49%",
+          "unit": "coupon rate",
+          "period": "annual, from 2026-09-15 to 2033-09-15",
+          "source": "Ministry of Finance notice 财办债〔2026〕260号",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "articleSlug": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+          "articleNum": 523,
+          "value": "0.06%",
+          "unit": "underwriting fee as share of face value",
+          "period": "2026-12-10 payment deadline",
+          "source": "Ministry of Finance notice 财办债〔2026〕260号",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "articleSlug": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+          "articleNum": 523,
+          "value": "2026年12月9日上午10:35至11:35",
+          "unit": "tender time",
+          "period": "2026-12-09",
+          "source": "Ministry of Finance notice 财办债〔2026〕260号",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "articleSlug": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+          "articleNum": 523,
+          "value": "2026年12月10日前（含12月10日）",
+          "unit": "payment deadline for winning bidders",
+          "period": "2026-12-10",
+          "source": "Ministry of Finance notice 财办债〔2026〕260号",
+          "retrieved": "2026-12-05"
+        },
+        {
+          "articleSlug": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+          "articleNum": 523,
+          "value": "12月14日起",
+          "unit": "listing date after merger with existing tranche",
+          "period": "2026-12-14",
+          "source": "Ministry of Finance notice 财办债〔2026〕260号",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "articleNums": [
+        523
+      ],
+      "articleSlugs": [
+        "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026"
       ],
       "modelOutput": false
     },

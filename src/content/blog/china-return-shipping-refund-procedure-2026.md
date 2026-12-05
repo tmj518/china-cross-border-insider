@@ -147,4 +147,4 @@ For the paperwork and the cost in one place, see China home return permit applic
 
 For the paperwork and the cost in one place, see Alipay application.
 
-For the paperwork and the cost in one place, see [China's manufacturing PMI edges up as production returns to expansion](/guide/china-s-manufacturing-pmi-edges-up-as-production-returns-to-expansion/).
+For the paperwork and the cost in one place, see China's manufacturing PMI edges up as production returns to expansion.

@@ -165,6 +165,8 @@ Calendar check:
 
 For the same question approached from another angle, see [china 91 day discount treasury 600 billion yuan december](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/).
 
+For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
+
 ## The point
 
 The 76th discount treasury bill gives a holder of yuan a dated sovereign instrument with a known maturity of 24 February 2027 and a known issue date of 25 November 2026. The notice supplies the timetable and the size, and it does not supply the yield. A reader who needs the return must get the allotment price from the auction result; a reader who needs a date certain has it in the notice.

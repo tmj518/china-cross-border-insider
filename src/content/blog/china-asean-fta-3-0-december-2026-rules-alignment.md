@@ -172,4 +172,4 @@ The China-ASEAN FTA 3.0 Upgrade Protocol takes effect on 1 December 2026. The di
 
 For the paperwork and the cost in one place, see Looking forward to a new chapter in China-ASEAN comprehensive strategic partnership, says Chinese ambassador.
 
-For the paperwork and the cost in one place, see [China, ASEAN jointly explore new paths for promoting health through sports](/guide/china-asean-jointly-explore-new-paths-for-promoting-health-through-spo/).
+For the paperwork and the cost in one place, see China, ASEAN jointly explore new paths for promoting health through sports.

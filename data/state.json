@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-05T01:21:11.764Z",
-  "lastVerdict": "REJECTED",
-  "lastArticle": "china-91-day-discount-treasury-december-2026-yield",
-  "runs": 75,
-  "published": 58,
+  "lastRun": "2026-12-05T23:21:16.577Z",
+  "lastVerdict": "PUBLISHED-DEGRADED",
+  "lastArticle": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+  "runs": 76,
+  "published": 59,
   "lastUsage": {
-    "calls": 6,
-    "failed": 0,
-    "usd": 0.013,
-    "promptTokens": 86528,
-    "completionTokens": 12379
+    "calls": 9,
+    "failed": 2,
+    "usd": 0.0207,
+    "promptTokens": 105382,
+    "completionTokens": 9721
   }
 }

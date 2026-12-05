@@ -156,6 +156,8 @@ hundred_tonne_shipment_additional_duty = 100 * per_tonne_additional_duty
 
 For the same question approached from another angle, see [china logistics cost gdp 13 1 percent](/blog/china-logistics-cost-gdp-13-1-percent-2030/).
 
+For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
+
 ## The point
 
 This 55% additional tariff is a hard, date-specific cliff that does not grandfather existing contracts or in-transit cargo. The only variable you control right now is the timestamp your customs declaration gets accepted. Move fast to clear every eligible shipment before 00:00 on 1 October 2026, and adjust all future Brazilian beef sourcing plans to account for the full 55% cost increase until official guidance says otherwise.

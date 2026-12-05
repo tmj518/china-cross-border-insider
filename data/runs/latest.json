@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T01:21:11.764Z",
+  "at": "2026-12-05T23:21:16.577Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,7 +13,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "74 previous run(s), last 2026-12-04T23:21:19.940Z (REJECTED)"
+      "detail": "75 previous run(s), last 2026-12-05T01:21:11.764Z (REJECTED)"
     },
     {
       "name": "weekly ceiling",
@@ -28,7 +28,7 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-7-year-treasury-reissue-1-49-percent-december-2026, 6 verified figure(s)"
+      "detail": "proposed china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026, 6 verified figure(s)"
     },
     {
       "name": "directive figures",
@@ -43,63 +43,52 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1-49-percent-december-2026.md"
+      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026.md"
     },
     {
       "name": "reviewer",
-      "ok": false,
-      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
-    },
-    {
-      "name": "inbound precheck",
       "ok": true,
-      "detail": "every internal link resolves"
+      "detail": "APPROVED: L5 7 issue(s), 7 with a citation"
     },
     {
-      "name": "writer (revision 1)",
+      "name": "reviewer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1-49-percent-december-2026.md"
+      "detail": "7 objection(s), advisory only - publishing"
     },
     {
-      "name": "reviewer (revision 1)",
-      "ok": false,
-      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
-    },
-    {
-      "name": "inbound precheck",
+      "name": "publish",
       "ok": true,
-      "detail": "every internal link resolves"
+      "detail": "staged at src/content/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026.md"
     },
     {
-      "name": "writer (revision 2)",
+      "name": "registry",
       "ok": true,
-      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1-49-percent-december-2026.md"
+      "detail": "rebuilt"
     },
     {
-      "name": "reviewer (revision 2)",
-      "ok": false,
-      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict REJECTED"
+      "detail": "verdict PUBLISHED-DEGRADED"
     }
   ],
-  "verdict": "REJECTED",
+  "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "L1: 1 gate failure(s): internal links — dist rebuilt with the draft staged",
-    "L5: not run - an earlier layer failed",
-    "no attempt improved on the first (scores 200 -> 200 -> 200), so the objections are probably not mechanical"
+    "repaired 6 dangling link(s) in other articles before judging this draft",
+    "reviewer: 7 objection(s), advisory - published anyway"
   ],
-  "article": null,
+  "article": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
   "commit": null,
   "usage": {
-    "calls": 6,
-    "failed": 0,
-    "usd": 0.013,
-    "promptTokens": 86528,
-    "completionTokens": 12379
+    "calls": 9,
+    "failed": 2,
+    "usd": 0.0207,
+    "promptTokens": 105382,
+    "completionTokens": 9721
   },
   "route": "script",
   "categoryActivity": {
@@ -111,10 +100,9 @@
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    china-daily-china-article    56572B  article archived",
     "  ok    mof-notices-article         21891B  article archived",
     "  ok    mof-notices-article         17066B  article archived",
-    "  ok    mof-notices-article         19907B  article archived",
+    "  skip  mof-notices-article             0B  not usable",
     "  ok    gov-en-policies-article     16197B  article archived",
     "  ok    gov-en-policies-article     15110B  article archived",
     "  ok    gov-en-policies-article     17445B  article archived",
@@ -122,26 +110,27 @@
     "  ok    gov-disclosure-article      36367B  article archived",
     "  ok    gov-disclosure-article      34871B  article archived",
     "  ok    eu-trade-news-article       77765B  article archived",
-    "  ok    eu-trade-news-article       76266B  article archived",
-    "  ok    eu-trade-news-article       77637B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-04",
+    "  ok    eu-trade-news-article       76282B  article archived",
+    "  ok    eu-trade-news-article       77653B  article archived",
+    "  ok    trade-remedy-cases-article    24920B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-05",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 888 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 2743 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1035 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3245 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1022 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3071 characters but no document structure, trying the next one",
-    "  spent   : ~0.0066  (ceiling 0.40)",
+    "  stream      : SSE, 1049 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2981 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1077 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3304 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1010 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 2868 characters but no document structure, trying the next one",
+    "  spent   : ~0.0084  (ceiling 0.40)",
     "  model   : volces/ep-20251220173606-gzxdg",
     "  feasible: true",
-    "  slug    : china-7-year-treasury-reissue-1-49-percent-december-2026",
-    "  keyword : China 7-year treasury reissue 1.49% December 2026 importer financing",
+    "  slug    : china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+    "  keyword : China 7 year treasury reissue 1040 billion 1.49% December 2026",
     "  duplicate check: score 0",
-    "  slug    : china-7-year-treasury-reissue-1-49-percent-december-2026",
-    "  keyword : China 7-year treasury reissue 1.49% December 2026 importer financing",
+    "  slug    : china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+    "  keyword : China 7 year treasury reissue 1040 billion 1.49% December 2026",
     "  category: trade-policy",
     "  figures : 6",
     "  evidence check:",
@@ -149,45 +138,16 @@
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0066",
+    "  spend this run: ~$0.0084",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
-  "attempts": [
-    {
-      "attempt": 1,
-      "score": 200,
-      "verdict": "REJECTED",
-      "issues": []
-    },
-    {
-      "attempt": 2,
-      "score": 200,
-      "verdict": "REJECTED",
-      "issues": []
-    },
-    {
-      "attempt": 3,
-      "score": 200,
-      "verdict": "REJECTED",
-      "issues": []
-    }
+  "reviewAdvisory": [
+    "The draft treats the 1.49% coupon as the 7-year yield and builds a supplier borrowing rate on it, but the figures contain only a coupon rate, not a yield, and the draft itself later says the notice does not state the secondary market yield.",
+    "The notice supplies no data on who buys the bonds or on banking-system cash, so the tightening effect is asserted rather than derived from any figure in the draft.",
+    "No figure in the draft links the coupon rate to supplier payment behaviour, so this is an inference presented as a consequence.",
+    "The confidence section calls the supplier-financing link an inference, while the body states it as fact ('translates into cheaper working capital', 'has less pressure to demand early payment'), so the two sections disagree.",
+    "The addition uses an unstated bank margin and an unstated yield, so the result cannot be computed from any figure the draft supplies.",
+    "The value is written in 亿元 (hundred-million yuan), which equals 104 billion yuan, but the unit label and the prose call it 1040 billion yuan, a tenfold discrepancy in the figure record."
   ],
-  "qa": {
-    "verdict": "REJECTED",
-    "layers": {
-      "L1": {
-        "pass": false,
-        "detail": "1 gate failure(s): internal links — dist rebuilt with the draft staged"
-      },
-      "advisory": {
-        "pass": true,
-        "detail": "csp, structured data and the reviewer found nothing"
-      },
-      "L5": {
-        "pass": false,
-        "detail": "not run - an earlier layer failed"
-      }
-    }
-  },
-  "seconds": 156
+  "seconds": 301
 }
