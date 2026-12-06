@@ -172,6 +172,8 @@ Three things follow, and the third is the one nobody is pricing.
 
 > Also read: [China's 91-day discount treasury bill: 600 billion yuan](/blog/china-91-day-discount-treasury-600-billion-yuan-november-2026/)
 
+> Also read: [China's information disclosure fee schedule: what a foreign](/blog/china-government-information-disclosure-fee-schedule-2026/)
+
 ## For you
 
 - **Polysilicon and wafer buyers:** the $100/kg floor for ingots and wafers is nearly five times the polysilicon floor. If your supply chain crosses that boundary, the classification question is worth more than the price negotiation, and the annexes are the only authority for it.

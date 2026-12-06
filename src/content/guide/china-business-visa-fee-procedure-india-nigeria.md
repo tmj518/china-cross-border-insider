@@ -77,7 +77,7 @@ None of these are about money. All of them cost a reapplication, which is where 
 
 ## How this connects to what we normally price
 
-This site's method is to take a published figure and turn it into a per-unit cost. Where a figure is published, that works — see our work on [duty and tax rates on imported goods](/blog/china-import-duty-rate-calculation), which follows the same primary-source discipline against a document that does state its rates. The visa fee is the case where the discipline produces a refusal rather than a number, and saying so is the point.
+This site's method is to take a published figure and turn it into a per-unit cost. Where a figure is published, that works — see our work on duty and tax rates on imported goods, which follows the same primary-source discipline against a document that does state its rates. The visa fee is the case where the discipline produces a refusal rather than a number, and saying so is the point.
 
 ## How confident
 

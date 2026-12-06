@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-05T23:21:16.577Z",
+  "lastRun": "2026-12-06T23:21:16.302Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
-  "runs": 76,
-  "published": 59,
+  "lastArticle": "china-government-information-disclosure-fee-schedule-2026",
+  "runs": 77,
+  "published": 60,
   "lastUsage": {
-    "calls": 9,
-    "failed": 2,
-    "usd": 0.0207,
-    "promptTokens": 105382,
-    "completionTokens": 9721
+    "calls": 11,
+    "failed": 4,
+    "usd": 0.0354,
+    "promptTokens": 103125,
+    "completionTokens": 11474
   }
 }

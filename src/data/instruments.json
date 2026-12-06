@@ -962,6 +962,91 @@
       "modelOutput": false
     },
     {
+      "id": "general-office-of-the-state-council-measures-for-the",
+      "source": "General Office of the State Council, Measures for the Administration of Information Processing Fees for Government Information Disclosure (国办函〔2020〕109号)",
+      "figures": [
+        {
+          "articleSlug": "china-government-information-disclosure-fee-schedule-2026",
+          "articleNum": 524,
+          "value": "100元/件",
+          "unit": "yuan per application item",
+          "period": "11th to 30th application in one calendar month by the same applicant",
+          "source": "General Office of the State Council, Measures for the Administration of Information Processing Fees for Government Information Disclosure (国办函〔2020〕109号)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "articleSlug": "china-government-information-disclosure-fee-schedule-2026",
+          "articleNum": 524,
+          "value": "10件以下（含10件）",
+          "unit": "applications per calendar month",
+          "period": "free tier, per applicant per calendar month",
+          "source": "General Office of the State Council, Measures for the Administration of Information Processing Fees for Government Information Disclosure (国办函〔2020〕109号)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "articleSlug": "china-government-information-disclosure-fee-schedule-2026",
+          "articleNum": 524,
+          "value": "10元/页",
+          "unit": "yuan per page",
+          "period": "pages 31 to 100 of a single request",
+          "source": "General Office of the State Council, Measures for the Administration of Information Processing Fees for Government Information Disclosure (国办函〔2020〕109号)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "articleSlug": "china-government-information-disclosure-fee-schedule-2026",
+          "articleNum": 524,
+          "value": "20元/页",
+          "unit": "yuan per page",
+          "period": "pages 101 to 200 of a single request",
+          "source": "General Office of the State Council, Measures for the Administration of Information Processing Fees for Government Information Disclosure (国办函〔2020〕109号)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "articleSlug": "china-government-information-disclosure-fee-schedule-2026",
+          "articleNum": 524,
+          "value": "40元/页",
+          "unit": "yuan per page",
+          "period": "pages above 200 of a single request",
+          "source": "General Office of the State Council, Measures for the Administration of Information Processing Fees for Government Information Disclosure (国办函〔2020〕109号)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "articleSlug": "china-government-information-disclosure-fee-schedule-2026",
+          "articleNum": 524,
+          "value": "30页以下（含30页）",
+          "unit": "pages per single request",
+          "period": "free tier for volume-based charging",
+          "source": "General Office of the State Council, Measures for the Administration of Information Processing Fees for Government Information Disclosure (国办函〔2020〕109号)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "articleSlug": "china-government-information-disclosure-fee-schedule-2026",
+          "articleNum": 524,
+          "value": "20个工作日",
+          "unit": "working days to pay the fee notice",
+          "period": "from the day after receipt of the fee notice; non-payment voids the request",
+          "source": "General Office of the State Council, Measures for the Administration of Information Processing Fees for Government Information Disclosure (国办函〔2020〕109号)",
+          "retrieved": "2026-12-06"
+        },
+        {
+          "articleSlug": "china-government-information-disclosure-fee-schedule-2026",
+          "articleNum": 524,
+          "value": "2021年1月1日",
+          "unit": "effective date",
+          "period": "entry into force of the fee measures",
+          "source": "General Office of the State Council, Measures for the Administration of Information Processing Fees for Government Information Disclosure (国办函〔2020〕109号)",
+          "retrieved": "2026-12-06"
+        }
+      ],
+      "articleNums": [
+        524
+      ],
+      "articleSlugs": [
+        "china-government-information-disclosure-fee-schedule-2026"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "ministry-of-finance-notice-on-2026-book-entry-discount",
       "source": "Ministry of Finance notice on 2026 book-entry discount (78th issue) treasury bonds",
       "figures": [

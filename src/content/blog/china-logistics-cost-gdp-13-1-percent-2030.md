@@ -170,6 +170,8 @@ Enterprise cost reading:
 
 For the same question approached from another angle, see [china services trade plan   importer export opportunities](/blog/china-services-trade-plan-2026-2030-importer-export-opportunities/).
 
+For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
+
 ## The point
 
 The plan gives an importer one usable thing: a stated official direction that China's logistics cost burden falls by 0.8 percentage points of GDP over five years, from a derived 13.9 percent baseline to a 13.1 percent target. It gives no freight rate, no inland handling price and no per-shipment figure, because a national ratio over GDP cannot be divided into a container. Use it to set expectations about how fast inland costs rise, keep handling contracts short enough to re-quote, and do not put the ratio into a landed-cost model where it does not belong.

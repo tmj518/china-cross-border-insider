@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T23:21:16.577Z",
+  "at": "2026-12-06T23:21:16.302Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "75 previous run(s), last 2026-12-05T01:21:11.764Z (REJECTED)"
+      "detail": "76 previous run(s), last 2026-12-05T23:21:16.577Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "5 of 15 net-new this week"
+      "detail": "6 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,12 +28,12 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026, 6 verified figure(s)"
+      "detail": "proposed china-government-information-disclosure-fee-schedule-2026, 8 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "inbound precheck",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026.md"
+      "detail": "draft at /data/drafts/china-government-information-disclosure-fee-schedule-2026.md"
     },
     {
       "name": "reviewer",
@@ -58,7 +58,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026.md"
+      "detail": "staged at src/content/blog/china-government-information-disclosure-fee-schedule-2026.md"
     },
     {
       "name": "registry",
@@ -78,33 +78,28 @@
   ],
   "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "repaired 6 dangling link(s) in other articles before judging this draft",
+    "repaired 1 dangling link(s) in other articles before judging this draft",
     "reviewer: 7 objection(s), advisory - published anyway"
   ],
-  "article": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
+  "article": "china-government-information-disclosure-fee-schedule-2026",
   "commit": null,
   "usage": {
-    "calls": 9,
-    "failed": 2,
-    "usd": 0.0207,
-    "promptTokens": 105382,
-    "completionTokens": 9721
+    "calls": 11,
+    "failed": 4,
+    "usd": 0.0354,
+    "promptTokens": 103125,
+    "completionTokens": 11474
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 0,
-    "trade-policy": 5,
+    "trade-policy": 6,
     "supply-chain": 0,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    mof-notices-article         21891B  article archived",
-    "  ok    mof-notices-article         17066B  article archived",
-    "  skip  mof-notices-article             0B  not usable",
-    "  ok    gov-en-policies-article     16197B  article archived",
-    "  ok    gov-en-policies-article     15110B  article archived",
     "  ok    gov-en-policies-article     17445B  article archived",
     "  ok    gov-disclosure-article      67395B  article archived",
     "  ok    gov-disclosure-article      36367B  article archived",
@@ -113,41 +108,46 @@
     "  ok    eu-trade-news-article       76282B  article archived",
     "  ok    eu-trade-news-article       77653B  article archived",
     "  ok    trade-remedy-cases-article    24920B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-05",
+    "  ok    trade-remedy-cases-article    51802B  article archived",
+    "  ok    trade-remedy-cases-article    27482B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-06",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 1049 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 2981 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1077 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3304 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1010 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 2868 characters but no document structure, trying the next one",
-    "  spent   : ~0.0084  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 1363 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4691 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1302 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4434 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1438 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 5029 characters but no document structure, trying the next one",
+    "  spent   : ~0.0222  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
-    "  keyword : China 7 year treasury reissue 1040 billion 1.49% December 2026",
+    "  slug    : china-government-information-disclosure-fee-schedule-2026",
+    "  keyword : China government information disclosure fee per page 2026",
     "  duplicate check: score 0",
-    "  slug    : china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026",
-    "  keyword : China 7 year treasury reissue 1040 billion 1.49% December 2026",
+    "  slug    : china-government-information-disclosure-fee-schedule-2026",
+    "  keyword : China government information disclosure fee per page 2026",
     "  category: trade-policy",
-    "  figures : 6",
+    "  figures : 8",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0084",
+    "  spend this run: ~$0.0222",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
   "reviewAdvisory": [
-    "The draft treats the 1.49% coupon as the 7-year yield and builds a supplier borrowing rate on it, but the figures contain only a coupon rate, not a yield, and the draft itself later says the notice does not state the secondary market yield.",
-    "The notice supplies no data on who buys the bonds or on banking-system cash, so the tightening effect is asserted rather than derived from any figure in the draft.",
-    "No figure in the draft links the coupon rate to supplier payment behaviour, so this is an inference presented as a consequence.",
-    "The confidence section calls the supplier-financing link an inference, while the body states it as fact ('translates into cheaper working capital', 'has less pressure to demand early payment'), so the two sections disagree.",
-    "The addition uses an unstated bank margin and an unstated yield, so the result cannot be computed from any figure the draft supplies.",
-    "The value is written in 亿元 (hundred-million yuan), which equals 104 billion yuan, but the unit label and the prose call it 1040 billion yuan, a tenfold discrepancy in the figure record."
+    "The body presents the combined per-item plus per-page charge as a fact ('faces both charges — 100 yuan for the item and 1,700 yuan for the pages') and the FAQ states a total of 1,800 yuan, but the confidence section admits this is an assumption the document does not support, so the body asserts more certainty than the source allows.",
+    "The 1,800 yuan combined total is built on an assumed stacking of two tracks that the supplied figures do not state apply simultaneously, so the number is not derivable from the evidence.",
+    "The draft asserts what the document does not say, which cannot be verified from the figures given and is presented as a finding rather than a gap; the same silence is then used to justify the combined-charge assumption.",
+    "No supplied figure defines 'working day', so this definition is asserted without a source and affects the 20-working-day deadline arithmetic.",
+    "The figures record only that non-payment voids the request; 'deemed to have abandoned' is an added legal characterization the evidence does not contain.",
+    "The 1,700 yuan is the cost of a 150-page request, not a measure of what a ruling is 'worth'; the sentence converts a fee into a benefit figure the evidence does not support."
   ],
-  "seconds": 301
+  "seconds": 277
 }
