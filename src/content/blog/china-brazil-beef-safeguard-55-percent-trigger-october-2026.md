@@ -172,6 +172,8 @@ Origin-switch headroom on the 100,000 USD consignment:
 
 For the same question approached from another angle, see [china logistics cost gdp 13 1 percent](/blog/china-logistics-cost-gdp-13-1-percent-2030/).
 
+For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
+
 ## The point
 
 The trigger fired on 29 September and the surcharge started on 1 October, so there is no decision left about whether Brazilian beef pays the 55% for an October arrival — it does. The decision is what to do with the next order. Price the surcharge on customs value, put that figure against a quote from another origin, and treat the rule as fixed by the notice.

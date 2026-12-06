@@ -183,6 +183,8 @@ Origin-switch budget:
 
 For the same question approached from another angle, see [china logistics cost gdp 13 1 percent](/blog/china-logistics-cost-gdp-13-1-percent-2030/).
 
+For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
+
 ## The point
 
 The number that matters is not 55% on its own. It is 55% of the declared value of every Brazilian beef consignment declared from 00:00 on 1 October 2026, stacked on the MFN rate, with the start date fixed by a quota that filled on 29 September and a rule that counts to the third day. An importer who reprices against that figure before the next booking keeps the decision in their own hands. An importer who waits finds the decision already made at the border.
