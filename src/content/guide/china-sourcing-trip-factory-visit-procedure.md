@@ -94,3 +94,5 @@ Each of these is avoidable by ordering the steps as above: entry basis first, co
 The trip is not the cost — the order of the steps is. Establish the entry basis, verify who you are meeting, fix what the visit must prove, keep the agent's fee separate from the goods price, and leave with documents rather than impressions.
 
 For the paperwork and the cost in one place, see DPRK top leader to pay state visit to China.
+
+For the paperwork and the cost in one place, see [China's top political advisor accompanies DPRK top leader on visit to Tianjin](/guide/china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-/).

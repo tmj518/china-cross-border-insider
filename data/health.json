@@ -1,27 +1,27 @@
 {
-  "at": "2026-12-04T07:20:48.358Z",
+  "at": "2026-12-07T07:20:55.055Z",
   "streaks": {
-    "fallback": {
-      "verdict": "PUBLISHED",
-      "count": 5,
-      "at": "2026-12-04T01:21:26.587Z"
-    },
     "c": {
       "verdict": "PUBLISHED",
-      "count": 3,
-      "at": "2026-12-02T07:21:39.631Z"
+      "count": 4,
+      "at": "2026-12-07T07:20:55.005Z"
+    },
+    "fallback": {
+      "verdict": "PUBLISHED",
+      "count": 4,
+      "at": "2026-12-04T01:21:26.587Z"
     },
     "script": {
       "verdict": "PUBLISHED-DEGRADED",
       "count": 1,
-      "at": "2026-12-03T23:21:16.658Z"
+      "at": "2026-12-06T23:21:16.302Z"
     }
   },
   "lastRun": {
-    "at": "2026-12-04T01:21:26.587Z",
-    "route": "fallback",
+    "at": "2026-12-07T07:20:55.005Z",
+    "route": "c",
     "verdict": "PUBLISHED",
-    "article": "china-asean-jointly-explore-new-paths-for-promoting-health-through-spo"
+    "article": "china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-"
   },
   "metrics": {
     "files": 1,
@@ -42,8 +42,8 @@
     ]
   },
   "warnings": [
-    "fallback has ended PUBLISHED 5 runs in a row.",
-    "c has ended PUBLISHED 3 runs in a row.",
+    "c has ended PUBLISHED 4 runs in a row.",
+    "fallback has ended PUBLISHED 4 runs in a row.",
     "The last run had 212 failures no fallback recovered ({\"no provider key present\":205,\"HTTP 401\":6,\"network timeout\":1}). Recovered failures are a fact about the route; unrecovered ones are a fault in the run."
   ]
 }

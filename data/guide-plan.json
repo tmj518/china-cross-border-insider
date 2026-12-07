@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T07:20:31.512Z",
+  "at": "2026-12-07T07:20:24.404Z",
   "days": 90,
   "gsc": true,
   "plan": [
@@ -427,6 +427,14 @@
       }
     ],
     [
+      "china-z-visa-requirements",
+      {
+        "impressions": 3,
+        "clicks": 0,
+        "position": 67.5
+      }
+    ],
+    [
       "home-return-permit-application-hong-kong",
       {
         "impressions": 2,
@@ -448,14 +456,6 @@
         "impressions": 1,
         "clicks": 0,
         "position": 61
-      }
-    ],
-    [
-      "china-z-visa-requirements",
-      {
-        "impressions": 2,
-        "clicks": 0,
-        "position": 67.5
       }
     ]
   ]

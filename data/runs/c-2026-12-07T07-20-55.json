@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-07T07:20:55.005Z",
+  "runId": "47770968856",
+  "route": "c",
+  "verdict": "PUBLISHED",
+  "article": "china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-",
+  "seconds": 31,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0025
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "4 candidate(s)"
+    },
+    {
+      "name": "grounding china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "china-sourcing-trip-factory-visit-procedure, beidou-terminal-devices-china-2026-importer-tracking"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}
