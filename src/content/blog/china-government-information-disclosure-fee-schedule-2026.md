@@ -101,9 +101,9 @@ Now consider the page volume on a single request. A customs ruling file that ret
 
 A larger file of 250 pages costs nothing for the first 30 pages, 700 yuan for pages 31–100, 2,000 yuan for pages 101–200 (100 pages at 20 yuan), and 2,000 yuan for pages 201–250 (50 pages at 40 yuan). The total is 4,700 yuan for one request.
 
-The 20-working-day payment deadline is the operational trap. The clock starts the day after the fee notice is received. If payment does not arrive within 20 working days, the request is void and the agency stops processing. For a foreign importer working through counsel, the deadline requires a payment instruction to be ready before the notice arrives, not after.
+The 20-working-day payment deadline is the operational trap. The measures do not define "working day" - whether statutory holidays and make-up weekend days count is not stated - so the only safe reading is to pay early. The clock starts the day after the fee notice is received. If payment does not arrive within 20 working days, the request is void and the agency stops processing. For a foreign importer working through counsel, the deadline requires a payment instruction to be ready before the notice arrives, not after.
 
-The fee schedule does not state whether the 100 yuan per-item charge and the per-page charges apply to the same request simultaneously. The measures present them as separate tracks: one by application count, one by page volume. An importer filing its 11th request in a month that returns 150 pages faces both charges — 100 yuan for the item and 1,700 yuan for the pages — unless the measures exclude that combination. The text does not state an exclusion.
+The fee schedule does not state whether the 100 yuan per-item charge and the per-page charges apply to the same request simultaneously. The measures present them as separate tracks: one by application count, one by page volume. An importer filing its 11th request in a month that returns 150 pages faces a 100 yuan item charge and, separately, a 1,700 yuan page charge — whether the two stack on one request is not stated in the measures — unless the measures exclude that combination. The text does not state an exclusion.
 
 For a foreign buyer, the practical question is whether the information is worth the fee. A customs ruling that determines a tariff classification is worth 1,700 yuan if it prevents a misclassification penalty. A policy document that clarifies an import restriction is worth 4,700 yuan if it avoids a blocked shipment. The fee schedule prices the request, not the value of the answer.
 
@@ -145,7 +145,7 @@ The fee measures state that an applicant must pay within 20 working days, counte
 
 **Do the per-item and per-page fees apply to the same request?**
 
-The fee measures present two separate charging tracks: one by application count per calendar month, and one by page volume per single request. The text does not state that the tracks are mutually exclusive. An applicant filing its 11th request in a month that returns 150 pages faces both the 100 yuan per-item charge and the per-page charges of 1,700 yuan, for a total of 1,800 yuan, unless the measures exclude that combination. The document does not state an exclusion. An importer should budget for both charges on any request that exceeds the free volume in either track.
+The fee measures present two separate charging tracks: one by application count per calendar month, and one by page volume per single request. The text does not state that the tracks are mutually exclusive. An applicant filing its 11th request in a month that returns 150 pages is quoted 100 yuan for the item and 1,700 yuan for the pages. Whether both charges fall on the same request is not stated: the measures set the tracks out separately and say nothing about stacking. The prudent budget is the higher of the two, 1,700 yuan, plus the 100 yuan item charge held as a contingency rather than a certainty.
 
 ## How we calculated this
 
@@ -168,10 +168,12 @@ Scenario 3: One request returning 250 pages
   Pages 201–250: 50 pages × 40 yuan = 2,000 yuan
   Total: 4,700 yuan
 
-Scenario 4: 11th request in a month, returning 150 pages
+Scenario 4: an 11th request in a month that also returns 150 pages
   Per-item charge: 100 yuan
   Per-page charge: 1,700 yuan
-  Total: 1,800 yuan
+  NOT STATED: whether both tracks apply to one request. The measures set them out
+  separately and do not say they stack. If they do, the bill is 1,800 yuan; if the
+  page track displaces the item charge, it is 1,700. Treat 1,800 as an upper bound.
 ```
 
 ## The point
