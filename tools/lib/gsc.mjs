@@ -226,5 +226,14 @@ export function isoDaysAgo(days) {
 }
 
 export function today() {
+  /*
+   * BEIJING DATE, NOT UTC.
+   *
+   * The 07:20 Beijing slot runs at 23:20 UTC the previous day. Using the UTC date stamped an article published on
+   * the morning of 12-07 with 2026-12-06, so the freshness check said "nothing dated today yet" every morning and
+   * the reader saw yesterday's date on a page that had just been published.
+   */
+  const bj = new Date(Date.now() + 8 * 3600e3);
+  return bj.toISOString().slice(0, 10);
   return new Date().toISOString().slice(0, 10);
 }
