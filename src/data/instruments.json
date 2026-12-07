@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -5076,6 +5076,46 @@
       "modelOutput": false
     },
     {
+      "id": "instrument-",
+      "source": "财政部《会计改革与发展“十五五”规划》",
+      "figures": [
+        {
+          "articleSlug": "china-accounting-15th-five-year-plan-2026",
+          "articleNum": 525,
+          "value": "30多名",
+          "unit": "中方代表人数",
+          "period": "十四五时期",
+          "source": "财政部《会计改革与发展“十五五”规划》",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "articleSlug": "china-accounting-15th-five-year-plan-2026",
+          "articleNum": 525,
+          "value": "39项",
+          "unit": "审计准则数量",
+          "period": "十四五时期",
+          "source": "财政部《会计改革与发展“十五五”规划》",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "articleSlug": "china-accounting-15th-five-year-plan-2026",
+          "articleNum": 525,
+          "value": "2026年10月23日",
+          "unit": "印发日期",
+          "period": "2026-10-23",
+          "source": "财政部《会计改革与发展“十五五”规划》",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "articleNums": [
+        525
+      ],
+      "articleSlugs": [
+        "china-accounting-15th-five-year-plan-2026"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "calculated-24-april-2027-minus-4-october-2026-using",
       "source": "Calculated: 24 April 2027 minus 4 October 2026, using the deadlines in Notice C/2026/6637",
       "figures": [
@@ -6286,6 +6326,37 @@
       ],
       "articleSlugs": [
         "vietnam-polyester-yarn-sunset-review-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "instrument--525",
+      "source": "财政部《财政部门行使行政处罚裁量权指导规范》",
+      "figures": [
+        {
+          "articleSlug": "china-accounting-15th-five-year-plan-2026",
+          "articleNum": 525,
+          "value": "2027年1月1日",
+          "unit": "effective date",
+          "period": "from 2027-01-01",
+          "source": "财政部《财政部门行使行政处罚裁量权指导规范》",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "articleSlug": "china-accounting-15th-five-year-plan-2026",
+          "articleNum": 525,
+          "value": "2026年10月19日",
+          "unit": "印发日期",
+          "period": "2026-10-19",
+          "source": "财政部《财政部门行使行政处罚裁量权指导规范》",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "articleNums": [
+        525
+      ],
+      "articleSlugs": [
+        "china-accounting-15th-five-year-plan-2026"
       ],
       "modelOutput": false
     }

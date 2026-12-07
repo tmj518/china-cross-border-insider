@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T01:24:39.416Z",
+  "at": "2026-12-07T23:30:14.511Z",
   "date": "2026-12-07",
   "persona": "bri",
   "moment": "arrive",
@@ -15,7 +15,7 @@
   "total": 38,
   "rows": [
     {
-      "query": "china business visa india",
+      "query": "china business visa indians",
       "engines": [
         "google"
       ],
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "query": "china business visa indians",
+      "query": "china business visa india",
       "engines": [
         "google"
       ],

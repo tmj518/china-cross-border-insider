@@ -143,6 +143,8 @@ Importers should therefore put the 15-day figure in the base closing timetable o
 
 > Also read: [China reissues 7-year treasury at 1.49%: what](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/)
 
+> Also read: [China's 15th Five-Year Accounting Plan: What Importers](/blog/china-accounting-15th-five-year-plan-2026/)
+
 ## For you
 
 - **Importers signing an EU acquisition before 17 January 2028:** place the 15-day fast-closure figure in the base timetable and add a separate completion condition for in-depth assessment.

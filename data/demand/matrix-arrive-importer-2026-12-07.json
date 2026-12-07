@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T01:23:42.513Z",
+  "at": "2026-12-07T23:29:17.552Z",
   "date": "2026-12-07",
   "persona": "importer",
   "moment": "arrive",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "query": "china trade fair 2026",
+      "query": "china trade fair",
       "engines": [
         "google"
       ],
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "query": "china trade fair",
+      "query": "china trade fair 2026",
       "engines": [
         "google"
       ],
@@ -133,7 +133,16 @@
       ]
     },
     {
-      "query": "china trade fair in october",
+      "query": "china trade fair october",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china trade fair"
+      ]
+    },
+    {
+      "query": "china trade fair in india",
       "engines": [
         "google"
       ],
@@ -143,15 +152,6 @@
     },
     {
       "query": "china trade fair visa",
-      "engines": [
-        "google"
-      ],
-      "seeds": [
-        "china trade fair"
-      ]
-    },
-    {
-      "query": "china trade fair guangzhou",
       "engines": [
         "google"
       ],

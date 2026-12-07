@@ -150,6 +150,8 @@ Listing: 14 December 2026
 Maturity: 15 September 2033
 ```
 
+For the same question approached from another angle, see [china accounting 15th five year plan](/blog/china-accounting-15th-five-year-plan-2026/).
+
 ## The point
 
 The 7-year treasury reissue of 1040 billion yuan at a 1.49% coupon, tendered on 9 December 2026, is a directional signal for importers. It tells you the Chinese government borrows cheaply for seven years, which is the backdrop for supplier financing costs. The reissue adds supply to the market, which has a tightening effect on liquidity. The notice does not state the secondary market yield, the bank margin, or the effect on your supplier's borrowing rate. What it establishes is the coupon, the face value, the tender time, the payment deadline and the listing date. Use those facts to gauge the direction of China's borrowing costs and to negotiate payment terms from a position of knowledge.

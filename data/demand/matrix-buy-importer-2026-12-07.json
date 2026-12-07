@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T01:23:33.416Z",
+  "at": "2026-12-07T23:29:08.455Z",
   "date": "2026-12-07",
   "persona": "importer",
   "moment": "buy",
@@ -214,15 +214,6 @@
       ]
     },
     {
-      "query": "china import tax rate",
-      "engines": [
-        "google"
-      ],
-      "seeds": [
-        "china import tax"
-      ]
-    },
-    {
       "query": "china import tax to uk",
       "engines": [
         "google"
@@ -232,7 +223,7 @@
       ]
     },
     {
-      "query": "china import tax calculator",
+      "query": "china import tax rate",
       "engines": [
         "google"
       ],
@@ -241,7 +232,7 @@
       ]
     },
     {
-      "query": "china import tax europe",
+      "query": "china import tax calculator",
       "engines": [
         "google"
       ],
@@ -260,6 +251,15 @@
     },
     {
       "query": "china import tax on cars",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china import tax"
+      ]
+    },
+    {
+      "query": "china import tax europe",
       "engines": [
         "google"
       ],

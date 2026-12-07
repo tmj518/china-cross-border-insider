@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T01:22:27.492Z",
+  "at": "2026-12-07T23:28:02.412Z",
   "date": "2026-12-07",
   "persona": "platform-seller",
   "moment": "buy",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "query": "dropshipping from china to canada",
+      "query": "dropshipping from china to uk",
       "engines": [
         "google"
       ],
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "query": "dropshipping from china to uk",
+      "query": "dropshipping from china to canada",
       "engines": [
         "google"
       ],

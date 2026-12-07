@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-06T23:21:16.302Z",
+  "lastRun": "2026-12-07T23:21:27.474Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-government-information-disclosure-fee-schedule-2026",
-  "runs": 77,
-  "published": 60,
+  "lastArticle": "china-accounting-15th-five-year-plan-2026",
+  "runs": 78,
+  "published": 61,
   "lastUsage": {
-    "calls": 11,
-    "failed": 4,
-    "usd": 0.0354,
-    "promptTokens": 103125,
-    "completionTokens": 11474
+    "calls": 12,
+    "failed": 2,
+    "usd": 0.0379,
+    "promptTokens": 254970,
+    "completionTokens": 12470
   }
 }

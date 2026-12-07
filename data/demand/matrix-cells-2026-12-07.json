@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T01:26:51.952Z",
+  "at": "2026-12-07T23:32:24.614Z",
   "date": "2026-12-07",
   "instrument": "Google and Bing public autocomplete. Returns phrasings, not volume; read it as a scope map, not a ranking.",
   "qualityRules": [
@@ -46,11 +46,12 @@
       "clean": 46,
       "own": 45,
       "calc": 0,
-      "pages": 6,
+      "pages": 7,
       "pageIds": [
         "blog/china-visa-free-49-countries-extended-2028",
         "guide/china-business-visa-fee-procedure-india-nigeria",
         "guide/china-business-visa-fee-procedure",
+        "guide/china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-",
         "guide/china-student-visa-application-procedure",
         "guide/china-student-visa-x-application-procedure-2026-12",
         "guide/china-work-permit-visa-policy-change-procedure"
@@ -162,11 +163,12 @@
       "clean": 43,
       "own": 42,
       "calc": 42,
-      "pages": 55,
+      "pages": 56,
       "pageIds": [
         "blog/beidou-terminal-devices-china-2026-importer-tracking",
         "blog/brazil-beef-import-additional-55-percent-tariff-october-2026",
         "blog/china-2026-export-duty-wrought-metals",
+        "blog/china-accounting-15th-five-year-plan-2026",
         "blog/china-asean-fta-3-0-upgrade-protocol-december-2026",
         "blog/china-brazil-beef-55-percent-tariff-trigger-october-2026",
         "blog/china-brazil-beef-safeguard-55-percent-tariff-october-2026",
@@ -465,8 +467,9 @@
       "clean": 21,
       "own": 11,
       "calc": 0,
-      "pages": 1,
+      "pages": 2,
       "pageIds": [
+        "guide/china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-",
         "guide/china-work-permit-visa-policy-change-procedure"
       ],
       "verdict": "有需求·有页面",
@@ -546,7 +549,7 @@
   ],
   "intents": [
     {
-      "text": "china business visa india",
+      "text": "china business visa indians",
       "moment": "arrive",
       "persona": "bri",
       "kind": "informational",
@@ -557,7 +560,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china business visa indians",
+      "text": "china business visa india",
       "moment": "arrive",
       "persona": "bri",
       "kind": "informational",
@@ -1536,7 +1539,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china trade fair 2026",
+      "text": "china trade fair",
       "moment": "arrive",
       "persona": "importer",
       "kind": "informational",
@@ -1547,7 +1550,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china trade fair",
+      "text": "china trade fair 2026",
       "moment": "arrive",
       "persona": "importer",
       "kind": "informational",
@@ -1613,7 +1616,18 @@
       "chinaAnchored": true
     },
     {
-      "text": "china trade fair in october",
+      "text": "china trade fair october",
+      "moment": "arrive",
+      "persona": "importer",
+      "kind": "informational",
+      "computable": false,
+      "seed": "china trade fair",
+      "source": "google",
+      "direction": "within-china",
+      "chinaAnchored": true
+    },
+    {
+      "text": "china trade fair in india",
       "moment": "arrive",
       "persona": "importer",
       "kind": "informational",
@@ -1625,17 +1639,6 @@
     },
     {
       "text": "china trade fair visa",
-      "moment": "arrive",
-      "persona": "importer",
-      "kind": "informational",
-      "computable": false,
-      "seed": "china trade fair",
-      "source": "google",
-      "direction": "within-china",
-      "chinaAnchored": true
-    },
-    {
-      "text": "china trade fair guangzhou",
       "moment": "arrive",
       "persona": "importer",
       "kind": "informational",
@@ -3054,17 +3057,6 @@
       "chinaAnchored": true
     },
     {
-      "text": "china import tax rate",
-      "moment": "buy",
-      "persona": "importer",
-      "kind": "transactional",
-      "computable": true,
-      "seed": "china import tax",
-      "source": "google",
-      "direction": "out-of-china",
-      "chinaAnchored": true
-    },
-    {
       "text": "china import tax to uk",
       "moment": "buy",
       "persona": "importer",
@@ -3076,7 +3068,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china import tax calculator",
+      "text": "china import tax rate",
       "moment": "buy",
       "persona": "importer",
       "kind": "transactional",
@@ -3087,7 +3079,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china import tax europe",
+      "text": "china import tax calculator",
       "moment": "buy",
       "persona": "importer",
       "kind": "transactional",
@@ -3110,6 +3102,17 @@
     },
     {
       "text": "china import tax on cars",
+      "moment": "buy",
+      "persona": "importer",
+      "kind": "transactional",
+      "computable": true,
+      "seed": "china import tax",
+      "source": "google",
+      "direction": "out-of-china",
+      "chinaAnchored": true
+    },
+    {
+      "text": "china import tax europe",
       "moment": "buy",
       "persona": "importer",
       "kind": "transactional",
@@ -3373,7 +3376,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "dropshipping from china to canada",
+      "text": "dropshipping from china to uk",
       "moment": "buy",
       "persona": "platform-seller",
       "kind": "informational",
@@ -3384,7 +3387,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "dropshipping from china to uk",
+      "text": "dropshipping from china to canada",
       "moment": "buy",
       "persona": "platform-seller",
       "kind": "informational",
@@ -3626,17 +3629,6 @@
       "chinaAnchored": true
     },
     {
-      "text": "student discount china southern",
-      "moment": "buy",
-      "persona": "student",
-      "kind": "informational",
-      "computable": false,
-      "seed": "student discount china",
-      "source": "google",
-      "direction": "within-china",
-      "chinaAnchored": true
-    },
-    {
       "text": "student discount china",
       "moment": "buy",
       "persona": "student",
@@ -3649,6 +3641,17 @@
     },
     {
       "text": "student discount china southern airlines",
+      "moment": "buy",
+      "persona": "student",
+      "kind": "informational",
+      "computable": false,
+      "seed": "student discount china",
+      "source": "google",
+      "direction": "within-china",
+      "chinaAnchored": true
+    },
+    {
+      "text": "student discount china southern",
       "moment": "buy",
       "persona": "student",
       "kind": "informational",
@@ -5892,7 +5895,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "foreign exchange regulations china",
+      "text": "china foreign exchange regulations",
       "moment": "policy",
       "persona": "expat",
       "kind": "informational",
