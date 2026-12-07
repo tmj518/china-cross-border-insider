@@ -538,6 +538,16 @@ Also required:
   - at least one blockquote line starting with "> " (a definition block for the key term)
   - at least one markdown table, and at least 3 rows of a table carrying an amount
   - at least 3 internal links to other articles, in the form [anchor](/blog/<slug>/)
+/*
+ * DERIVED TOTALS ARE ASSUMPTIONS, NOT FINDINGS.
+ *
+ * 2026-12-06: an article added a 100 yuan per-item charge to a 1,700 yuan per-page charge and published 1,800 yuan
+ * as the price, while the same article admitted the measures do not say the two tracks stack. The reviewer caught it;
+ * the reader would have quoted it. Any total that is not stated in a source must be labelled as an assumption and
+ * must carry the bound: "if X applies, the bill is A; if the charge replaces it, B".
+ */
+- A total you derive rather than read is an assumption. State the assumption in the same sentence, give the bound
+  (what the figure is if the assumption fails), and never present the sum as the price.
   - 1,200 to 1,800 words of body prose if the article carries a cost table
   - 1,000 to 2,000 words of body prose if it does not. The floor is dead: the gate accepts 100 words
     now, so no article is rejected for length. But a short article is a worse article, and the honest way to fill
