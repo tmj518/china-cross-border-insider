@@ -372,7 +372,11 @@
       "why": "",
       "directionMix": {
         "within-china": 16
-      }
+      },
+      "produced": "published",
+      "producedAt": "2026-12-08",
+      "slug": "china-cost-of-living-international-students-procedure",
+      "publishedOn": "2026-12-08"
     },
     {
       "moment": "live",

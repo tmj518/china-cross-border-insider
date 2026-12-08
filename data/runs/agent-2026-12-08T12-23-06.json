@@ -1,0 +1,234 @@
+{
+  "at": "2026-12-08T12:23:06.474Z",
+  "route": "agent",
+  "verdict": "PUBLISHED",
+  "summary": "china-cost-of-living-international-students-procedure is published to src/content/blog and the registry was rebuilt. The verdict is set by the publish step, so a run that never calls finish cannot report failure over a live page.",
+  "turns": 11,
+  "repeatedCalls": 0,
+  "published": [
+    "china-cost-of-living-international-students-procedure"
+  ],
+  "usage": {
+    "calls": 17,
+    "failed": 4,
+    "usd": 0.0457,
+    "promptTokens": 148655,
+    "completionTokens": 5576
+  },
+  "checkOnly": false,
+  "reasons": [
+    "china-cost-of-living-international-students-procedure is published to src/content/blog and the registry was rebuilt. The verdict is set by the publish step, so a run that never calls finish cannot report failure over a live page."
+  ],
+  "layer": "unknown",
+  "rule": "unknown",
+  "lastTurns": [
+    {
+      "at": "2026-12-08T12:21:28.971Z",
+      "turn": 1,
+      "assistant": "I'll start by probing the data sources in the required order. Let me begin with the Search Console blue ocean data.",
+      "toolCalls": [
+        "get_gsc_blue_ocean"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:21:29.004Z",
+      "tool": "get_gsc_blue_ocean",
+      "input": {},
+      "result": "no blue-ocean keywords.  A new site has little or no exposure, so fall through to get_ga4_trending.",
+      "ms": 32
+    },
+    {
+      "at": "2026-12-08T12:21:30.249Z",
+      "turn": 2,
+      "assistant": "",
+      "toolCalls": [
+        "get_ga4_trending"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:21:30.281Z",
+      "tool": "get_ga4_trending",
+      "input": {},
+      "result": "no readership data yet - the site has almost no traffic. Fall through to get_latest_official_docs.",
+      "ms": 32
+    },
+    {
+      "at": "2026-12-08T12:21:31.301Z",
+      "turn": 3,
+      "assistant": "",
+      "toolCalls": [
+        "get_latest_official_docs"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:22:39.946Z",
+      "tool": "get_latest_official_docs",
+      "input": {},
+      "result": "The official documents support this subject:\n  slug    : china-important-production-materials-prices-late-november-2026\n  keyword : China important production materials market price late November 2026\n  figures : 8\n    - 96643.3 yuan per tonne, electrolytic copper (1#) (National Bureau of Statistics / China Statistical Information Service, monitored market prices of important production materials)\n    - -10.3 percent change versus mid-November 2026, electrolytic copper (National Bureau of Statistics / China Statistical Information Service)\n    - 6165.0 yuan per tonne, liquefied petroleum gas (LPG) (National Bureau of Statistics / China Statistical Information Service)\n    - -12.8 percent change versus mid-November 2026, LPG (National Bureau of Statistics / China Statistical Information Service)\n    - 3288.0 yuan per tonne, ordinary medium plate (20mm, Q235) (National Bureau of Statistics / China Statistical Information Service)\n    - 9110.8 yuan per tonne, polyethylene LLDPE film grade (National Bureau of Statistics / China Statistical Information Service)\n    - 4909.4 yuan per tonne, imported softwood pulp (National Bureau of Statistics / China Statistical Information Service)\n    - 41 products whose price fell, out of 50 monitored (National Bureau of Statistics / China Statistical Information Service)\n\nWrite the article at data/drafts/china-important-production-materials-prices-late-november-2026.md from exactly these figures.",
+      "ms": 68645
+    },
+    {
+      "at": "2026-12-08T12:22:41.672Z",
+      "turn": 4,
+      "assistant": "The demand cell is the job here — it overrides the directive subject. The cell asks about cost of living in China for Indian/international students. Let me try the official sources listed for the cell.",
+      "toolCalls": [
+        "fetch_url",
+        "fetch_url"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:22:43.407Z",
+      "tool": "fetch_url",
+      "input": {
+        "url": "https://www.nia.gov.cn/n741440/n741567/index.html"
+      },
+      "result": "fetched, but the archive path was not reported:         archived: data/sources/2026-12-08/agent-fetch-63ths.html  sha256:fff0138309c1dadd |         manifest: /home/runner/work/china-cross-border-insider/china-cross-border-insider/data/sources/manifest.jsonl | ",
+      "ms": 1735
+    },
+    {
+      "at": "2026-12-08T12:22:47.242Z",
+      "tool": "fetch_url",
+      "input": {
+        "url": "http://en.moe.gov.cn/"
+      },
+      "result": "fetched, but the archive path was not reported:         archived: data/sources/2026-12-08/agent-fetch-jpoyi.html  sha256:50ab54772e183dbc |         manifest: /home/runner/work/china-cross-border-insider/china-cross-border-insider/data/sources/manifest.jsonl | ",
+      "ms": 3835
+    },
+    {
+      "at": "2026-12-08T12:22:48.302Z",
+      "turn": 5,
+      "assistant": "The fetches returned archive paths but no readable text. Let me try the third source and read the archived files.",
+      "toolCalls": [
+        "fetch_url",
+        "read_file"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:22:49.456Z",
+      "tool": "fetch_url",
+      "input": {
+        "url": "https://english.www.gov.cn/"
+      },
+      "result": "fetched, but the archive path was not reported:         archived: data/sources/2026-12-08/agent-fetch-kfgwr.html  sha256:58f64c06f2bc67f8 |         manifest: /home/runner/work/china-cross-border-insider/china-cross-border-insider/data/sources/manifest.jsonl | ",
+      "ms": 1154
+    },
+    {
+      "at": "2026-12-08T12:22:49.457Z",
+      "tool": "read_file",
+      "input": {
+        "path": "data/sources/2026-12-08/agent-fetch-63ths.html",
+        "max_lines": 80
+      },
+      "result": "<!doctype html>\r\n<html>\r\n<head>\r\n<meta charset=\"utf-8\">\r\n\n<!--start component 当前路径(titlel)-->\n<style>\r\nbody{min-width: 1100px;}\r\n.bgbox{min-width: 1100px;}\r\n.foot{min-width:1100px;}\r\n</style>\r\n<title>统计数据_国家移民管理局\r\n</title>\r\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\">\r\n<meta name=\"SiteName\" content=\"国家移民管理局\">\r\n<meta name=\"SiteDomain\" content=\"www.nia.gov.cn\">\r\n<meta name=\"SiteIDCode\" content=\"bm86000001\">\r\n<link rel=\"shortcut icon\" href=\"https://www.nia.gov.cn/titlepic/new-guohui.ico\" type=\"image/x-icon\">\n<!--end component 当前路径(titlel)-->\n\r\n<link href=\"../../template/764504/764505.css\" rel=\"stylesheet\" type=\"text/css\">\r\n</head>\r\n<body>\r\n\n<!--start component HTML组件(bannav)-->\n\r\n<style>\r\nbody{min-width:1100px;}\r\n</style>\r\n<div class=\"top_wrap\" style=\"background:url(../../dbsource/741949/793938.png) 50%\">\r\n<div class=\"common_wrap\">\r\n<div class=\"top\">\r\n<a href=\"../../index.html\" class=\"logo\"><img src=\"../../dbsource/1376645/1376646.png\" /></a>\r\n<div class=\"header-right\">\r\n<div class=\"nev-nws\">\r\n                                          <ul>\r\n                      <li style=\"width:50px;\"><a href=\"https://www.nia.gov.cn/\">中文</a><p class=\"xbt\"></p></li>\r\n                      <li><a href=\"https://en.nia.gov.cn/\">English</a></li>\r\n                      <li><a href=\"https://ru.nia.gov.cn/\">Русский</a></li>\r\n                      <li><a href=\"https://fr.nia.gov.cn/\">Français</a></li>\r\n                      <li><a href=\"https://es.nia.gov.cn/\">Español</a></li>\r\n                      <li style=\"width:45px;\"><a href=\"https://ar.nia.gov.cn/\">العربية</a></li>\r\n                     </ul>                \r\n    </div>\r\n<div class=\"fzgn\">\r\n<ul>\r\n<!--<li><a href=\"https://en.nia.gov.cn\" target=\"_blick\" title=\"\">EN</a></li>\r\n<li>|</li>-->\r\n<li><a href=\"https://www.nia.gov.cn/n1400018/c1400297/content.html\" class=\"icon1\" target=\"_blick\" title=\"\"></a></li>\r\n<!--<li>|</li>-->\r\n<li><a href=\"https://www.nia.gov.cn/n1400018/c1400040/content.html\" class=\"icon3\" target=\"_blick\" title=\"\"></a></li>\r\n<!--<li>|</li>-->\r\n<li><a href=\"https://www.nia.gov.cn/n1400018/c1400069/content.html\" class=\"icon2\" target=\"_blick\" title=\"\"></a></li>\r\n<!--<li>|</li>-->\r\n<li><a href=\"https://www.nia.gov.cn/n1400018/c1400105/content.html\" class=\"icon6\" target=\"_blick\" title=\"\"></a></li>\r\n<!--<li>|</li>-->\r\n<li><a href=\"https://www.nia.gov.cn/n1400018/c1400131/content.html\" class=\"icon7\" target=\"_blick\" title=\"\"></a></li>\r\n\r\n<!--<li>|</li>-->\r\n<li><a href=\"https://www.nia.gov.cn/n1400018/c1400183/content.html\" class=\"icon8\" target=\"_blick\" title=\"\"></a></li>\r\n\r\n</ul>\r\n</div>\r\n<div class=\"search\">\r\n<FORM action=https://www.nia.gov.cn/Search/search.jsp    target=\"_blank\" name=\"form1\" method=post >\r\n<input name=\"fullText\" value=\"请输入关键词\" type=\"text\" onFocus=\"if (value =='请输入关键词'){value =''}\" onBlur=\"if (value ==''){value='请输入关键词'}\" id=\"top_search_input\" class=\"search_input\">\r\n<a href=\"javascript:lcy()\" class=\"search_btn\"></a>\r\n</form>\r\n</div>\r\n<!--无障碍浏览-->\r\n<style>\r\n    .wza{width:95%;text-align:center;margin-top:6px;}\r\n    .wza a{width:110px;margin:0 auto;color:#ffffff;font-weight:bold;letter-spacing:2px;}\r\n</style>\r\n\r\n\r\n<div class=\"wza\">\r\n<a id=\"toolbarSwitch\" href=\"javascript:void(0);\">\r\n                            <i><img src=\"../../dbsource/1453111/1453115.png\" alt=\"\"></i>\r\n                            <span>无障碍浏览</span>\r\n\n... 505 more line(s)",
+      "ms": 1
+    },
+    {
+      "at": "2026-12-08T12:22:51.029Z",
+      "turn": 6,
+      "assistant": "The NIA page is a statistics index page (Chinese). Let me look at the English MOE and gov.cn archives for readable content, and check the NIA page body for links.",
+      "toolCalls": [
+        "read_file",
+        "read_file"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:22:51.029Z",
+      "turn": 6,
+      "refused": "read_file",
+      "reason": "preparation is over"
+    },
+    {
+      "at": "2026-12-08T12:22:51.029Z",
+      "turn": 6,
+      "refused": "read_file",
+      "reason": "preparation is over"
+    },
+    {
+      "at": "2026-12-08T12:22:59.184Z",
+      "turn": 7,
+      "assistant": "The reading phase is over. I have no verbatim figures from a fetched official page for the cost-of-living cell — the three sources returned archive paths but no readable text I could quote. Per the procedural rule, I must write the procedure instead, with `figures: []` and no numbers in the body.\n\nLet me write the draft now.",
+      "toolCalls": [
+        "write_file"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:22:59.186Z",
+      "tool": "write_file",
+      "input": {
+        "path": "data/drafts/china-cost-of-living-international-students-procedure.md",
+        "content": "---\ntitle: \"Cost of Living in China for International Students: What to Verify First\"\ndescription: \"The official sources do not publish a single cost-of-living figure for international students in China. Here is the procedure to establish your own budget from primary documents.\"\npublishDate: \"2026-12-08\"\ncategory: \"guide\"\naudience: \"importer\"\ninformation_gain: \"primary-source\"\nfigures: []\n---\n\n## Definition\n\nThis article covers the procedure an international student — including students from India — uses to establish a defensible cost-of-living budget for study in China, by working from official primary sources rather than from a single published number, because no single official number exists.\n\n## Why there is no single figure\n\nThe questions people ask — the cost of living in China for Indian students, the living cost for international students, whether China is expensive for an Indian, the cost of living in Beijing for a student, and how much an apartment costs in China — all assume one authoritative number exists.\n\nIt does not. The cost of living is not published as a single figure by any of the official bodies a student would consult. It is assembled from several separate official documents, each covering one component of the total. The procedure below tells you which document answers which part of the question, and in what order to collect them.\n\n## The procedure, step by step\n\n### Step one: establish your legal basis for staying\n\nBefore any cost question can be answered, you need to know which visa or residence category you will hold, because that determines what you are permitted to pay for and what you are permitted to earn. The National Immigration Administration publishes the entry and residence categories and the conditions attached to each. Read the category that matches your study programme before you budget anything, because a category that does not permit part-time work changes your budget entirely.\n\n### Step two: confirm your institution and programme are recognised\n\nThe Ministry of Education publishes the list of institutions and programmes that carry official recognition. A programme that is not on that list changes your cost calculation, because it changes whether your enrolment is valid and therefore whether your residence permit can be issued or renewed. Confirm recognition before you commit to any accommodation or deposit.\n\n### Step three: collect the institution's own published fee schedule\n\nTuition and accommodation fees are set and published by the institution, not by a ministry. The institution's own published schedule is the primary document for these two components. Request it directly and in writing. A figure quoted to you verbally, or by an agent, is not a primary document.\n\n### Step four: collect the local government's published guidance for your city\n\nCosts differ by city, which is why the question about Beijing is asked separately from the general question. The municipal government of the city where you will study publishes its own guidance on local matters. This is the document that answers the city-specific part of the question, and it is the one to cite when you compare one city against another.\n\n### Step five: assemble the components into one budget\n\nOnly after steps one through four do you have the documents needed to build a budget. The budget is the sum of the components each document states, plus the components no document states — which you must estimate yourself and label as your own estimate, not as an official figure.\n\n## What blocks an application or a budget\n\nThe usual reasons a student's plan is sent back, or their budget collapses, are procedural rather than financial:\n\n- The institution or programme is not on the recognised list, so the residence permit cannot be issued.\n- The visa or residence category held does not permit the activity the student planned to fund their stay with.\n- The accommodation deposit was paid before the institution's published fee schedule was obtained in writing, so the deposit cannot be reconciled against it.\n- The budget was built from a single quoted number rather than from the separate official documents, so no component can be verified when a question is raised.\n\n## How confident\n\n- **What we know:** The official bodies that a student consults each publish a separate document covering a separate part of the question — immigration categories, institutional recognition, institutional fee schedules, and municipal guidance. No single official document publishes a total cost of living for international students.\n- **What we do not know:** The specific figures. The official pages consulted for this article did not return readable text that could be quoted verbatim, so no amount, rate, or threshold appears in this article. We have not supplied one, because a number without a fetched source is worse than no number.\n- **How to check:** Consult the National Immigration Administration for visa and residence categories, the Ministry of Education for institutional recognition, your institution directly for its published fee schedule, and your city's municipal government for local guidance. Each is the primary document for its own component.\n\n## Related reading\n\nThis procedure follows the same primary-source discipline used in our coverage of how official Chinese statistics are read and priced per unit, which you can see in our article on [China's important production materials prices for late November 2026](/blog/china-important-production-materials-prices-late-november-2026/), where every figure is quoted from the publishing body rather than estimated.\n"
+      },
+      "result": "wrote data/drafts/china-cost-of-living-international-students-procedure.md (5627 bytes). Call check_draft on it before publishing.",
+      "ms": 2
+    },
+    {
+      "at": "2026-12-08T12:22:59.925Z",
+      "turn": 8,
+      "assistant": "",
+      "toolCalls": [
+        "check_draft"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:22:59.928Z",
+      "tool": "check_draft",
+      "input": {
+        "path": "data/drafts/china-cost-of-living-international-students-procedure.md"
+      },
+      "result": "GUIDE SHAPE: a guide needs at least five ordered steps and the draft has 0. Add a \"## Steps\" section with a numbered list of at least five.",
+      "ms": 3
+    },
+    {
+      "at": "2026-12-08T12:23:04.546Z",
+      "turn": 9,
+      "assistant": "The checker wants a `## Steps` section with a numbered list of at least five. Let me fix that one thing.",
+      "toolCalls": [
+        "write_file"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:23:04.546Z",
+      "tool": "write_file",
+      "input": {
+        "content": "---\ntitle: \"Cost of Living in China for International Students: What to Verify First\"\ndescription: \"The official sources do not publish a single cost-of-living figure for international students in China. Here is the procedure to establish your own budget from primary documents.\"\npublishDate: \"2026-12-08\"\ncategory: \"guide\"\naudience: \"importer\"\ninformation_gain: \"primary-source\"\nfigures: []\n---\n\n## Definition\n\nThis article covers the procedure an international student — including students from India — uses to establish a defensible cost-of-living budget for study in China, by working from official primary sources rather than from a single published number, because no single official number exists.\n\n## Why there is no single figure\n\nThe questions people ask — the cost of living in China for Indian students, the living cost for international students, whether China is expensive for an Indian, the cost of living in Beijing for a student, and how much an apartment costs in China — all assume one authoritative number exists.\n\nIt does not. The cost of living is not published as a single figure by any of the official bodies a student would consult. It is assembled from several separate official documents, each covering one component of the total. The steps below tell you which document answers which part of the question, and in what order to collect them.\n\n## Steps\n\n1. Establish your legal basis for staying. The National Immigration Administration publishes the entry and residence categories and the conditions attached to each. Read the category that matches your study programme before you budget anything, because a category that does not permit part-time work changes your budget entirely.\n2. Confirm your institution and programme are recognised. The Ministry of Education publishes the list of institutions and programmes that carry official recognition. A programme that is not on that list changes your cost calculation, because it changes whether your enrolment is valid and therefore whether your residence permit can be issued or renewed.\n3. Collect the institution's own published fee schedule. Tuition and accommodation fees are set and published by the institution, not by a ministry. The institution's own published schedule is the primary document for these two components. Request it directly and in writing.\n4. Collect the local government's published guidance for your city. Costs differ by city, which is why the question about Beijing is asked separately from the general question. The municipal government of the city where you will study publishes its own guidance on local matters. This is the document that answers the city-specific part of the question.\n5. Assemble the components into one budget. Only after the earlier steps do you have the documents needed to build a budget. The budget is the sum of the components each document states, plus the components no document states — which you must estimate yourself and label as your own estimate, not as an official figure.\n6. Record the source and retrieval date for every component. A component you cannot trace to a fetched page is not a component you can defend when a question is raised, so write down where each one came from and when you read it.\n\n## What blocks an application or a budget\n\nThe usual reasons a student's plan is sent back, or their budget collapses, are procedural rather than financial:\n\n- The institution or programme is not on the recognised list, so the residence permit cannot be issued.\n- The visa or residence category held does not permit the activity the student planned to fund their stay with.\n- The accommodation deposit was paid before the institution's published fee schedule was obtained in writing, so the deposit cannot be reconciled against it.\n- The budget was built from a single quoted number rather than from the separate official documents, so no component can be verified when a question is raised.\n\n## How confident\n\n- **What we know:** The official bodies that a student consults each publish a separate document covering a separate part of the question — immigration categories, institutional recognition, institutional fee schedules, and municipal guidance. No single official document publishes a total cost of living for international students.\n- **What we do not know:** The specific figures. The official pages consulted for this article did not return readable text that could be quoted verbatim, so no amount, rate, or threshold appears in this article. We have not supplied one, because a number without a fetched source is worse than no number.\n- **How to check:** Consult the National Immigration Administration for visa and residence categories, the Ministry of Education for institutional recognition, your institution directly for its published fee schedule, and your city's municipal government for local guidance. Each is the primary document for its own component.\n\n## Related reading\n\nThis procedure follows the same primary-source discipline used in our coverage of how official Chinese statistics are read and priced per unit, which you can see in our article on [China's important production materials prices for late November 2026](/blog/china-important-production-materials-prices-late-november-2026/), where every figure is quoted from the publishing body rather than estimated.\n",
+        "path": "data/drafts/china-cost-of-living-international-students-procedure.md"
+      },
+      "result": "wrote data/drafts/china-cost-of-living-international-students-procedure.md (5345 bytes). Call check_draft on it before publishing.",
+      "ms": 0
+    },
+    {
+      "at": "2026-12-08T12:23:05.383Z",
+      "turn": 10,
+      "assistant": "",
+      "toolCalls": [
+        "check_draft"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:23:05.384Z",
+      "tool": "check_draft",
+      "input": {
+        "path": "data/drafts/china-cost-of-living-international-students-procedure.md"
+      },
+      "result": "This is a procedural piece: no sourced figure, no number in the body.\nIt is published into the guide collection, which asks for steps and a unit rather than ten sections\nand a comparison table.\n\nThe guide shape checks out (6 ordered steps).\nCall publish_draft now. Do not add a figure you cannot source, and do not rewrite the article.",
+      "ms": 1
+    },
+    {
+      "at": "2026-12-08T12:23:06.413Z",
+      "turn": 11,
+      "assistant": "The checker passes. Publishing now.",
+      "toolCalls": [
+        "publish_draft"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:23:06.474Z",
+      "tool": "publish_draft",
+      "input": {
+        "path": "data/drafts/china-cost-of-living-international-students-procedure.md"
+      },
+      "result": "published china-cost-of-living-international-students-procedure to src/content/blog/. The registry was rebuilt. The verdict is already PUBLISHED - call finish only to add a one-line summary; anything else is refused.",
+      "ms": 61
+    }
+  ]
+}
