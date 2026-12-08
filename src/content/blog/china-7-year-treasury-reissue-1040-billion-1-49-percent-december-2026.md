@@ -150,7 +150,7 @@ Listing: 14 December 2026
 Maturity: 15 September 2033
 ```
 
-For the same question approached from another angle, see [china accounting 15th five year plan](/blog/china-accounting-15th-five-year-plan-2026/).
+For the same question approached from another angle, see china accounting 15th five year plan.
 
 ## The point
 
