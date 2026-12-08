@@ -1,0 +1,55 @@
+﻿name: GSC audit
+
+# A full index audit, on demand.
+#
+# The daily sampler inspects the pages published in the last seven days, which are the least likely to be indexed.
+# "How much of the site does Google hold" is a different question, and answering it needs every published URL. That
+# is 113 inspections, well inside the 2,000-a-day URL Inspection quota, and it costs no model calls.
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Monday 10:10 Beijing - after the morning publish, before the weekly report.
+    - cron: "10 2 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gsc-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Inspect every published URL
+        env:
+          GSC_CREDENTIALS: ${{ secrets.GSC_CREDENTIALS }}
+          GSC_CREDENTIALS_BASE64: ${{ secrets.GSC_CREDENTIALS_BASE64 }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL || 'sc-domain:landedmath.com' }}
+        run: node tools/gsc-index-status.mjs --limit=400
+
+      - name: Commit the audit
+        run: |
+          git config user.name "landedmath-bot"
+          git config user.email "bot@landedmath.com"
+          git add data/gsc
+          if git diff --cached --quiet; then
+            echo "no change to record"
+          else
+            git commit -m "audit: full index inspection of every published URL"
+            for i in 1 2 3; do
+              git pull --rebase --no-edit origin main && git push && break
+              sleep 10
+            done
+          fi
