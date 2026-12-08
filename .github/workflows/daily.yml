@@ -547,6 +547,16 @@ jobs:
         continue-on-error: true
         run: node tools/link-new-article.mjs --days=2 || echo "inbound linking skipped"
 
+      - name: Submit the sitemap to Search Console again
+        # Twelve days of "Discovered - currently not indexed". A sitemap submission costs nothing, uses the scope the
+        # other GSC tools already have, and is the one crawl-side lever left on this domain.
+        continue-on-error: true
+        env:
+          GSC_CREDENTIALS: ${{ secrets.GSC_CREDENTIALS }}
+          GSC_CREDENTIALS_BASE64: ${{ secrets.GSC_CREDENTIALS_BASE64 }}
+          GSC_SITE: ${{ vars.GSC_SITE_URL || 'sc-domain:landedmath.com' }}
+        run: node tools/gsc-submit-sitemap.mjs || echo "sitemap submission skipped"
+
       - name: Tell IndexNow about the pages that changed today
         # IndexNow is the only real-time submission channel a static site has (Bing, Yandex). The tool existed and
         # was never called: nothing told any search engine that a page had appeared until it crawled the sitemap.
