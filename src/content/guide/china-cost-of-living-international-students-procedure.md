@@ -60,4 +60,4 @@ The usual reasons a student's plan is sent back, or their budget collapses, are 
 
 ## Related reading
 
-This procedure follows the same primary-source discipline used in our coverage of how official Chinese statistics are read and priced per unit, which you can see in our article on [China's important production materials prices for late November 2026](/blog/china-important-production-materials-prices-late-november-2026/), where every figure is quoted from the publishing body rather than estimated.
+This procedure follows the same primary-source discipline used in our coverage of how official Chinese statistics are read and priced per unit, which you can see in our article on China's important production materials prices for late November 2026, where every figure is quoted from the publishing body rather than estimated.

@@ -168,6 +168,8 @@ For the same question approached from another angle, see [china 91 day discount 
 
 For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
 
+For the same question approached from another angle, see [china asean fta 3 0 upgrade protocol entry into force december](/blog/china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026/).
+
 ## The point
 
 The China-ASEAN FTA 3.0 Upgrade Protocol takes effect on 1 December 2026. The direction is toward lower institutional transaction costs through legal-rule alignment. The report does not state a duty rate or a fee, so the cost consequence is directional, not priced. An importer should treat the effective date as the trigger to review their compliance setup, verify their documentation, and confirm that their suppliers and brokers know the new rules. The trade is already large and growing — $744.41 billion from January through July 2026, up 24.7 percent year on year — and the protocol is the framework for the next phase. For related context, see [China-ASEAN FTA 3.0 Upgrade Protocol takes effect Dec](/blog/china-asean-fta-3-0-upgrade-protocol-december-2026/), [China commits $20 million to APEC practical cooperation](/blog/china-apec-20-million-usd-practical-cooperation-fund/), and [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).

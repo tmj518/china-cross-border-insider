@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-07T23:21:27.474Z",
+  "lastRun": "2026-12-08T23:21:10.777Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-accounting-15th-five-year-plan-2026",
-  "runs": 78,
-  "published": 61,
+  "lastArticle": "china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026",
+  "runs": 79,
+  "published": 62,
   "lastUsage": {
-    "calls": 12,
-    "failed": 2,
-    "usd": 0.0379,
-    "promptTokens": 254970,
-    "completionTokens": 12470
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0402,
+    "promptTokens": 133237,
+    "completionTokens": 9256
   }
 }
