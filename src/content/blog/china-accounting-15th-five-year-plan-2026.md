@@ -61,7 +61,7 @@ China's Ministry of Finance issued the Accounting Reform and Development 15th Fi
 
 The Ministry of Finance published the 《会计改革与发展“十五五”规划》 (Accounting Reform and Development 15th Five-Year Plan) on 23 October 2026. The plan covers the 2026-2030 period and sets the direction for China's accounting profession, standards and digital infrastructure.
 
-The plan reports on the previous 14th Five-Year period (2021-2025): 39 audit standards were issued, including risk assessment standards, along with multiple practical guidance documents such as bank confirmation letters. More than 30 Chinese representatives were elected or re-elected to important international accounting mechanisms.
+The plan reports on the previous 14th Five-Year period (2021-2025): 39 audit standards were issued, including risk assessment standards, along with practice guidance. Those are the plan's own retrospective figures, not commitments for the next five years.
 
 The plan itself is a policy document, not a regulation. It does not state specific fees, penalties or deadlines for importers. It sets the framework for what comes next: continued alignment with international accounting standards, expansion of digital accounting systems, and deeper participation in global standard-setting bodies.
 
@@ -73,7 +73,7 @@ Separately, the Ministry of Finance issued the 《财政部门行使行政处罚
 | --- | --- | --- | --- |
 | Accounting Reform and Development 15th Five-Year Plan | 23 October 2026 | 2026-2030 period | Sets accounting agenda |
 | Guidance on Administrative Penalty Discretion | 19 October 2026 | 1 January 2027 | Standardizes penalty discretion |
-| Normalized Assistance Fund Performance Evaluation Measures | 16 November 2026 | Not stated | Sets evaluation rules for assistance funds |
+
 
 ## Why now
 
@@ -91,7 +91,7 @@ First, verification. The plan's emphasis on international alignment means Chines
 
 Second, documents. The plan pushes digitalization of accounting. That means suppliers should be able to produce digital financial records, electronic invoices and machine-readable statements. An importer who currently accepts paper statements should start requesting digital versions. The plan does not state a deadline for when digital records become mandatory, but the direction is clear.
 
-Third, risk. The penalty discretion guidance, effective 1 January 2027, standardizes how financial departments impose penalties. This does not change what is illegal, but it changes the predictability of enforcement. A supplier who files inaccurate financial reports faces a more consistent penalty process. For an importer, that reduces the risk that a supplier's books are quietly out of line with the rules.
+Third, risk. The penalty discretion guidance, effective 1 January 2027, standardizes how financial departments impose penalties. This does not establish that enforcement becomes consistent, and no provision in either document measures that; it changes how discretion is exercised. It does not change what is illegal, but it changes the predictability of enforcement. A supplier who files inaccurate financial reports faces a more consistent penalty process. For an importer, that reduces the risk that a supplier's books are quietly out of line with the rules.
 
 The cost consequence is directional, not priced. The plan does not state what digitalization costs a supplier, what audit fees will be, or how penalties change. What the plan establishes is a trajectory: more standardized, more digital, more internationally aligned accounting. An importer who plans for that trajectory avoids the cost of being caught off guard when a supplier's reporting format changes.
 
