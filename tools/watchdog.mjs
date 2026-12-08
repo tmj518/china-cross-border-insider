@@ -279,7 +279,9 @@ try {
     const hostOk = rows.every((r) => { try { return /^www\./.test(new URL(r.url).host); } catch { return false; } });
     const indexed = rows.filter((r) => /indexed/i.test(String(r.state)) && !/not indexed/i.test(String(r.state))).length;
     const sampled = rows.length;
-    const isWeeklyReview = new Date(now).getUTCDay() === 1;
+    /* The 07:20 Beijing slot is 23:20 UTC the day before, so a UTC weekday puts the weekly judgement on the wrong
+   * morning: 2026-12-08 07:20 Beijing is 2026-12-07 23:20 UTC, a Monday in UTC and a Tuesday in Beijing. */
+  const isWeeklyReview = new Date(now + 8 * 3600e3).getUTCDay() === 1;
     if (!hostOk) record("warn", "indexing", "the newest sample inspected the bare domain, so its verdicts are not about the live site - the next run fixes it");
     else if (sampled === 0) record("warn", "indexing", "the last sample is empty");
     else if (indexed >= 10) record("ok", "indexing", indexed + " of " + sampled + " sampled pages are indexed");
