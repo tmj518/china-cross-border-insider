@@ -123,7 +123,14 @@ for (const p of sample) {
 
 const out = { at: new Date().toISOString(), site: SITE, recentDays: RECENT_DAYS, sampled: sample.length, counts: Object.fromEntries(counts), rows };
 mkdirSync(join(ROOT, "data", "gsc"), { recursive: true });
-writeFileSync(join(ROOT, "data", "gsc", `index-status-${new Date().toISOString().slice(0, 10)}.json`), JSON.stringify(out, null, 2), "utf8");
+/*
+   * A full inspection writes its own file.
+   *
+   * The daily sample and the weekly audit both used index-status-<date>.json, and on 2026-12-08 the audit's 113-page
+   * result was overwritten by the evening sample an hour later - so the only full picture of the site was lost.
+   */
+  const outName = RECENT_DAYS > 0 ? `index-status-${new Date().toISOString().slice(0, 10)}.json` : `index-audit-${new Date().toISOString().slice(0, 10)}.json`;
+  writeFileSync(join(ROOT, "data", "gsc", outName), JSON.stringify(out, null, 2), "utf8");
 
 console.log("INDEX STATUS\n" + "=".repeat(70));
 console.log(`  site: ${SITE}   sampled: ${sample.length} of ${pages.length} published pages`);
