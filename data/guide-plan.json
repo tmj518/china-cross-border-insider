@@ -1,8 +1,47 @@
 {
-  "at": "2026-12-08T07:20:26.668Z",
+  "at": "2026-12-09T07:20:27.470Z",
   "days": 90,
   "gsc": true,
   "plan": [
+    {
+      "slug": "china-s-basic-medical-insurance-enrollment-rises-for-second-consecutiv",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China's basic medical insurance enrollment rises for second consecutive year",
+      "query": "China's basic medical insurance enrollment rises for second consecutive year",
+      "status": "queued",
+      "evidence": "demand matrix: \"China's basic medical insurance enrollment rises for second consecutive year\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China's",
+        "basic",
+        "medical",
+        "insurance",
+        "enrollment"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 3,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 1,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
     {
       "slug": "fire-at-apartment-building-in-north-china-s-shanxi-leaves-14-dead",
       "topic": "residence",
@@ -219,45 +258,6 @@
         "committed",
         "integrating",
         "with"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "flu-cases-rise-across-china-as-three-strains-circulate-schools-suspend",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts",
-      "query": "Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts",
-      "status": "queued",
-      "evidence": "demand matrix: \"Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "cases",
-        "rise",
-        "across",
-        "China",
-        "three"
       ],
       "facts": [],
       "mustSay": [],

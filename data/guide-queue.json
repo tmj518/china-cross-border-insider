@@ -4612,7 +4612,47 @@
         "pageImpressions": 0,
         "pagePosition": null
       }
+    },
+    {
+      "slug": "china-s-basic-medical-insurance-enrollment-rises-for-second-consecutiv",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China's basic medical insurance enrollment rises for second consecutive year",
+      "query": "China's basic medical insurance enrollment rises for second consecutive year",
+      "status": "done",
+      "evidence": "demand matrix: \"China's basic medical insurance enrollment rises for second consecutive year\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China's",
+        "basic",
+        "medical",
+        "insurance",
+        "enrollment"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 3,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 1,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      },
+      "doneAt": "2026-12-09"
     }
   ],
-  "updatedAt": "2026-12-08T07:20:26.070Z"
+  "updatedAt": "2026-12-09T07:20:26.815Z"
 }

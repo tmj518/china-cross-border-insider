@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-09T07:21:00.894Z",
+  "runId": "48251117946",
+  "route": "c",
+  "verdict": "PUBLISHED",
+  "article": "china-s-basic-medical-insurance-enrollment-rises-for-second-consecutiv",
+  "seconds": 33,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0007
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "4 candidate(s)"
+    },
+    {
+      "name": "grounding china-s-basic-medical-insurance-enrollment-rises-for-second-consecutiv",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates china-s-basic-medical-insurance-enrollment-rises-for-second-consecutiv",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build china-s-basic-medical-insurance-enrollment-rises-for-second-consecutiv",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026, china-accounting-15th-five-year-plan-2026"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/china-s-basic-medical-insurance-enrollment-rises-for-second-consecutiv/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}

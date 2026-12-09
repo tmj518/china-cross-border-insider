@@ -156,3 +156,5 @@ For the same question approached from another angle, see [china 7 year treasury 
 ## The point
 
 China's 15th Five-Year Accounting Plan, issued 23 October 2026, sets the direction for accounting standards, digitalization and international alignment through 2030. It carries no price tag. For an importer, the cost is in preparation: request digital financial records now, confirm which audit standards your supplier's auditor applies, and note that penalty enforcement becomes more standardized on 1 January 2027. The plan tells you where Chinese accounting is going; it does not tell you what it costs to get there.
+
+For the paperwork and the cost in one place, see [China's basic medical insurance enrollment rises for second consecutive year](/guide/china-s-basic-medical-insurance-enrollment-rises-for-second-consecutiv/).
