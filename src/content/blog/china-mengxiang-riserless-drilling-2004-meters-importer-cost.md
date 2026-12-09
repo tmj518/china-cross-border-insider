@@ -191,3 +191,5 @@ China's domestically developed riserless drilling system has passed a functional
 Related reading: [brazil beef import additional 55 percent tariff october 2026](/blog/brazil-beef-import-additional-55-percent-tariff-october-2026/) and [china 2026 export duty wrought metals](/blog/china-2026-export-duty-wrought-metals/).
 
 For the paperwork and the cost in one place, see Xi says joint space exploration by Chinese, Pakistani astronauts vivid embodiment of deep-rooted friendship.
+
+For the paperwork and the cost in one place, see [Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts](/guide/flu-cases-rise-across-china-as-three-strains-circulate-schools-suspend/).

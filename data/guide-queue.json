@@ -4543,7 +4543,7 @@
       "unit": "one application",
       "title": "Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts",
       "query": "Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4571,7 +4571,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-12-09"
     },
     {
       "slug": "china-s-foreign-trade-expands-20-8-pct-in-first-11-months",
