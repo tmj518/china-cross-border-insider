@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-08T23:21:10.777Z",
+  "lastRun": "2026-12-09T23:21:22.127Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026",
-  "runs": 79,
-  "published": 62,
+  "lastArticle": "china-digital-human-mandatory-standard-unified-identity-2026",
+  "runs": 80,
+  "published": 63,
   "lastUsage": {
-    "calls": 13,
-    "failed": 6,
-    "usd": 0.0402,
-    "promptTokens": 133237,
-    "completionTokens": 9256
+    "calls": 9,
+    "failed": 2,
+    "usd": 0.0258,
+    "promptTokens": 135645,
+    "completionTokens": 10093
   }
 }

@@ -211,6 +211,8 @@ plus manual surcharge on a manual formal entry: $4.15
 
 The duty line is value multiplied by the tariff rate plus whatever Section 232 or Section 301 measures apply to the classification, and it is identical under both routes, which is why it cancels out of the comparison. That rate is not fixed: the remaining Section 301 exclusions end on 9 November 2026, set out in [the exclusions schedule](/blog/section-301-exclusions-expire-november-2026/), so the same classification costs more next quarter.
 
+For the same question approached from another angle, see [china asean fta 3 0 upgrade protocol entry into force december](/blog/china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026/).
+
 ## The point
 
 This rule makes one thing cheaper and several things harder, and the cheaper part is buried in a conforming amendment. The formal-entry fee floor is 12.5 times the informal fee, so route eligibility beats any rate on a small shipment — and the deletion of the $250 ceiling is the first change in this sequence to favour the importer.

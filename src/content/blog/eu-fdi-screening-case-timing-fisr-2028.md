@@ -147,6 +147,8 @@ Importers should therefore put the 15-day figure in the base closing timetable o
 
 > Also read: [China-ASEAN FTA 3.0 Upgrade Protocol in force: what](/blog/china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026/)
 
+> Also read: [China's first mandatory metaverse standard: every digital](/blog/china-digital-human-mandatory-standard-unified-identity-2026/)
+
 ## For you
 
 - **Importers signing an EU acquisition before 17 January 2028:** place the 15-day fast-closure figure in the base timetable and add a separate completion condition for in-depth assessment.

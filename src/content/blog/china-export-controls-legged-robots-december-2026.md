@@ -160,6 +160,8 @@ For the same question approached from another angle, see china 91 day discount t
 
 For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
 
+For the same question approached from another angle, see [china asean fta 3 0 upgrade protocol entry into force december](/blog/china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026/).
+
 ## The point
 
 China's export controls on legged and wheel-legged robots take effect on 29 December 2026, and the announcement does not define which products fall under them. Importers cannot yet know whether their planned purchases require a license, how long the license will take, or what it will cost. The market context — Chinese manufacturers holding nearly 90 percent of a market expected to exceed 90,000 units this year — means the controls touch the dominant source of supply. The action is to ask your manufacturer and your freight forwarder the scope question now, before the effective date turns an unanswered question into a held shipment.

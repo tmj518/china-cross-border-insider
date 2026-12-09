@@ -131,6 +131,8 @@ The fourth use is the beef figure. The 500 million Canadian dollars projected fo
 
 > Also read: [China-ASEAN FTA 3.0 Upgrade Protocol in force: what](/blog/china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026/)
 
+> Also read: [China's first mandatory metaverse standard: every digital](/blog/china-digital-human-mandatory-standard-unified-identity-2026/)
+
 ## For you
 
 - **Canadian importers of Chinese steel and aluminium:** rebuild the duty line in your landed-cost model to run the remission through 2028 and carry the full duty from 2029, so the cliff is visible in the model rather than discovered at renewal.

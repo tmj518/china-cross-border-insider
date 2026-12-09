@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -4447,6 +4447,46 @@
       ],
       "articleSlugs": [
         "china-2026-export-duty-wrought-metals"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "estimates-cited-by-global-times",
+      "source": "Estimates cited by Global Times",
+      "figures": [
+        {
+          "articleSlug": "china-digital-human-mandatory-standard-unified-identity-2026",
+          "articleNum": 527,
+          "value": "40 billion yuan",
+          "unit": "digital human industry market size",
+          "period": "2025",
+          "source": "Estimates cited by Global Times",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "articleSlug": "china-digital-human-mandatory-standard-unified-identity-2026",
+          "articleNum": 527,
+          "value": "600 billion yuan",
+          "unit": "related industries market value",
+          "period": "2025",
+          "source": "Estimates cited by Global Times",
+          "retrieved": "2026-12-09"
+        },
+        {
+          "articleSlug": "china-digital-human-mandatory-standard-unified-identity-2026",
+          "articleNum": 527,
+          "value": "$5.96 billion",
+          "unit": "digital human industry market size in USD",
+          "period": "2025",
+          "source": "Estimates cited by Global Times",
+          "retrieved": "2026-12-09"
+        }
+      ],
+      "articleNums": [
+        527
+      ],
+      "articleSlugs": [
+        "china-digital-human-mandatory-standard-unified-identity-2026"
       ],
       "modelOutput": false
     },
