@@ -441,7 +441,9 @@
       "why": "",
       "directionMix": {
         "within-china": 27
-      }
+      },
+      "produced": "available",
+      "producedAt": "2026-12-10"
     },
     {
       "moment": "policy",
