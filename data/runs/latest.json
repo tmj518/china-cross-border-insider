@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T23:21:22.127Z",
+  "at": "2026-12-10T23:21:17.222Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "79 previous run(s), last 2026-12-08T23:21:10.777Z (PUBLISHED-DEGRADED)"
+      "detail": "80 previous run(s), last 2026-12-09T23:21:22.127Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "2 of 15 net-new this week"
+      "detail": "3 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,7 +28,7 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-digital-human-mandatory-standard-unified-identity-2026, 4 verified figure(s)"
+      "detail": "proposed china-dual-use-export-controls-suspension-extended-2027, 4 verified figure(s)"
     },
     {
       "name": "directive figures",
@@ -43,22 +43,32 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-digital-human-mandatory-standard-unified-identity-2026.md"
+      "detail": "draft at /data/drafts/china-dual-use-export-controls-suspension-extended-2027.md"
     },
     {
       "name": "reviewer",
-      "ok": true,
-      "detail": "APPROVED: L5 30 issue(s), 30 with a citation"
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): structural gates — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
     },
     {
-      "name": "reviewer",
+      "name": "inbound precheck",
       "ok": true,
-      "detail": "30 objection(s), advisory only - publishing"
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-dual-use-export-controls-suspension-extended-2027.md"
+    },
+    {
+      "name": "reviewer (revision 1)",
+      "ok": true,
+      "detail": "APPROVED: L5 review call failed: Insufficient Balance (request_id: 9c6e1c44-2534-4df3-b318-f1a5eb924d42)"
     },
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/china-digital-human-mandatory-standard-unified-identity-2026.md"
+      "detail": "staged at src/content/blog/china-dual-use-export-controls-suspension-extended-2027.md"
     },
     {
       "name": "registry",
@@ -78,75 +88,67 @@
   ],
   "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "reviewer: 30 objection(s), advisory - published anyway"
+    "reviewer: 1 objection(s), advisory - published anyway"
   ],
-  "article": "china-digital-human-mandatory-standard-unified-identity-2026",
+  "article": "china-dual-use-export-controls-suspension-extended-2027",
   "commit": null,
   "usage": {
-    "calls": 9,
-    "failed": 2,
-    "usd": 0.0258,
-    "promptTokens": 135645,
-    "completionTokens": 10093
+    "calls": 16,
+    "failed": 13,
+    "usd": 0.0101,
+    "promptTokens": 81317,
+    "completionTokens": 4251
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 0,
-    "trade-policy": 2,
+    "trade-policy": 3,
     "supply-chain": 0,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
+    "  ok    tax-administration          37508B  archived",
+    "  skip  customs                      2028B  not usable (recorded anyway)",
+    "  ok    gov-en                      57788B  archived",
+    "  ok    xinhua-en-article           14326B  article archived",
+    "  ok    xinhua-en-article           11245B  article archived",
+    "  ok    xinhua-en-article            6716B  article archived",
+    "  ok    china-daily-article         13314B  article archived",
+    "  ok    china-daily-article         55334B  article archived",
+    "  ok    china-daily-article         60247B  article archived",
+    "  ok    china-daily-china-article    13314B  article archived",
+    "  ok    china-daily-china-article    59688B  article archived",
+    "  ok    china-daily-china-article    59192B  article archived",
+    "  ok    globaltimes-china-article    14188B  article archived",
+    "  ok    globaltimes-china-article    13847B  article archived",
+    "  ok    globaltimes-china-article    19352B  article archived",
+    "  ok    gov-disclosure-article      67395B  article archived",
+    "  ok    gov-disclosure-article      36367B  article archived",
     "  ok    gov-disclosure-article      34871B  article archived",
     "  ok    eu-trade-news-article       80325B  article archived",
     "  ok    eu-trade-news-article       79066B  article archived",
     "  ok    eu-trade-news-article       77407B  article archived",
-    "  ok    trade-remedy-cases-article    24920B  article archived",
+    "  skip  trade-remedy-cases-article        0B  not usable",
     "  ok    trade-remedy-cases-article    51802B  article archived",
     "  ok    trade-remedy-cases-article    27482B  article archived",
-    "  skip  ministry-of-finance-article        0B  not usable",
-    "  skip  ministry-of-finance-article        0B  not usable",
-    "  skip  ministry-of-finance-article        0B  not usable",
+    "  ok    ministry-of-finance-article    23281B  article archived",
+    "  ok    ministry-of-finance-article    30797B  article archived",
+    "  ok    ministry-of-finance-article    60890B  article archived",
     "  ok    mofcom-article              14343B  article archived",
-    "  ok    statistics-bureau-article   244563B  article archived",
-    "  ok    statistics-bureau-article   265441B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-09",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-10",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 647 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 2454 characters but no document structure, trying the next one",
-    "  stream      : SSE, 696 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 2718 characters but no document structure, trying the next one",
-    "  stream      : SSE, 689 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 2667 characters but no document structure, trying the next one",
-    "  spent   : ~0.0118  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
-    "  feasible: true",
-    "  slug    : china-digital-human-mandatory-standard-unified-identity-2026",
-    "  keyword : China digital human mandatory national standard 2026",
-    "  duplicate check: score 0",
-    "  slug    : china-digital-human-mandatory-standard-unified-identity-2026",
-    "  keyword : China digital human mandatory national standard 2026",
-    "  category: trade-policy",
-    "  figures : 4",
-    "  evidence check:",
-    "    external figures : 0",
-    "    verified         : 0",
-    "    failed           : 0",
-    "  wrote /data/directive.json",
-    "  spend this run: ~$0.0118",
-    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+    "  stream      : SSE, 1006 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3942 characters but no document structure, trying the next one",
+    "  stream      : SSE, 607 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2349 characters but no document structure, trying the next one",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  endpoint    : ep-20261019161601-9k6dn returned an empty reply, trying the next one",
+    "  FAILED - Insufficient Balance (request_id: 42f9886c-629c-4ecf-87f8-fcbe499487ef)",
+    "  spent   : ~0.0082"
   ],
-  "reviewAdvisory": [
-    "The draft attributes a 'broader push' to the standard, which the supplied evidence does not contain and which the publication's rules forbid.",
-    "The draft asserts a specific scope (avatars, virtual influencers, AI customer-service personas, virtual hosts) that the supplied evidence does not contain, presenting an invented product list as fact.",
-    "The draft describes a registration and record-keeping process the evidence does not contain, and 'presumably' is a hedge the rules forbid.",
-    "The draft states a general pattern about Chinese mandatory standards that the supplied evidence does not contain, and uses it to predict enforcement.",
-    "The draft asserts a market-blocking consequence that the evidence does not contain, presenting an invented enforcement outcome as the practical risk.",
-    "The draft asserts a competitive consequence of waiting that the evidence does not contain."
-  ],
-  "seconds": 359
+  "seconds": 271
 }

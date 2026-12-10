@@ -1,22 +1,22 @@
 {
-  "at": "2026-12-10T01:21:40.575Z",
+  "at": "2026-12-10T23:26:26.204Z",
   "site": "sc-domain:landedmath.com",
   "recentDays": 7,
   "sampled": 6,
   "counts": {
-    "URL is unknown to Google": 2,
-    "Discovered - currently not indexed": 4
+    "Discovered - currently not indexed": 5,
+    "URL is unknown to Google": 1
   },
   "rows": [
     {
       "url": "https://www.landedmath.com/blog/china-digital-human-mandatory-standard-unified-identity-2026/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
     {
       "url": "https://www.landedmath.com/blog/china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
@@ -40,7 +40,7 @@
     },
     {
       "url": "https://www.landedmath.com/blog/china-91-day-discount-treasury-december-2026-yield/",
-      "state": "Discovered - currently not indexed",
+      "state": "URL is unknown to Google",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     }

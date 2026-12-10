@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -4198,6 +4198,55 @@
       ],
       "articleSlugs": [
         "vietnam-polyester-yarn-sunset-review-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "2026-59",
+      "source": "商务部公告 2026年第59号",
+      "figures": [
+        {
+          "articleSlug": "china-dual-use-export-controls-suspension-extended-2027",
+          "articleNum": 528,
+          "value": "2",
+          "unit": "months, length of the latest extension",
+          "period": "suspension runs to 27 January 2027",
+          "source": "商务部公告 2026年第59号",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-dual-use-export-controls-suspension-extended-2027",
+          "articleNum": 528,
+          "value": "27",
+          "unit": "January 2027, end of the suspension",
+          "period": "announced November 2026",
+          "source": "商务部公告 2026年第59号",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-dual-use-export-controls-suspension-extended-2027",
+          "articleNum": 528,
+          "value": "5",
+          "unit": "materials in scope: gallium, germanium, antimony, superhard materials, graphite",
+          "period": "dual-use items destined for the United States",
+          "source": "商务部公告 2026年第59号",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "articleSlug": "china-dual-use-export-controls-suspension-extended-2027",
+          "articleNum": 528,
+          "value": "2",
+          "unit": "the article number whose implementation is suspended",
+          "period": "Article 2 of the 2024 dual-use announcement",
+          "source": "商务部公告 2026年第59号",
+          "retrieved": "2026-12-02"
+        }
+      ],
+      "articleNums": [
+        528
+      ],
+      "articleSlugs": [
+        "china-dual-use-export-controls-suspension-extended-2027"
       ],
       "modelOutput": false
     },

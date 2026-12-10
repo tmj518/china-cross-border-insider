@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-09T23:21:22.127Z",
+  "lastRun": "2026-12-10T23:21:17.222Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-digital-human-mandatory-standard-unified-identity-2026",
-  "runs": 80,
-  "published": 63,
+  "lastArticle": "china-dual-use-export-controls-suspension-extended-2027",
+  "runs": 81,
+  "published": 64,
   "lastUsage": {
-    "calls": 9,
-    "failed": 2,
-    "usd": 0.0258,
-    "promptTokens": 135645,
-    "completionTokens": 10093
+    "calls": 16,
+    "failed": 13,
+    "usd": 0.0101,
+    "promptTokens": 81317,
+    "completionTokens": 4251
   }
 }

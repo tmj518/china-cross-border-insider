@@ -3,25 +3,25 @@
   "account": "",
   "days": 28,
   "totals": {
-    "activeUsers": 142,
-    "newUsers": 141,
-    "screenPageViews": 159,
-    "sessions": 154,
-    "eventCount": 525
+    "activeUsers": 162,
+    "newUsers": 161,
+    "screenPageViews": 171,
+    "sessions": 171,
+    "eventCount": 570
   },
   "channels": [
     {
       "channel": "Direct",
-      "sessions": 134
+      "sessions": 154
     },
     {
       "channel": "Organic Search",
-      "sessions": 18
+      "sessions": 15
     },
     {
       "channel": "Unassigned",
       "sessions": 2
     }
   ],
-  "at": "2026-12-10T12:21:22.984Z"
+  "at": "2026-12-10T23:21:16.288Z"
 }

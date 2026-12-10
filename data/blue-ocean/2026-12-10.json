@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T12:21:27.029Z",
+  "at": "2026-12-10T23:21:17.142Z",
   "site": "sc-domain:landedmath.com",
   "windowDays": 7,
   "filter": {
@@ -9,7 +9,25 @@
     "maxPosition": 20,
     "top": 3
   },
-  "available": false,
-  "reason": "GSC_CREDENTIALS_BASE64 is not set",
-  "keywords": []
+  "available": true,
+  "empty": false,
+  "rung": "any impression",
+  "keywords": [
+    {
+      "query": "china z visa application",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 99
+    }
+  ],
+  "topSeen": [
+    {
+      "query": "china z visa application",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 99
+    }
+  ]
 }
