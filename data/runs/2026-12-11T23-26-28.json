@@ -1,0 +1,152 @@
+{
+  "at": "2026-12-11T23:21:08.934Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "81 previous run(s), last 2026-12-10T23:21:17.222Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "3 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed pingtan-free-trade-port-duty-free-import-2027, 6 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "6 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/pingtan-free-trade-port-duty-free-import-2027.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "APPROVED: L5 6 issue(s), 6 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "6 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/pingtan-free-trade-port-duty-free-import-2027.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
+    }
+  ],
+  "verdict": "PUBLISHED-DEGRADED",
+  "reasons": [
+    "reviewer: 6 objection(s), advisory - published anyway"
+  ],
+  "article": "pingtan-free-trade-port-duty-free-import-2027",
+  "commit": null,
+  "usage": {
+    "calls": 11,
+    "failed": 4,
+    "usd": 0.0304,
+    "promptTokens": 143189,
+    "completionTokens": 9893
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 0,
+    "sourcing": 0,
+    "trade-policy": 3,
+    "supply-chain": 0,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  ok    eu-trade-news-article       80309B  article archived",
+    "  ok    eu-trade-news-article       79050B  article archived",
+    "  ok    eu-trade-news-article       77391B  article archived",
+    "  ok    trade-remedy-cases-article    24920B  article archived",
+    "  ok    trade-remedy-cases-article    51802B  article archived",
+    "  ok    trade-remedy-cases-article    27482B  article archived",
+    "  ok    ministry-of-finance-article    22696B  article archived",
+    "  ok    ministry-of-finance-article    23281B  article archived",
+    "  skip  ministry-of-finance-article        0B  not usable",
+    "  ok    mofcom-article              14343B  article archived",
+    "  ok    statistics-bureau-article   253207B  article archived",
+    "  ok    statistics-bureau-article   244563B  article archived",
+    "  ok    statistics-bureau-article   265441B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-11",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  stream      : SSE, 1037 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2892 characters but no document structure, trying the next one",
+    "  stream      : SSE, 882 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2413 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1011 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 2723 characters but no document structure, trying the next one",
+    "  spent   : ~0.0123  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : pingtan-free-trade-port-duty-free-import-2027",
+    "  keyword : Pingtan free trade port import duty free 2027",
+    "  duplicate check: score 0",
+    "  slug    : pingtan-free-trade-port-duty-free-import-2027",
+    "  keyword : Pingtan free trade port import duty free 2027",
+    "  category: trade-policy",
+    "  figures : 6",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0123",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "reviewAdvisory": [
+    "The figure record labels the vehicle types as 'vehicles eligible for duty-free import', but the notice makes them eligible only for enterprises registered on the main island with independent legal-person status and only if not on the excluded list, so the unit overstates what the value says.",
+    "The value is the Chinese phrase for the interest obligation, not a quantity, so pairing it with the unit 'interest on deferred duty' presents a label as if it were a measured figure.",
+    "The value is the operative exemption sentence, not a number, and the unit 'taxes exempted' implies a count or amount the record does not contain.",
+    "The value is the name of the attachment, not a figure, so the record presents a document title as a measured value under a unit that describes it.",
+    "A document number is an identifier, not a figure with a unit, so this record does not meet the five-part figure standard and should not sit in the figures array.",
+    "The value is a date and the unit restates it as 'effective date', so the record carries no measured quantity and duplicates the period field."
+  ],
+  "seconds": 320
+}

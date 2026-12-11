@@ -192,6 +192,8 @@ For the same question approached from another angle, see [china services trade p
 
 For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
 
+For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
+
 ## The point
 
 A tariff schedule is a statement of what a country wants to export, and China's 2026 version says it plainly: raw metal carries 30 percent, scrap carries 15, and the finished form carries nothing. That is a sourcing map, not a revenue measure, and it is published row by row in an annex that the English coverage of this plan did not open. The practical consequence is that the shape of the metal you buy now has a price attached that is larger than most destination tariffs — $8,000 on a ten-tonne copper order, decided before a single rate is negotiated.

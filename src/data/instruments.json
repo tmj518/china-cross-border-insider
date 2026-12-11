@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -3508,6 +3508,64 @@
       "modelOutput": false
     },
     {
+      "id": "2026-35",
+      "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
+      "figures": [
+        {
+          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
+          "articleNum": 529,
+          "value": "免征进口关税、进口环节增值税和消费税",
+          "unit": "taxes exempted",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
+          "retrieved": "2026-12-11"
+        },
+        {
+          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
+          "articleNum": 529,
+          "value": "2027年1月1日",
+          "unit": "effective date",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
+          "retrieved": "2026-12-11"
+        },
+        {
+          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
+          "articleNum": 529,
+          "value": "不予免税货物清单",
+          "unit": "excluded goods list",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
+          "retrieved": "2026-12-11"
+        },
+        {
+          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
+          "articleNum": 529,
+          "value": "全地形车、公路牵引车",
+          "unit": "vehicles eligible for duty-free import",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
+          "retrieved": "2026-12-11"
+        },
+        {
+          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
+          "articleNum": 529,
+          "value": "补缴关税税款缓税利息",
+          "unit": "interest on deferred duty",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
+          "retrieved": "2026-12-11"
+        }
+      ],
+      "articleNums": [
+        529
+      ],
+      "articleSlugs": [
+        "pingtan-free-trade-port-duty-free-import-2027"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "china-daily-report",
       "source": "China Daily report",
       "figures": [
@@ -5221,7 +5279,7 @@
       "modelOutput": false
     },
     {
-      "id": "instrument-",
+      "id": "instrument--525",
       "source": "财政部《会计改革与发展“十五五”规划》",
       "figures": [
         {

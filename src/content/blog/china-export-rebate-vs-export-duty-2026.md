@@ -160,6 +160,8 @@ For the same question approached from another angle, see [china services trade p
 
 For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
 
+For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
+
 ## FAQ
 
 ### Is an export duty the same thing as removing an export tax rebate?

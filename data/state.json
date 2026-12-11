@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-10T23:21:17.222Z",
+  "lastRun": "2026-12-11T23:21:08.934Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-dual-use-export-controls-suspension-extended-2027",
-  "runs": 81,
-  "published": 64,
+  "lastArticle": "pingtan-free-trade-port-duty-free-import-2027",
+  "runs": 82,
+  "published": 65,
   "lastUsage": {
-    "calls": 16,
-    "failed": 13,
-    "usd": 0.0101,
-    "promptTokens": 81317,
-    "completionTokens": 4251
+    "calls": 11,
+    "failed": 4,
+    "usd": 0.0304,
+    "promptTokens": 143189,
+    "completionTokens": 9893
   }
 }
