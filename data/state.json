@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-11T23:21:08.934Z",
+  "lastRun": "2026-12-12T23:21:10.851Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "pingtan-free-trade-port-duty-free-import-2027",
-  "runs": 82,
-  "published": 65,
+  "lastArticle": "pingtan-ftz-import-tax-exemption-2027",
+  "runs": 83,
+  "published": 66,
   "lastUsage": {
-    "calls": 11,
-    "failed": 4,
-    "usd": 0.0304,
-    "promptTokens": 143189,
-    "completionTokens": 9893
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0498,
+    "promptTokens": 131393,
+    "completionTokens": 13029
   }
 }

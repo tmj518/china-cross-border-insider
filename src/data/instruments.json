@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -3508,64 +3508,6 @@
       "modelOutput": false
     },
     {
-      "id": "2026-35",
-      "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
-      "figures": [
-        {
-          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
-          "articleNum": 529,
-          "value": "免征进口关税、进口环节增值税和消费税",
-          "unit": "taxes exempted",
-          "period": "from 2027-01-01",
-          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
-          "retrieved": "2026-12-11"
-        },
-        {
-          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
-          "articleNum": 529,
-          "value": "2027年1月1日",
-          "unit": "effective date",
-          "period": "from 2027-01-01",
-          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
-          "retrieved": "2026-12-11"
-        },
-        {
-          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
-          "articleNum": 529,
-          "value": "不予免税货物清单",
-          "unit": "excluded goods list",
-          "period": "from 2027-01-01",
-          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
-          "retrieved": "2026-12-11"
-        },
-        {
-          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
-          "articleNum": 529,
-          "value": "全地形车、公路牵引车",
-          "unit": "vehicles eligible for duty-free import",
-          "period": "from 2027-01-01",
-          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
-          "retrieved": "2026-12-11"
-        },
-        {
-          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
-          "articleNum": 529,
-          "value": "补缴关税税款缓税利息",
-          "unit": "interest on deferred duty",
-          "period": "from 2027-01-01",
-          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
-          "retrieved": "2026-12-11"
-        }
-      ],
-      "articleNums": [
-        529
-      ],
-      "articleSlugs": [
-        "pingtan-free-trade-port-duty-free-import-2027"
-      ],
-      "modelOutput": false
-    },
-    {
       "id": "china-daily-report",
       "source": "China Daily report",
       "figures": [
@@ -5279,7 +5221,7 @@
       "modelOutput": false
     },
     {
-      "id": "instrument--525",
+      "id": "instrument-",
       "source": "财政部《会计改革与发展“十五五”规划》",
       "figures": [
         {
@@ -6118,6 +6060,37 @@
       "modelOutput": false
     },
     {
+      "id": "ministry-of-finance-gacc-sta",
+      "source": "Ministry of Finance / GACC / STA",
+      "figures": [
+        {
+          "articleSlug": "pingtan-ftz-import-tax-exemption-2027",
+          "articleNum": 530,
+          "value": "财关税〔2026〕35号",
+          "unit": "document number",
+          "period": "issued 30 November 2026",
+          "source": "Ministry of Finance / GACC / STA",
+          "retrieved": "2026-12-12"
+        },
+        {
+          "articleSlug": "pingtan-ftz-import-tax-exemption-2027",
+          "articleNum": 530,
+          "value": "财关税〔2013〕62号",
+          "unit": "superseded document number",
+          "period": "repealed from 1 January 2027",
+          "source": "Ministry of Finance / GACC / STA",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "articleNums": [
+        530
+      ],
+      "articleSlugs": [
+        "pingtan-ftz-import-tax-exemption-2027"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "ministry-of-finance-ministry-of-emergency-management-cai-ku-52",
       "source": "Ministry of Finance / Ministry of Emergency Management, Cai Ku [2026] No. 12, Article 13",
       "figures": [
@@ -6529,6 +6502,37 @@
       ],
       "articleSlugs": [
         "vietnam-polyester-yarn-sunset-review-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "2026-35",
+      "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
+      "figures": [
+        {
+          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
+          "articleNum": 529,
+          "value": "2027-01-01",
+          "unit": "effective date of the duty-free regime",
+          "period": "from 1 January 2027",
+          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
+          "retrieved": "2026-12-12"
+        },
+        {
+          "articleSlug": "pingtan-free-trade-port-duty-free-import-2027",
+          "articleNum": 529,
+          "value": "35",
+          "unit": "document number in the 2026 series of the notice",
+          "period": "issued 11 December 2026",
+          "source": "财政部 海关总署 税务总局 财关税〔2026〕35号",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "articleNums": [
+        529
+      ],
+      "articleSlugs": [
+        "pingtan-free-trade-port-duty-free-import-2027"
       ],
       "modelOutput": false
     },

@@ -219,6 +219,8 @@ Substitute your own invoice price. A lower invoice raises the effective rate rat
 
 For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
 
+For the same question approached from another angle, see [pingtan ftz import tax exemption](/blog/pingtan-ftz-import-tax-exemption-2027/).
+
 ## The point
 
 A minimum import price is a different instrument from a tariff, and it breaks the assumption that a better purchase price improves the landed cost. On the published floors, a kilogram of polysilicon lands within a few percent of the same figure whether it was bought at $12 or at $21 — because the floor absorbs the difference. What the buyer controls is not the price but the documentation, and the same shipment swings between $23.70 and $41.70 landed on that alone. The date is 4 December 2026, the product scope lives in annexes published as images, and the window before it is governed by a stockpiling rule that most coverage has not mentioned.

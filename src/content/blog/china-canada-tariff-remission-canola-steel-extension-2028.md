@@ -137,6 +137,8 @@ The fourth use is the beef figure. The 500 million Canadian dollars projected fo
 
 > Also read: [Pingtan's duty-free import regime from 2027: who qualifies](/blog/pingtan-free-trade-port-duty-free-import-2027/)
 
+> Also read: [Pingtan free trade port: duty-free and bonded import rules](/blog/pingtan-ftz-import-tax-exemption-2027/)
+
 ## For you
 
 - **Canadian importers of Chinese steel and aluminium:** rebuild the duty line in your landed-cost model to run the remission through 2028 and carry the full duty from 2029, so the cliff is visible in the model rather than discovered at renewal.

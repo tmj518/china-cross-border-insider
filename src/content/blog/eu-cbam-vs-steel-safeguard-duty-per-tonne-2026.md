@@ -177,6 +177,8 @@ The mistake to avoid is treating the widely quoted per-tonne carbon figure as th
 
 For the same question approached from another angle, see [steel circumvention vietnam caught indonesia not](/blog/steel-circumvention-vietnam-caught-indonesia-not-2026/).
 
+For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
+
 ## FAQ
 
 ### Which charge is larger on Chinese steel entering the EU, CBAM or the safeguard duty?

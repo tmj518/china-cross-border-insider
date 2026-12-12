@@ -4,10 +4,10 @@
   "days": 28,
   "totals": {
     "activeUsers": 180,
-    "newUsers": 179,
-    "screenPageViews": 189,
-    "sessions": 187,
-    "eventCount": 622
+    "newUsers": 178,
+    "screenPageViews": 186,
+    "sessions": 186,
+    "eventCount": 617
   },
   "channels": [
     {
@@ -16,12 +16,12 @@
     },
     {
       "channel": "Organic Search",
-      "sessions": 13
+      "sessions": 12
     },
     {
       "channel": "Unassigned",
       "sessions": 2
     }
   ],
-  "at": "2026-12-12T01:21:10.336Z"
+  "at": "2026-12-12T23:21:10.210Z"
 }

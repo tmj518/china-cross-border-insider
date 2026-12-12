@@ -153,6 +153,8 @@ Importers should therefore put the 15-day figure in the base closing timetable o
 
 > Also read: [Pingtan's duty-free import regime from 2027: who qualifies](/blog/pingtan-free-trade-port-duty-free-import-2027/)
 
+> Also read: [Pingtan free trade port: duty-free and bonded import rules](/blog/pingtan-ftz-import-tax-exemption-2027/)
+
 ## For you
 
 - **Importers signing an EU acquisition before 17 January 2028:** place the 15-day fast-closure figure in the base timetable and add a separate completion condition for in-depth assessment.
