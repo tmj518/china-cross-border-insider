@@ -880,7 +880,20 @@ ${previous.slice(0, 60000)}`;
       "primary documents into per-unit cost consequences for importers. You write only from the " +
       "figures you are given. You never invent a number, a source, a quotation or an experience. You " +
       "return the finished markdown file and nothing else.",
-    messages: [{ role: "user", content: task }],
+    messages: [{ role: "user", content: (() => {
+      /*
+       * WHAT GOOGLE DID WITH THIS SITE, AS EVIDENCE RATHER THAN OPINION.
+       *
+       * data/writer-brief.md is generated from the URL Inspection audit - indexed versus uncrawled, by section and by
+       * size. The writer reads it before it reads the directive, so tomorrow's article is shaped by yesterday's index.
+       */
+      try {
+        const bp = join(ROOT, "data", "writer-brief.md");
+        if (!existsSync(bp)) return task;
+        const brief = readFileSync(bp, "utf8").trim();
+        return "WHAT GOOGLE HAS ACTUALLY DONE WITH THIS SITE:\n" + brief + "\n\n" + task;
+      } catch { return task; }
+    })() }],
     maxTokens: 16384,
   });
 
