@@ -185,6 +185,8 @@ In-transit consignment, assumed:
   at 20% duty -> 250,000 x 0.20 = EUR 50,000
 ```
 
+For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
+
 ## The point
 
 The report is a count, not a rate. It tells an importer that the EU opened 32 investigations, imposed 26 definitive measures and held 232 measures in force at the end of 2025, and that three cases reached backwards past the provisional stage. None of that converts into a per-unit cost, because the document names no product and no rate. What it converts into is a decision: audit your product lines against the measures already in force and the cases already open, and put a duty-risk clause in every new contract so that a duty imposed after the signature, including a backdated one, lands on the side of the deal that agreed to carry it.
