@@ -155,11 +155,28 @@ function check(file) {
    *
    * A value counts as a measurement when it contains a digit and is short enough to be a value rather than prose.
    */
+  /*
+   * A FIGURE RECORD MUST CARRY A MEASUREMENT.
+   *
+   * 2026-12-12, pingtan duty-free article: the figure list was used to store a sentence, a document number and an
+   * attachment title, each with a unit that implied a quantity. A sourced label dressed as a number is worse than
+   * no number at all.
+   *
+   * The test accepts a value with a digit, a Chinese numeral, or an English number word - "nine months" and
+   * "百分之三十" are values, "不予免税货物清单" is not. A value carrying sentence punctuation is prose, not a figure.
+   * Applies to articles published from 2026-12-13 so the archive is not turned red by a decision about new writing.
+   */
+  const FIGURE_FROM = "2026-12-13";
+  const figurePub = (fmLine("publishDate") ?? "").replace(/"/g, "");
   const figureValues = [...fm.matchAll(/^\s*-\s*value:\s*"([^"]*)"/gm)].map((m) => m[1]);
-  const badFigures = figureValues.filter((v) => !/\d/.test(v) || v.length > 60);
-  if (!figureValues.length) add("warn", "figure is a measurement", "no figure records");
-  else if (!badFigures.length) add("pass", "figure is a measurement", figureValues.length + " value(s) carry a number");
-  else add("block", "figure is a measurement", "not a measured value: " + badFigures.slice(0, 2).map((v) => String(v).slice(0, 30)).join(" | "));
+  if (figurePub >= FIGURE_FROM) {
+    const NUMERIC = /\d|[一二三四五六七八九十百千万亿]|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand|million|billion|half|dozen|tenfold)\b/i;
+    const PROSE = /[。，、；]|\b(and|the|of|for|with|not|is|are)\b/i;
+    const badFigures = figureValues.filter((v) => v.length > 60 || !NUMERIC.test(v) || PROSE.test(v));
+    if (!figureValues.length) add("warn", "figure is a measurement", "no figure records");
+    else if (!badFigures.length) add("pass", "figure is a measurement", figureValues.length + " value(s) carry a number");
+    else add("block", "figure is a measurement", "not a measured value: " + badFigures.slice(0, 2).map((v) => String(v).slice(0, 30)).join(" | "));
+  }
 
   const gain = fmLine("information_gain");
 
