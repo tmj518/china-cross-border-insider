@@ -546,6 +546,19 @@ Also required:
  * the reader would have quoted it. Any total that is not stated in a source must be labelled as an assumption and
  * must carry the bound: "if X applies, the bill is A; if the charge replaces it, B".
  */
+/*
+ * E-E-A-T, MADE CONCRETE.
+ *
+ * Google's quality guidance asks for experience, expertise, authoritativeness and trustworthiness. For this site
+ * that translates into four things a reader can check, and they are not decoration: the method sentence, the
+ * limitation, the dated source and the reader's next step.
+ */
+- Show the experience: one sentence in "How confident" that says what the figure is based on ("read from the
+  notice's annex", "computed from the two rates in the schedule") - never a claim of having visited or tested.
+- Show the limitation: one sentence naming what the sources do not settle. A page that admits a gap is trusted more
+  than one that fills it with invention.
+- Date every source in the figure record, and keep the retrieval date honest.
+- End with the reader's next step in the form they will actually take it (what to check, what to ask, what to file).
 - A total you derive rather than read is an assumption. State the assumption in the same sentence, give the bound
   (what the figure is if the assumption fails), and never present the sum as the price.
   - 1,200 to 1,800 words of body prose if the article carries a cost table
