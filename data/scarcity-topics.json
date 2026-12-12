@@ -1,0 +1,360 @@
+{
+  "at": "2026-12-12T08:25:44.108Z",
+  "sources": {
+    "demand": "suggest-2026-10-27.json",
+    "gap": "2026-12-12.json"
+  },
+  "note": "Scarcity = demand signal x arithmetic capability. A topic scores high when people type it and the answer needs a number from a document.",
+  "topics": [
+    {
+      "query": "how much does it cost to move to china",
+      "slug": "how-much-does-it-cost-to-move-to-china",
+      "demand": 1,
+      "impressions": 0,
+      "score": 25
+    },
+    {
+      "query": "how much does it cost to live in china",
+      "slug": "how-much-does-it-cost-to-live-in-china",
+      "demand": 1,
+      "impressions": 0,
+      "score": 25
+    },
+    {
+      "query": "how much does it cost to live in china for a year",
+      "slug": "how-much-does-it-cost-to-live-in-china-for-a-year",
+      "demand": 1,
+      "impressions": 0,
+      "score": 25
+    },
+    {
+      "query": "what is export vat refund in china",
+      "slug": "what-is-export-vat-refund-in-china",
+      "demand": 1,
+      "impressions": 0,
+      "score": 24
+    },
+    {
+      "query": "china to india shipping cost per kg",
+      "slug": "china-to-india-shipping-cost-per-kg",
+      "demand": 1,
+      "impressions": 0,
+      "score": 24
+    },
+    {
+      "query": "china import duty by hs code",
+      "slug": "china-import-duty-by-hs-code",
+      "demand": 1,
+      "impressions": 0,
+      "score": 23
+    },
+    {
+      "query": "china to india import duty calculator",
+      "slug": "china-to-india-import-duty-calculator",
+      "demand": 1,
+      "impressions": 0,
+      "score": 23
+    },
+    {
+      "query": "china news vat export tax refund",
+      "slug": "china-news-vat-export-tax-refund",
+      "demand": 1,
+      "impressions": 0,
+      "score": 23
+    },
+    {
+      "query": "china residence permit for students price",
+      "slug": "china-residence-permit-for-students-price",
+      "demand": 1,
+      "impressions": 0,
+      "score": 23
+    },
+    {
+      "query": "china income tax calculator for foreigners",
+      "slug": "china-income-tax-calculator-for-foreigners",
+      "demand": 1,
+      "impressions": 0,
+      "score": 23
+    },
+    {
+      "query": "china vat export refund policy",
+      "slug": "china-vat-export-refund-policy",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china export vat refund rate",
+      "slug": "china-export-vat-refund-rate",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china vat refund for exporters",
+      "slug": "china-vat-refund-for-exporters",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china shipping cost per kg",
+      "slug": "china-shipping-cost-per-kg",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china income tax for foreigners",
+      "slug": "china-income-tax-for-foreigners",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china tax exemption for foreigners",
+      "slug": "china-tax-exemption-for-foreigners",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china tax rate for foreigners",
+      "slug": "china-tax-rate-for-foreigners",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china tax calculator for foreigners",
+      "slug": "china-tax-calculator-for-foreigners",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china foreigner income tax calculator",
+      "slug": "china-foreigner-income-tax-calculator",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china tax refund for foreigners",
+      "slug": "china-tax-refund-for-foreigners",
+      "demand": 1,
+      "impressions": 0,
+      "score": 22
+    },
+    {
+      "query": "china import duty calculator",
+      "slug": "china-import-duty-calculator",
+      "demand": 1,
+      "impressions": 0,
+      "score": 21
+    },
+    {
+      "query": "china import tax calculator",
+      "slug": "china-import-tax-calculator",
+      "demand": 1,
+      "impressions": 0,
+      "score": 21
+    },
+    {
+      "query": "china vat export refund",
+      "slug": "china-vat-export-refund",
+      "demand": 1,
+      "impressions": 0,
+      "score": 21
+    },
+    {
+      "query": "china export vat refund",
+      "slug": "china-export-vat-refund",
+      "demand": 1,
+      "impressions": 0,
+      "score": 21
+    },
+    {
+      "query": "china shipping cost calculator",
+      "slug": "china-shipping-cost-calculator",
+      "demand": 1,
+      "impressions": 0,
+      "score": 21
+    },
+    {
+      "query": "china foreigner tax refund",
+      "slug": "china-foreigner-tax-refund",
+      "demand": 1,
+      "impressions": 0,
+      "score": 21
+    },
+    {
+      "query": "china foreigner tax calculator",
+      "slug": "china-foreigner-tax-calculator",
+      "demand": 1,
+      "impressions": 0,
+      "score": 21
+    },
+    {
+      "query": "china tax for foreigners",
+      "slug": "china-tax-for-foreigners",
+      "demand": 1,
+      "impressions": 0,
+      "score": 21
+    },
+    {
+      "query": "landed cost vs standard cost",
+      "slug": "landed-cost-vs-standard-cost",
+      "demand": 1,
+      "impressions": 0,
+      "score": 19
+    },
+    {
+      "query": "china import duty on pharma from india",
+      "slug": "china-import-duty-on-pharma-from-india",
+      "demand": 1,
+      "impressions": 0,
+      "score": 12
+    },
+    {
+      "query": "china import tax of cocoa butter equivalent",
+      "slug": "china-import-tax-of-cocoa-butter-equivalent",
+      "demand": 1,
+      "impressions": 0,
+      "score": 12
+    },
+    {
+      "query": "cost of moving to china from usa",
+      "slug": "cost-of-moving-to-china-from-usa",
+      "demand": 1,
+      "impressions": 0,
+      "score": 12
+    },
+    {
+      "query": "is it cheaper to live in china",
+      "slug": "is-it-cheaper-to-live-in-china",
+      "demand": 1,
+      "impressions": 0,
+      "score": 12
+    },
+    {
+      "query": "what is the current china tariff rate",
+      "slug": "what-is-the-current-china-tariff-rate",
+      "demand": 1,
+      "impressions": 0,
+      "score": 12
+    },
+    {
+      "query": "china import duty on indian pharma",
+      "slug": "china-import-duty-on-indian-pharma",
+      "demand": 1,
+      "impressions": 0,
+      "score": 11
+    },
+    {
+      "query": "import duty from china to india",
+      "slug": "import-duty-from-china-to-india",
+      "demand": 1,
+      "impressions": 0,
+      "score": 11
+    },
+    {
+      "query": "import duty from china to uk",
+      "slug": "import-duty-from-china-to-uk",
+      "demand": 1,
+      "impressions": 0,
+      "score": 11
+    },
+    {
+      "query": "import duty from china to malaysia",
+      "slug": "import-duty-from-china-to-malaysia",
+      "demand": 1,
+      "impressions": 0,
+      "score": 11
+    },
+    {
+      "query": "shipping cost from china to australia",
+      "slug": "shipping-cost-from-china-to-australia",
+      "demand": 1,
+      "impressions": 0,
+      "score": 11
+    },
+    {
+      "query": "china z visa fee in india",
+      "slug": "china-z-visa-fee-in-india",
+      "demand": 1,
+      "impressions": 0,
+      "score": 11
+    },
+    {
+      "query": "what is the china tariff rate",
+      "slug": "what-is-the-china-tariff-rate",
+      "demand": 1,
+      "impressions": 0,
+      "score": 11
+    },
+    {
+      "query": "china import duty in india",
+      "slug": "china-import-duty-in-india",
+      "demand": 1,
+      "impressions": 0,
+      "score": 10
+    },
+    {
+      "query": "china import duty to usa",
+      "slug": "china-import-duty-to-usa",
+      "demand": 1,
+      "impressions": 0,
+      "score": 10
+    },
+    {
+      "query": "china import duty rates 2025",
+      "slug": "china-import-duty-rates-2025",
+      "demand": 1,
+      "impressions": 0,
+      "score": 10
+    },
+    {
+      "query": "china import tax in india",
+      "slug": "china-import-tax-in-india",
+      "demand": 1,
+      "impressions": 0,
+      "score": 10
+    },
+    {
+      "query": "china import tax to uk",
+      "slug": "china-import-tax-to-uk",
+      "demand": 1,
+      "impressions": 0,
+      "score": 10
+    },
+    {
+      "query": "china import tax to us",
+      "slug": "china-import-tax-to-us",
+      "demand": 1,
+      "impressions": 0,
+      "score": 10
+    },
+    {
+      "query": "china import tax in pakistan",
+      "slug": "china-import-tax-in-pakistan",
+      "demand": 1,
+      "impressions": 0,
+      "score": 10
+    },
+    {
+      "query": "china import tax to usa",
+      "slug": "china-import-tax-to-usa",
+      "demand": 1,
+      "impressions": 0,
+      "score": 10
+    },
+    {
+      "query": "china import tax from singapore",
+      "slug": "china-import-tax-from-singapore",
+      "demand": 1,
+      "impressions": 0,
+      "score": 10
+    }
+  ]
+}
