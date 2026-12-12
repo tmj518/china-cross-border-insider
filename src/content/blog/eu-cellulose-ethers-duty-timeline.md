@@ -215,6 +215,8 @@ Gap between closed comment window and earliest provisional duty:
   counted from the day after the window closes: 190 days
 ```
 
+For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
+
 ## The point
 
 AD760 is a case with a closed comment window, no rate, and a dated exposure. The scope is fixed by six CAS numbers, the comment route shut on 4 October 2026, and the first money arrives no earlier than 24 April 2027. On a 50,000-dollar container the bill runs from zero to 25,000 dollars, and the 190 days in between are the window in which registration can be ordered and a 2027 contract can still be written to say who pays. Do the contract work now; the customs work has a date on it.
