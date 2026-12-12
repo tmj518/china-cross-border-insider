@@ -145,6 +145,22 @@ function check(file) {
   // ---- frontmatter-driven rules -------------------------------------
   const figures = (fm.match(/^\s*- value:/gm) || []).length;
   const sources = (fm.match(/^\s{2}- "/gm) || []).length;
+  /*
+   * A FIGURE RECORD MUST CARRY A MEASUREMENT.
+   *
+   * 2026-12-12, pingtan duty-free article: the figure list was used as a place to store sentences, document numbers
+   * and attachment titles - "免征进口关税..." under the unit "taxes exempted", "补缴关税税款缓税利息" under "interest
+   * on deferred duty". Each record looked sourced and none of them measured anything, which is worse than having no
+   * figures: the reader is shown a label dressed as a number.
+   *
+   * A value counts as a measurement when it contains a digit and is short enough to be a value rather than prose.
+   */
+  const figureValues = [...fm.matchAll(/^\s*-\s*value:\s*"([^"]*)"/gm)].map((m) => m[1]);
+  const badFigures = figureValues.filter((v) => !/\d/.test(v) || v.length > 60);
+  if (!figureValues.length) add("warn", "figure is a measurement", "no figure records");
+  else if (!badFigures.length) add("pass", "figure is a measurement", figureValues.length + " value(s) carry a number");
+  else add("block", "figure is a measurement", "not a measured value: " + badFigures.slice(0, 2).map((v) => String(v).slice(0, 30)).join(" | "));
+
   const gain = fmLine("information_gain");
 
   /*
