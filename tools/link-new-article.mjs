@@ -47,6 +47,33 @@ if (!fresh.length) {
 const GENERIC = new Set(["china", "chinese", "the", "and", "for", "with", "from", "2026", "2027", "2028", "importer", "foreign", "buyers", "cost", "trade", "policy"]);
 const tokens = (p) => p.slug.split("-").filter((w) => w.length > 3 && !GENERIC.has(w));
 
+/*
+ * LINK FROM PAGES GOOGLE HAS ALREADY CRAWLED.
+ *
+ * The audit shows 47 pages indexed and everything published after 2026-11-09 sitting at "Discovered - currently not
+ * indexed". Google's own crawler documentation makes the point that links are the main discovery path, and a link
+ * from a page Google already crawls is worth more than a link from one it has never fetched. So the linker prefers
+ * an indexed source page when one is available, and falls back to any related page when none is.
+ */
+const INDEXED = (() => {
+  try {
+    const dir = join(ROOT, "data", "gsc");
+    const files = readdirSync(dir).filter((f) => f.startsWith("index-audit-")).sort();
+    if (!files.length) return new Set();
+    const audit = JSON.parse(readFileSync(join(dir, files[files.length - 1]), "utf8"));
+    const set = new Set();
+    for (const r of audit.rows ?? []) {
+      const st = String(r.state ?? "");
+      if (!/indexed/i.test(st) || /not indexed/i.test(st)) continue;
+      const m = /\/(blog|guide)\/([a-z0-9-]+)\//.exec(String(r.url ?? ""));
+      if (m) set.add(m[1] + "/" + m[2]);
+    }
+    return set;
+  } catch {
+    return new Set();
+  }
+})();
+
 const results = [];
 for (const target of fresh) {
   const mine = new Set(tokens(target));
@@ -57,7 +84,11 @@ for (const target of fresh) {
     .filter((x) => !x.p.raw.includes(`/${target.dir}/${target.slug}`))
     /* A reciprocal pair is a gate failure: link-check keeps one direction only. Skip a page the target already links back to. */
     .filter((x) => !target.raw.includes(`/${x.p.dir}/${x.p.slug}`))
-    .sort((a, b) => b.shared.length - a.shared.length)
+    .sort((a, b) => {
+      const ai = INDEXED.has(a.p.dir + "/" + a.p.slug) ? 1 : 0;
+      const bi = INDEXED.has(b.p.dir + "/" + b.p.slug) ? 1 : 0;
+      return bi - ai || b.shared.length - a.shared.length;
+    })
     .slice(0, 3);
   for (const { p, shared } of scored) {
     const label = target.slug.replace(/-/g, " ").replace(/\b20\d\d\b/g, "").trim();
