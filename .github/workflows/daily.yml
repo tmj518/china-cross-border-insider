@@ -547,6 +547,12 @@ jobs:
         continue-on-error: true
         run: node tools/link-new-article.mjs --days=2 || echo "inbound linking skipped"
 
+      - name: Score scarce topics from demand and gaps
+        # Demand comes from the autocomplete harvest, gaps from Search Console. The score favours long-tail questions
+        # whose answer needs arithmetic on a document, which is the only kind of topic a small site can win.
+        continue-on-error: true
+        run: node tools/scarcity-topics.mjs --top=10 || echo "scarcity scoring skipped"
+
       - name: Rebuild the writer brief from the latest index audit
         # The brief is the evidence the writer reads: indexed versus uncrawled pages, by section and by size. It is
         # regenerated every run so tomorrow's article is shaped by the newest audit rather than by an old theory.
