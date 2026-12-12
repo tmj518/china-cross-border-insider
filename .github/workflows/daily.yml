@@ -547,6 +547,12 @@ jobs:
         continue-on-error: true
         run: node tools/link-new-article.mjs --days=2 || echo "inbound linking skipped"
 
+      - name: Rebuild the writer brief from the latest index audit
+        # The brief is the evidence the writer reads: indexed versus uncrawled pages, by section and by size. It is
+        # regenerated every run so tomorrow's article is shaped by the newest audit rather than by an old theory.
+        continue-on-error: true
+        run: node tools/writer-brief.mjs || echo "writer brief skipped"
+
       - name: Submit the sitemap to Search Console again
         # Twelve days of "Discovered - currently not indexed". A sitemap submission costs nothing, uses the scope the
         # other GSC tools already have, and is the one crawl-side lever left on this domain.
