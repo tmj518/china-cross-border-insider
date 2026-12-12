@@ -114,6 +114,8 @@ Four things follow, and the first is the one that decides eligibility.
 
 **What documents should I carry?** The notice does not list them. It governs the visa requirement, not the border check, which is set by the entry-exit authorities and the carrier.
 
+For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
+
 ## Related reading
 
 The commercial backdrop for a 2027 visit is in [China's first ten months of foreign trade](/blog/china-foreign-trade-first-ten-months-2026-import-growth/), and the same question of which rule applies to a shipment is worked through in [the low-value shipment entry rule](/blog/us-low-value-shipment-entry-rule-2026/).

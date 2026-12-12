@@ -2,7 +2,7 @@
 title: "How to Tell a Factory From a Trading Company Before You Wire a Deposit"
 description: "China's real-name registration rules took effect on 1 May 2026, with an agent registry live since September 2025 and a three-year filing ban for false registrations. Here is the verification order, and the 0.83 per cent break-even that decides whether a $150 check is worth running."
 publishDate: 2026-10-11
-reviewBy: 2026-12-11
+reviewBy: 2027-06-10
 stakes: priced
 category: "sourcing"
 audience: "importer"

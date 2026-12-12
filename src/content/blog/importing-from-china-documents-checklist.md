@@ -2,7 +2,7 @@
 title: "Importing From China: The Documents That Decide Whether the Container Moves"
 description: "Six documents, who issues each, and the three dated rules that turn a missing one into money: origin-data confirmation since 1 December 2026, the 21-day container suitability window, and the EU product-safety file that 58 per cent of listings were missing."
 publishDate: 2026-10-11
-reviewBy: 2026-12-11
+reviewBy: 2027-06-10
 stakes: priced
 category: "logistics"
 audience: "importer"
