@@ -1,0 +1,205 @@
+{
+  "at": "2026-12-13T23:21:20.047Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "83 previous run(s), last 2026-12-12T23:21:10.851Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "5 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed pingtan-second-line-domestic-sale-duty-2027, 7 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "7 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/pingtan-second-line-domestic-sale-duty-2027.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": true,
+      "detail": "draft at /data/drafts/pingtan-second-line-domestic-sale-duty-2027.md"
+    },
+    {
+      "name": "reviewer (revision 1)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": true,
+      "detail": "draft at /data/drafts/pingtan-second-line-domestic-sale-duty-2027.md"
+    },
+    {
+      "name": "reviewer (revision 2)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict REJECTED"
+    }
+  ],
+  "verdict": "REJECTED",
+  "reasons": [
+    "L1: 1 gate failure(s): structural gates — dist rebuilt with the draft staged",
+    "L5: not run - an earlier layer failed",
+    "no attempt improved on the first (scores 201 -> 201 -> 201), so the objections are probably not mechanical"
+  ],
+  "article": null,
+  "commit": null,
+  "usage": {
+    "calls": 13,
+    "failed": 4,
+    "usd": 0.0697,
+    "promptTokens": 256597,
+    "completionTokens": 29336
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 0,
+    "sourcing": 0,
+    "trade-policy": 5,
+    "supply-chain": 0,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2625 characters but no document structure, trying the next one",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 1365 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4116 characters but no document structure, trying the next one",
+    "  spent   : ~0.0199  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug already published: pingtan-ftz-import-tax-exemption-2027 - retrying with another subject",
+    "  slug    : pingtan-ftz-import-tax-exemption-2027",
+    "  keyword : Pingtan comprehensive experimental zone import tax exemption 2027",
+    "  duplicate check: score 99 against pingtan-ftz-import-tax-exemption-2027",
+    "      the slug pingtan-ftz-import-tax-exemption-2027 is already in src/content/blog",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1302 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3955 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1426 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4704 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1436 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4432 characters but no document structure, trying the next one",
+    "  spent   : ~0.0539  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : pingtan-second-line-domestic-sale-duty-2027",
+    "  keyword : Pingtan second line duty bonded goods domestic sale 2027",
+    "  duplicate check: score 0",
+    "  slug    : pingtan-second-line-domestic-sale-duty-2027",
+    "  keyword : Pingtan second line duty bonded goods domestic sale 2027",
+    "  category: trade-policy",
+    "  figures : 7",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0539",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 补缴关税税款缓税利"
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 补缴关税税款缓税利"
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 补缴关税税款缓税利"
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "verdict": "REJECTED",
+    "layers": {
+      "L1": {
+        "pass": false,
+        "detail": "strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利"
+      },
+      "advisory": {
+        "pass": true,
+        "detail": "csp, structured data and the reviewer found nothing"
+      },
+      "L5": {
+        "pass": false,
+        "detail": "not run - an earlier layer failed"
+      }
+    }
+  },
+  "seconds": 227
+}

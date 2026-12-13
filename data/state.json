@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-12T23:21:10.851Z",
-  "lastVerdict": "PUBLISHED-DEGRADED",
+  "lastRun": "2026-12-13T23:21:20.047Z",
+  "lastVerdict": "REJECTED",
   "lastArticle": "pingtan-ftz-import-tax-exemption-2027",
-  "runs": 83,
+  "runs": 84,
   "published": 66,
   "lastUsage": {
     "calls": 13,
-    "failed": 6,
-    "usd": 0.0498,
-    "promptTokens": 131393,
-    "completionTokens": 13029
+    "failed": 4,
+    "usd": 0.0697,
+    "promptTokens": 256597,
+    "completionTokens": 29336
   }
 }

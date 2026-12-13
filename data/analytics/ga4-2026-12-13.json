@@ -3,11 +3,11 @@
   "account": "",
   "days": 28,
   "totals": {
-    "activeUsers": 183,
+    "activeUsers": 182,
     "newUsers": 181,
     "screenPageViews": 189,
-    "sessions": 189,
-    "eventCount": 628
+    "sessions": 188,
+    "eventCount": 627
   },
   "channels": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": 2
+      "sessions": 1
     }
   ],
-  "at": "2026-12-13T12:21:14.170Z"
+  "at": "2026-12-13T23:21:19.565Z"
 }

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T23:21:10.851Z",
+  "at": "2026-12-13T23:21:20.047Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "82 previous run(s), last 2026-12-11T23:21:08.934Z (PUBLISHED-DEGRADED)"
+      "detail": "83 previous run(s), last 2026-12-12T23:21:10.851Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "4 of 15 net-new this week"
+      "detail": "5 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,12 +28,12 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed pingtan-ftz-import-tax-exemption-2027, 6 verified figure(s)"
+      "detail": "proposed pingtan-second-line-domestic-sale-duty-2027, 7 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "inbound precheck",
@@ -43,110 +43,163 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/pingtan-ftz-import-tax-exemption-2027.md"
+      "detail": "draft at /data/drafts/pingtan-second-line-domestic-sale-duty-2027.md"
     },
     {
       "name": "reviewer",
-      "ok": true,
-      "detail": "APPROVED: L5 24 issue(s), 24 with a citation"
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利; L5 not run - an earlier layer failed"
     },
     {
-      "name": "reviewer",
+      "name": "inbound precheck",
       "ok": true,
-      "detail": "24 objection(s), advisory only - publishing"
+      "detail": "every internal link resolves"
     },
     {
-      "name": "publish",
+      "name": "writer (revision 1)",
       "ok": true,
-      "detail": "staged at src/content/blog/pingtan-ftz-import-tax-exemption-2027.md"
+      "detail": "draft at /data/drafts/pingtan-second-line-domestic-sale-duty-2027.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
+      "name": "reviewer (revision 1)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利; L5 not run - an earlier layer failed"
     },
     {
-      "name": "inbound links",
+      "name": "inbound precheck",
       "ok": true,
-      "detail": "2 older article(s) now link here"
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": true,
+      "detail": "draft at /data/drafts/pingtan-second-line-domestic-sale-duty-2027.md"
+    },
+    {
+      "name": "reviewer (revision 2)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利; L5 not run - an earlier layer failed"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict PUBLISHED-DEGRADED"
+      "detail": "verdict REJECTED"
     }
   ],
-  "verdict": "PUBLISHED-DEGRADED",
+  "verdict": "REJECTED",
   "reasons": [
-    "reviewer: 24 objection(s), advisory - published anyway"
+    "L1: 1 gate failure(s): structural gates — dist rebuilt with the draft staged",
+    "L5: not run - an earlier layer failed",
+    "no attempt improved on the first (scores 201 -> 201 -> 201), so the objections are probably not mechanical"
   ],
-  "article": "pingtan-ftz-import-tax-exemption-2027",
+  "article": null,
   "commit": null,
   "usage": {
     "calls": 13,
-    "failed": 6,
-    "usd": 0.0498,
-    "promptTokens": 131393,
-    "completionTokens": 13029
+    "failed": 4,
+    "usd": 0.0697,
+    "promptTokens": 256597,
+    "completionTokens": 29336
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 0,
-    "trade-policy": 4,
+    "trade-policy": 5,
     "supply-chain": 0,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    eu-trade-news-article       77391B  article archived",
-    "  ok    trade-remedy-cases-article    24920B  article archived",
-    "  ok    trade-remedy-cases-article    51802B  article archived",
-    "  ok    trade-remedy-cases-article    27482B  article archived",
-    "  ok    ministry-of-finance-article    22696B  article archived",
-    "  ok    ministry-of-finance-article    23281B  article archived",
-    "  ok    ministry-of-finance-article    30797B  article archived",
-    "  ok    mofcom-article              14343B  article archived",
-    "  ok    statistics-bureau-article   253207B  article archived",
-    "  ok    statistics-bureau-article   244563B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-12",
-    "  articles : 24 followed from the listings",
-    "  ledger: 36 published subject(s) to avoid repeating",
-    "  proposing a subject from 8 archived document(s)...",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2625 characters but no document structure, trying the next one",
     "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 1239 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3799 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1283 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3887 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1131 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3342 characters but no document structure, trying the next one",
-    "  spent   : ~0.0292  (ceiling 0.40)",
+    "  stream      : SSE, 1365 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4116 characters but no document structure, trying the next one",
+    "  spent   : ~0.0199  (ceiling 0.40)",
     "  model   : deepseek/deepseek-chat",
     "  feasible: true",
+    "  slug already published: pingtan-ftz-import-tax-exemption-2027 - retrying with another subject",
     "  slug    : pingtan-ftz-import-tax-exemption-2027",
-    "  keyword : Pingtan comprehensive experimental zone import tax policy 2027",
+    "  keyword : Pingtan comprehensive experimental zone import tax exemption 2027",
+    "  duplicate check: score 99 against pingtan-ftz-import-tax-exemption-2027",
+    "      the slug pingtan-ftz-import-tax-exemption-2027 is already in src/content/blog",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1302 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3955 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1426 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4704 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1436 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4432 characters but no document structure, trying the next one",
+    "  spent   : ~0.0539  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : pingtan-second-line-domestic-sale-duty-2027",
+    "  keyword : Pingtan second line duty bonded goods domestic sale 2027",
     "  duplicate check: score 0",
-    "  slug    : pingtan-ftz-import-tax-exemption-2027",
-    "  keyword : Pingtan comprehensive experimental zone import tax policy 2027",
+    "  slug    : pingtan-second-line-domestic-sale-duty-2027",
+    "  keyword : Pingtan second line duty bonded goods domestic sale 2027",
     "  category: trade-policy",
-    "  figures : 6",
+    "  figures : 7",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0292",
+    "  spend this run: ~$0.0539",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
-  "reviewAdvisory": [
-    "The figure record for the document number carries period 'issued 30 November 2026', but the body states the notice was issued on 30 November 2026 and published on 11 December 2026; the record's period field is a date claim that the body treats as the issue date, so the record and the prose disagree on what the period describes.",
-    "The record's period field states 'repealed from 1 January 2027', but the body says the 2013 notice is repealed from 1 January 2027 only in the 'Why now' section while the 'What happened' section says it is repealed 'On the same date' as the new notice takes effect; the record does not carry the retrieval-consistent period the body asserts.",
-    "The record's period field says 'from 1 January 2027', but the body's Article 6 discussion does not state that the vehicle eligibility starts on 1 January 2027; it states the notice takes effect then, and the record asserts a start date the prose does not carry for this specific provision.",
-    "The record's period field is a condition ('on bonded goods sold into the mainland'), not a period, and the body's Article 2 discussion does not state when the interest accrues or over what period it runs; the record presents a condition as a period, which is not a five-part figure record.",
-    "The record's period field says 'from 1 January 2027', but the body's Article 1(1) discussion does not state that the exemption starts on 1 January 2027; it states the notice takes effect then, and the record asserts a start date for the exemption that the prose does not carry.",
-    "The record's value is a date and its period is the same date range, so the record does not carry a distinct period; the five-part record requires value, unit, period, source and retrieval, and a date used as both value and period is not a period."
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 补缴关税税款缓税利"
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 补缴关税税款缓税利"
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 补缴关税税款缓税利"
+        }
+      ]
+    }
   ],
-  "seconds": 105
+  "qa": {
+    "verdict": "REJECTED",
+    "layers": {
+      "L1": {
+        "pass": false,
+        "detail": "strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利"
+      },
+      "advisory": {
+        "pass": true,
+        "detail": "csp, structured data and the reviewer found nothing"
+      },
+      "L5": {
+        "pass": false,
+        "detail": "not run - an earlier layer failed"
+      }
+    }
+  },
+  "seconds": 227
 }
