@@ -2,7 +2,7 @@
 title: "China Dropped Tariffs to Zero on 1,344 Farm and Food Lines for 20 African Countries"
 description: "The 2026 zero-tariff measure names its countries exactly and its tariff lines exactly: 1,344 lines across HS chapters 01 to 22, all at zero, from 1 May 2026 to 30 April 2028. Two of Africa's largest suppliers are not on the list, and the list is the thing that decides."
 publishDate: 2026-10-12
-reviewBy: 2026-12-12
+reviewBy: 2027-06-11
 stakes: priced
 category: "trade-policy"
 audience: "importer"
