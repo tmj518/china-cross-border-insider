@@ -163,3 +163,5 @@ The 7-year treasury reissue of 1040 billion yuan at a 1.49% coupon, tendered on 
 For the paperwork and the cost in one place, see [Flu cases rise across China as three strains circulate; schools suspend class, issue health alerts](/guide/flu-cases-rise-across-china-as-three-strains-circulate-schools-suspend/).
 
 For the paperwork and the cost in one place, see [China's basic medical insurance enrollment rises for second consecutive year](/guide/china-s-basic-medical-insurance-enrollment-rises-for-second-consecutiv/).
+
+For the paperwork and the cost in one place, see [China's basic medical insurance covers 1.331 billion people](/guide/china-s-basic-medical-insurance-covers-1-331-billion-people/).
