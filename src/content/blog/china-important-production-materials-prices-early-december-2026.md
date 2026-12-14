@@ -86,15 +86,15 @@ The survey does not state what moved the prices. It reports the change, not the 
 
 ## So what
 
-For an importer, the survey is a re-baseline tool. If you buy copper, your per-tonne input cost is now 99,512.5 yuan, not the late-November figure. If you buy LLDPE film, your cost is 9,808.3 yuan per tonne, up 7.7% from the previous period. If you buy aluminium, your cost is 22,088.8 yuan, down 2.6%.
+For an importer, the survey is a reference point, not a replacement for a quoted cost. If you buy copper, the survey price for the first ten days of December is 99,512.5 yuan per tonne; what you pay also carries delivery, tax and quality terms the survey does not state. If you buy LLDPE film, your cost is 9,808.3 yuan per tonne, up 7.7% from the previous period. If you buy aluminium, your cost is 22,088.8 yuan, down 2.6%.
 
-The arithmetic for a contract renewal works from the new baseline. A 100-tonne copper order at 99,512.5 yuan per tonne costs 9,951,250 yuan. A 50-tonne LLDPE order at 9,808.3 yuan per tonne costs 490,415 yuan. A 20-tonne natural rubber order at 19,370.0 yuan per tonne costs 387,400 yuan. These are the figures to quote against, not the late-November prices.
+The arithmetic below is goods value only: it multiplies the survey price by a tonnage and excludes delivery, duty and VAT, which the survey does not state. A 100-tonne copper order at 99,512.5 yuan per tonne costs 9,951,250 yuan. A 50-tonne LLDPE order at 9,808.3 yuan per tonne costs 490,415 yuan. A 20-tonne natural rubber order at 19,370.0 yuan per tonne costs 387,400 yuan. These are the figures to quote against, not the late-November prices.
 
 The directional signal is mixed. Copper, LLDPE, polypropylene and natural rubber all rose. Aluminium, pulp and corrugated paper fell. An importer buying multiple materials faces offsetting moves. A cable manufacturer buying copper and aluminium sees copper up 3.0% and aluminium down 2.6%. A packaging buyer sees LLDPE up 7.7% and corrugated paper down 1.4%.
 
 The survey does not state whether these prices include delivery, taxes, or quality premiums. The figures are market prices in circulation, and an importer should confirm the basis of any supplier quote against the survey's definition.
 
-For importers sourcing from China, the survey is the official reference for renegotiation. A supplier who quotes above the survey price needs to explain the premium. A supplier who quotes below the survey price is either absorbing cost or sourcing at a discount. The survey gives you the benchmark either way.
+The survey is a published price series, not a negotiating standard: it does not state the delivery, tax or quality basis, so a supplier quote above it is not by itself a premium requiring explanation. A supplier who quotes below the survey price is either absorbing cost or sourcing at a discount. The survey gives you the benchmark either way.
 
 For related context on Chinese input costs and trade flows, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/) and [China's electronics profits doubled in ten months as AI](/blog/china-industrial-profits-electronics-ai-computing-2026/). For logistics cost context, see [China's logistics plan targets 13.1 percent of GDP by 2030](/blog/china-logistics-cost-gdp-13-1-percent-2030/).
 
@@ -111,7 +111,7 @@ For related context on Chinese input costs and trade flows, see [China's imports
 - **Importers buying copper or natural rubber:** re-quote any open contract at the new baseline — copper at 99,512.5 yuan per tonne and natural rubber at 19,370.0 yuan per tonne — before the supplier sends the first invoice.
 - **Importers buying aluminium:** use the 22,088.8 yuan per tonne figure to push back on any supplier quote that still reflects the late-November higher baseline.
 - **Importers buying LLDPE or polypropylene:** confirm whether your supplier's price list has been updated to the 9,808.3 yuan and 10,256.3 yuan per tonne levels, and ask for the effective date of any new quote.
-- **Importers buying pulp or corrugated paper:** treat the 4,874.9 yuan and 2,716.0 yuan per tonne figures as a negotiating floor, since both materials fell in the early-December period.
+- **Importers buying pulp or corrugated paper:** treat the 4,874.9 yuan and 2,716.0 yuan per tonne figures as the survey values for the period, not a floor: one period of decline does not establish a bottom, and the survey publishes no forward view, since both materials fell in the early-December period.
 
 ## The data point
 
