@@ -151,6 +151,24 @@ function fixInternalLinks(article) {
 }
 
 const ROOT = process.cwd();
+/*
+ * STALE DRAFTS ARE NOT REVISIONS.
+ *
+ * 2026-12-13..14: a draft from 12-12 sat in data/drafts and a later run staged it as if it were today's article -
+ * publishDate was rewritten, the new figure rule applied to its old prose-valued figures, and three attempts were
+ * rejected in a row. Nothing was published for 47 hours.
+ *
+ * A draft is an output of one run, not a state to be kept, so every draft is removed before the writer runs. The kind
+ * of comparison by mtime does not work here: in Actions a fresh checkout gives every file the checkout timestamp.
+ */
+try {
+  const draftsDir = join(ROOT, "data", "drafts");
+  for (const f of readdirSync(draftsDir)) {
+    if (!f.endsWith(".md")) continue;
+    try { rmSync(join(draftsDir, f), { force: true }); } catch {}
+  }
+  console.log("  drafts     : cleared, so no earlier run's file can be staged as today's article");
+} catch {}
 const args = process.argv.slice(2);
 const flag = (name, dflt) => {
   const hit = args.find((a) => a.startsWith(`--${name}=`));
