@@ -623,6 +623,13 @@ jobs:
         if: always()
         run: node tools/check-frontmatter-yaml.mjs --all
 
+      - name: Write the one-page state of the site
+        # One page, every number that matters, from files the repository already keeps: content, index audit, runs,
+        # analytics. It exists so a judgement about the project does not require reading six cards.
+        if: always()
+        continue-on-error: true
+        run: node tools/state-of-site.mjs || echo "state page skipped"
+
       - name: Commit and push anything that was approved
         # A published file belongs in the repository even when the pipeline verdict is red: on 2026-11-11
         # the agent wrote and staged an article, the pipeline step failed, this step was skipped, and the article
