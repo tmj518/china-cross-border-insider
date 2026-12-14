@@ -167,7 +167,18 @@ function check(file) {
    * Applies to articles published from 2026-12-13 so the archive is not turned red by a decision about new writing.
    */
   const FIGURE_FROM = "2026-12-13";
-  const figurePub = (fmLine("publishDate") ?? "").replace(/"/g, "");
+  /*
+   * A DRAFT IS JUDGED AS THE DAY IT WILL BE PUBLISHED.
+   *
+   * On 2026-12-13 this rule was bypassed by an old draft: its publishDate said 2026-12-12, so the rule skipped it,
+   * and the same file was then staged as a new article. A draft without a date, or with a date before the rule came
+   * into force, is treated as today - which is what the publish step will write.
+   */
+  const isDraftFile = /^draft:\s*true/m.test(fm);
+  const rawDate = (fmLine("publishDate") ?? "").replace(/"/g, "");
+  const figurePub = isDraftFile && rawDate < "2026-12-13"
+    ? new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10)
+    : rawDate;
   const figureValues = [...fm.matchAll(/^\s*-\s*value:\s*"([^"]*)"/gm)].map((m) => m[1]);
   if (figurePub >= FIGURE_FROM) {
     const NUMERIC = /\d|[一二三四五六七八九十百千万亿]|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand|million|billion|half|dozen|tenfold)\b/i;
