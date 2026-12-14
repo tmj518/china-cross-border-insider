@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T23:21:20.047Z",
+  "at": "2026-12-14T01:21:08.509Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "83 previous run(s), last 2026-12-12T23:21:10.851Z (PUBLISHED-DEGRADED)"
+      "detail": "84 previous run(s), last 2026-12-13T23:21:20.047Z (REJECTED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "5 of 15 net-new this week"
+      "detail": "0 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,12 +28,12 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed pingtan-second-line-domestic-sale-duty-2027, 7 verified figure(s)"
+      "detail": "proposed china-railway-timetable-december-2026-beijing-shanghai-nonstop, 8 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "inbound precheck",
@@ -43,12 +43,12 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/pingtan-second-line-domestic-sale-duty-2027.md"
+      "detail": "draft at /data/drafts/china-railway-timetable-december-2026-beijing-shanghai-nonstop.md"
     },
     {
       "name": "reviewer",
       "ok": false,
-      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利; L5 not run - an earlier layer failed"
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: four hour; L5 not run - an earlier layer failed"
     },
     {
       "name": "inbound precheck",
@@ -58,12 +58,12 @@
     {
       "name": "writer (revision 1)",
       "ok": true,
-      "detail": "draft at /data/drafts/pingtan-second-line-domestic-sale-duty-2027.md"
+      "detail": "draft at /data/drafts/china-railway-timetable-december-2026-beijing-shanghai-nonstop.md"
     },
     {
       "name": "reviewer (revision 1)",
       "ok": false,
-      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利; L5 not run - an earlier layer failed"
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: four hour; L5 not run - an earlier layer failed"
     },
     {
       "name": "inbound precheck",
@@ -73,12 +73,12 @@
     {
       "name": "writer (revision 2)",
       "ok": true,
-      "detail": "draft at /data/drafts/pingtan-second-line-domestic-sale-duty-2027.md"
+      "detail": "draft at /data/drafts/china-railway-timetable-december-2026-beijing-shanghai-nonstop.md"
     },
     {
       "name": "reviewer (revision 2)",
       "ok": false,
-      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利; L5 not run - an earlier layer failed"
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: four hour; L5 not run - an earlier layer failed"
     },
     {
       "name": "state written",
@@ -95,61 +95,61 @@
   "article": null,
   "commit": null,
   "usage": {
-    "calls": 13,
-    "failed": 4,
-    "usd": 0.0697,
-    "promptTokens": 256597,
-    "completionTokens": 29336
+    "calls": 6,
+    "failed": 0,
+    "usd": 0.0195,
+    "promptTokens": 140262,
+    "completionTokens": 14498
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 0,
-    "trade-policy": 5,
+    "trade-policy": 0,
     "supply-chain": 0,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  endpoint    : ep-20251220175517-rjpsc replied with 2625 characters but no document structure, trying the next one",
-    "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 1365 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4116 characters but no document structure, trying the next one",
-    "  spent   : ~0.0199  (ceiling 0.40)",
-    "  model   : deepseek/deepseek-chat",
+    "  ok    eu-trade-news-article       80309B  article archived",
+    "  ok    eu-trade-news-article       79050B  article archived",
+    "  ok    eu-trade-news-article       77391B  article archived",
+    "  ok    trade-remedy-cases-article    24920B  article archived",
+    "  ok    trade-remedy-cases-article    51802B  article archived",
+    "  ok    trade-remedy-cases-article    27482B  article archived",
+    "  skip  ministry-of-finance-article        0B  not usable",
+    "  ok    ministry-of-finance-article    23281B  article archived",
+    "  ok    ministry-of-finance-article    30797B  article archived",
+    "  ok    mofcom-article              14343B  article archived",
+    "  ok    statistics-bureau-article   253207B  article archived",
+    "  ok    statistics-bureau-article   244563B  article archived",
+    "  ok    statistics-bureau-article   265441B  article archived",
+    "  fresh     : 2 article(s) dated today, newest 2026-12-14",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  stream      : SSE, 1209 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4611 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1370 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 5243 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1372 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 5094 characters but no document structure, trying the next one",
+    "  spent   : ~0.0125  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
     "  feasible: true",
-    "  slug already published: pingtan-ftz-import-tax-exemption-2027 - retrying with another subject",
-    "  slug    : pingtan-ftz-import-tax-exemption-2027",
-    "  keyword : Pingtan comprehensive experimental zone import tax exemption 2027",
-    "  duplicate check: score 99 against pingtan-ftz-import-tax-exemption-2027",
-    "      the slug pingtan-ftz-import-tax-exemption-2027 is already in src/content/blog",
-    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
-    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1302 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3955 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1426 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 4704 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1436 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4432 characters but no document structure, trying the next one",
-    "  spent   : ~0.0539  (ceiling 0.40)",
-    "  model   : deepseek/deepseek-chat",
-    "  feasible: true",
-    "  slug    : pingtan-second-line-domestic-sale-duty-2027",
-    "  keyword : Pingtan second line duty bonded goods domestic sale 2027",
+    "  slug    : china-railway-timetable-december-2026-beijing-shanghai-nonstop",
+    "  keyword : China railway timetable December 2026 Beijing Shanghai nonstop high speed",
     "  duplicate check: score 0",
-    "  slug    : pingtan-second-line-domestic-sale-duty-2027",
-    "  keyword : Pingtan second line duty bonded goods domestic sale 2027",
-    "  category: trade-policy",
-    "  figures : 7",
+    "  slug    : china-railway-timetable-december-2026-beijing-shanghai-nonstop",
+    "  keyword : China railway timetable December 2026 Beijing Shanghai nonstop high speed",
+    "  category: logistics",
+    "  figures : 8",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0539",
+    "  spend this run: ~$0.0125",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
   "attempts": [
@@ -159,7 +159,7 @@
       "verdict": "REJECTED",
       "issues": [
         {
-          "fix": "figure is a measurement                not a measured value: 补缴关税税款缓税利"
+          "fix": "figure is a measurement                not a measured value: four hour"
         }
       ]
     },
@@ -169,7 +169,7 @@
       "verdict": "REJECTED",
       "issues": [
         {
-          "fix": "figure is a measurement                not a measured value: 补缴关税税款缓税利"
+          "fix": "figure is a measurement                not a measured value: four hour"
         }
       ]
     },
@@ -179,7 +179,7 @@
       "verdict": "REJECTED",
       "issues": [
         {
-          "fix": "figure is a measurement                not a measured value: 补缴关税税款缓税利"
+          "fix": "figure is a measurement                not a measured value: four hour"
         }
       ]
     }
@@ -189,7 +189,7 @@
     "layers": {
       "L1": {
         "pass": false,
-        "detail": "strict check as a published file: figure is a measurement                not a measured value: 补缴关税税款缓税利"
+        "detail": "strict check as a published file: figure is a measurement                not a measured value: four hour"
       },
       "advisory": {
         "pass": true,
@@ -201,5 +201,5 @@
       }
     }
   },
-  "seconds": 227
+  "seconds": 184
 }
