@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T04:25:31.171Z",
+  "at": "2026-12-14T23:32:17.031Z",
   "date": "2026-12-14",
   "instrument": "Google and Bing public autocomplete. Returns phrasings, not volume; read it as a scope map, not a ranking.",
   "qualityRules": [
@@ -163,7 +163,7 @@
       "clean": 43,
       "own": 42,
       "calc": 42,
-      "pages": 59,
+      "pages": 60,
       "pageIds": [
         "blog/beidou-terminal-devices-china-2026-importer-tracking",
         "blog/brazil-beef-import-additional-55-percent-tariff-october-2026",
@@ -175,6 +175,7 @@
         "blog/china-brazil-beef-safeguard-55-percent-trigger-2026",
         "blog/china-brazil-beef-safeguard-55-percent-trigger-october-2026",
         "blog/china-canada-tariff-remission-canola-steel-extension-2028",
+        "blog/china-early-december-2026-production-material-prices",
         "blog/china-emergency-procurement-rules-imported-goods-2026",
         "blog/china-emergency-procurement-rules-imported-goods-october-2026",
         "blog/china-export-rebate-vs-export-duty-2026",
@@ -1557,7 +1558,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china trade fair",
+      "text": "china trade fair 2026",
       "moment": "arrive",
       "persona": "importer",
       "kind": "informational",
@@ -1568,7 +1569,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china trade fair 2026",
+      "text": "china trade fair",
       "moment": "arrive",
       "persona": "importer",
       "kind": "informational",
@@ -6265,17 +6266,6 @@
       "chinaAnchored": true
     },
     {
-      "text": "china export controls ai",
-      "moment": "policy",
-      "persona": "importer",
-      "kind": "informational",
-      "computable": false,
-      "seed": "china export controls",
-      "source": "google",
-      "direction": "within-china",
-      "chinaAnchored": true
-    },
-    {
       "text": "china export controls rare earth",
       "moment": "policy",
       "persona": "importer",
@@ -6287,7 +6277,18 @@
       "chinaAnchored": true
     },
     {
-      "text": "china export controls critical minerals",
+      "text": "china export controls ai",
+      "moment": "policy",
+      "persona": "importer",
+      "kind": "informational",
+      "computable": false,
+      "seed": "china export controls",
+      "source": "google",
+      "direction": "within-china",
+      "chinaAnchored": true
+    },
+    {
+      "text": "china export controls on critical minerals",
       "moment": "policy",
       "persona": "importer",
       "kind": "informational",

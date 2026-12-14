@@ -1,0 +1,151 @@
+{
+  "at": "2026-12-14T23:21:23.631Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "86 previous run(s), last 2026-12-14T04:17:59.272Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "1 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed china-early-december-2026-production-material-prices, 8 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "8 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-early-december-2026-production-material-prices.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "APPROVED: L5 5 issue(s), 5 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "5 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/china-early-december-2026-production-material-prices.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
+    }
+  ],
+  "verdict": "PUBLISHED-DEGRADED",
+  "reasons": [
+    "reviewer: 5 objection(s), advisory - published anyway"
+  ],
+  "article": "china-early-december-2026-production-material-prices",
+  "commit": null,
+  "usage": {
+    "calls": 12,
+    "failed": 2,
+    "usd": 0.0382,
+    "promptTokens": 260235,
+    "completionTokens": 12637
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 0,
+    "sourcing": 1,
+    "trade-policy": 0,
+    "supply-chain": 0,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  stream      : SSE, 952 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3512 characters but no document structure, trying the next one",
+    "  stream      : SSE, 966 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3576 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1049 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4189 characters but no document structure, trying the next one",
+    "  spent   : ~0.0130  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : eu-countervailing-duty-lightweight-thermal-paper-china-2026",
+    "  keyword : EU countervailing duty Chinese lightweight thermal paper 2026",
+    "  duplicate check: score 8 against eu-steel-safeguard-quota-2026-chinese-hrc-cost",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  stream      : SSE, 1195 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3459 characters but no document structure, trying the next one",
+    "  stream      : SSE, 555 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 1986 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1312 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4042 characters but no document structure, trying the next one",
+    "  spent   : ~0.0261  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : china-early-december-2026-production-material-prices",
+    "  keyword : China production material prices December 2026 importer",
+    "  duplicate check: score 0",
+    "  slug    : china-early-december-2026-production-material-prices",
+    "  keyword : China production material prices December 2026 importer",
+    "  category: supply-chain",
+    "  figures : 8",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0261",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "reviewAdvisory": [
+    "The supplied figure records carry only the eight current-period values, not the previous-period values, so the absolute changes (697.5, 2,869.2, 1,036.7, 125.2, 306.9, 5.1, 572.9, 42.6) are not in the evidence and the ranking of 2,869.2 as the largest cannot be derived from the figures given.",
+    "Every change figure in the article (7.7%, 9.1%, 3.0%, 5.7%, 4.5%, 0.2%, 2.1%, 0.1% and the yuan deltas) is absent from the supplied figure records, which contain only current-period prices, so the whole change table and the arithmetic built on it rest on numbers the evidence does not carry.",
+    "The 13,950 yuan total multiplies a 697.5 yuan per-tonne change that is not in the supplied figure records, so the calculation is performed on a baseline the evidence does not contain.",
+    "The ten-day cadence and the claim that this is the first December reading are asserted without any figure record or cited document in the evidence, and the FAQ repeats the cadence and adds an inferred next-release date.",
+    "This is a general claim about supplier pricing behaviour that no supplied figure or document supports, and the article's own confidence section concedes the report does not state whether circulation prices translate into export prices."
+  ],
+  "seconds": 336
+}

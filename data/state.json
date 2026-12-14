@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-14T04:17:59.272Z",
+  "lastRun": "2026-12-14T23:21:23.631Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-important-production-materials-prices-early-december-2026",
-  "runs": 86,
-  "published": 67,
+  "lastArticle": "china-early-december-2026-production-material-prices",
+  "runs": 87,
+  "published": 68,
   "lastUsage": {
-    "calls": 17,
-    "failed": 4,
-    "usd": 0.079,
-    "promptTokens": 277392,
-    "completionTokens": 17806
+    "calls": 12,
+    "failed": 2,
+    "usd": 0.0382,
+    "promptTokens": 260235,
+    "completionTokens": 12637
   }
 }

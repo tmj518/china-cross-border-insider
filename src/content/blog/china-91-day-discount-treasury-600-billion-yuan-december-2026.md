@@ -167,6 +167,8 @@ For the same question approached from another angle, see [china asean fta 3 0 up
 
 For the same question approached from another angle, see [china important production materials prices early december](/blog/china-important-production-materials-prices-early-december-2026/).
 
+For the same question approached from another angle, see [china early december  production material prices](/blog/china-early-december-2026-production-material-prices/).
+
 ## The point
 
 A 600 billion yuan short-term treasury auction is a liquidity event with a calendar. The Ministry of Finance notice tells you the size, the term and the dates. The importer's job is to match that calendar against their own financing renewals: December through February is the tight window, and 4 March 2027 is the release. The notice does not tell you the yield or the rate impact, but it tells you when the money moves.

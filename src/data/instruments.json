@@ -1322,6 +1322,91 @@
       "modelOutput": false
     },
     {
+      "id": "national-bureau-of-statistics-of-china-circulation-market-pr",
+      "source": "National Bureau of Statistics of China, circulation market price monitoring",
+      "figures": [
+        {
+          "articleSlug": "china-early-december-2026-production-material-prices",
+          "articleNum": 532,
+          "value": "3129.5",
+          "unit": "yuan per tonne",
+          "period": "2026-12-01 to 2026-12-10 (early December 2026)",
+          "source": "National Bureau of Statistics of China, circulation market price monitoring",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "articleSlug": "china-early-december-2026-production-material-prices",
+          "articleNum": 532,
+          "value": "99512.5",
+          "unit": "yuan per tonne",
+          "period": "2026-12-01 to 2026-12-10 (early December 2026)",
+          "source": "National Bureau of Statistics of China, circulation market price monitoring",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "articleSlug": "china-early-december-2026-production-material-prices",
+          "articleNum": 532,
+          "value": "1250.9",
+          "unit": "yuan per tonne",
+          "period": "2026-12-01 to 2026-12-10 (early December 2026)",
+          "source": "National Bureau of Statistics of China, circulation market price monitoring",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "articleSlug": "china-early-december-2026-production-material-prices",
+          "articleNum": 532,
+          "value": "9808.3",
+          "unit": "yuan per tonne",
+          "period": "2026-12-01 to 2026-12-10 (early December 2026)",
+          "source": "National Bureau of Statistics of China, circulation market price monitoring",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "articleSlug": "china-early-december-2026-production-material-prices",
+          "articleNum": 532,
+          "value": "6538.0",
+          "unit": "yuan per tonne",
+          "period": "2026-12-01 to 2026-12-10 (early December 2026)",
+          "source": "National Bureau of Statistics of China, circulation market price monitoring",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "articleSlug": "china-early-december-2026-production-material-prices",
+          "articleNum": 532,
+          "value": "19370.0",
+          "unit": "yuan per tonne",
+          "period": "2026-12-01 to 2026-12-10 (early December 2026)",
+          "source": "National Bureau of Statistics of China, circulation market price monitoring",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "articleSlug": "china-early-december-2026-production-material-prices",
+          "articleNum": 532,
+          "value": "41875.0",
+          "unit": "yuan per tonne",
+          "period": "2026-12-01 to 2026-12-10 (early December 2026)",
+          "source": "National Bureau of Statistics of China, circulation market price monitoring",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "articleSlug": "china-early-december-2026-production-material-prices",
+          "articleNum": 532,
+          "value": "27343.8",
+          "unit": "yuan per tonne",
+          "period": "2026-12-01 to 2026-12-10 (early December 2026)",
+          "source": "National Bureau of Statistics of China, circulation market price monitoring",
+          "retrieved": "2026-12-14"
+        }
+      ],
+      "articleNums": [
+        532
+      ],
+      "articleSlugs": [
+        "china-early-december-2026-production-material-prices"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "global-navigation-satellite-system-and-location-based-servic",
       "source": "Global Navigation Satellite System and Location-Based Services Association of China, Beidou industry development report",
       "figures": [
