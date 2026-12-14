@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-14T01:21:08.509Z",
-  "lastVerdict": "REJECTED",
-  "lastArticle": "pingtan-ftz-import-tax-exemption-2027",
-  "runs": 85,
-  "published": 66,
+  "lastRun": "2026-12-14T04:17:59.272Z",
+  "lastVerdict": "PUBLISHED-DEGRADED",
+  "lastArticle": "china-important-production-materials-prices-early-december-2026",
+  "runs": 86,
+  "published": 67,
   "lastUsage": {
-    "calls": 6,
-    "failed": 0,
-    "usd": 0.0195,
-    "promptTokens": 140262,
-    "completionTokens": 14498
+    "calls": 17,
+    "failed": 4,
+    "usd": 0.079,
+    "promptTokens": 277392,
+    "completionTokens": 17806
   }
 }

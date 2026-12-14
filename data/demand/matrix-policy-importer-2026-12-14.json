@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T01:26:42.475Z",
+  "at": "2026-12-14T04:23:02.535Z",
   "date": "2026-12-14",
   "persona": "importer",
   "moment": "policy",
@@ -204,15 +204,6 @@
       ]
     },
     {
-      "query": "china export controls rare earth",
-      "engines": [
-        "google"
-      ],
-      "seeds": [
-        "china export controls"
-      ]
-    },
-    {
       "query": "china export controls ai",
       "engines": [
         "google"
@@ -222,7 +213,16 @@
       ]
     },
     {
-      "query": "china export controls on critical minerals",
+      "query": "china export controls rare earth",
+      "engines": [
+        "google"
+      ],
+      "seeds": [
+        "china export controls"
+      ]
+    },
+    {
+      "query": "china export controls critical minerals",
       "engines": [
         "google"
       ],
