@@ -559,6 +559,10 @@ Also required:
   than one that fills it with invention.
 - Date every source in the figure record, and keep the retrieval date honest.
 - End with the reader's next step in the form they will actually take it (what to check, what to ask, what to file).
+- NEVER INVENT A BASELINE: if a source gives a change ("up 3.0% to X") but not the prior value, do not
+  divide or back out the prior value and present it as a comparison point. Say the source gives the change only.
+- NEVER CALL A PRICE A FLOOR: one period of movement does not establish a bottom. Report the period's value and say
+  the source publishes no forward view.
 - A total you derive rather than read is an assumption. State the assumption in the same sentence, give the bound
   (what the figure is if the assumption fails), and never present the sum as the price.
   - 1,200 to 1,800 words of body prose if the article carries a cost table
