@@ -164,6 +164,8 @@ For the same question approached from another angle, see [china asean fta 3 0 up
 
 For the same question approached from another angle, see [china important production materials prices early december](/blog/china-important-production-materials-prices-early-december-2026/).
 
+For the same question approached from another angle, see [china early december  production material prices](/blog/china-early-december-2026-production-material-prices/).
+
 ## The point
 
 The China-ASEAN Free Trade Area 3.0 Upgrade Protocol takes effect on 1 December 2026, and it changes the tariff treatment and origin rules for goods traded between China and ASEAN. The specific cost consequence for your product depends on the new tariff schedule, which is not published in the announcement. The action is to check your product's tariff line, update your origin documentation and prepare for the new rules before the effective date. The trade relationship is large and growing, so the protocol affects a substantial share of regional trade. Importers who prepare now avoid the cost of a customs query or a lost preferential rate after the deadline.

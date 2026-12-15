@@ -161,6 +161,8 @@ For the same question approached from another angle, see [china 7 year treasury 
 
 For the same question approached from another angle, see [china asean fta 3 0 upgrade protocol entry into force december](/blog/china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026/).
 
+For the same question approached from another angle, see [china important production materials prices early december](/blog/china-important-production-materials-prices-early-december-2026/).
+
 ## The point
 
 The deadline is 30 November 2026, and it closes a fallback rather than opening a restriction. The guarantee that replaces it is inexpensive enough to be a rounding error, which is precisely why it is the wrong thing to prepare for. Prepare for the certificate that does not verify, because that is where the money is — and it is decided weeks earlier, by whether somebody transmitted a record before the ship left.
