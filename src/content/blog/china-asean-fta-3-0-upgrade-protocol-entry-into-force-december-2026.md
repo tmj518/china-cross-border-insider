@@ -161,6 +161,8 @@ Not calculated, because the source does not contain the inputs:
 
 For the same question approached from another angle, see [china important production materials prices early december](/blog/china-important-production-materials-prices-early-december-2026/).
 
+For the same question approached from another angle, see [china early december  production material prices](/blog/china-early-december-2026-production-material-prices/).
+
 ## The point
 
 The protocol is in force and the lane it governs is the largest China has. The customs release gives you the date and the trade totals, and it stops there — no schedule, no origin rule, no transition. That is enough to know the paperwork changed and not enough to know what your product pays. The importer who confirms the annex before the next declaration is doing the only thing the figures actually support.

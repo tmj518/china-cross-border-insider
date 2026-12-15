@@ -164,6 +164,8 @@ For the same question approached from another angle, see [china asean fta 3 0 up
 
 For the same question approached from another angle, see [china important production materials prices early december](/blog/china-important-production-materials-prices-early-december-2026/).
 
+For the same question approached from another angle, see [china early december  production material prices](/blog/china-early-december-2026-production-material-prices/).
+
 ## The point
 
 China's export controls on legged and wheel-legged robots take effect on 29 December 2026, and the announcement does not define which products fall under them. Importers cannot yet know whether their planned purchases require a license, how long the license will take, or what it will cost. The market context — Chinese manufacturers holding nearly 90 percent of a market expected to exceed 90,000 units this year — means the controls touch the dominant source of supply. The action is to ask your manufacturer and your freight forwarder the scope question now, before the effective date turns an unanswered question into a held shipment.

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T01:21:06.289Z",
+  "at": "2026-12-15T12:21:29.054Z",
   "site": "sc-domain:landedmath.com",
   "windowDays": 7,
   "filter": {
@@ -19,6 +19,13 @@
       "clicks": 0,
       "ctr": 0,
       "position": 97
+    },
+    {
+      "query": "eu anti dumping",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 91
     }
   ],
   "topSeen": [
@@ -28,6 +35,13 @@
       "clicks": 0,
       "ctr": 0,
       "position": 97
+    },
+    {
+      "query": "eu anti dumping",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 91
     }
   ]
 }
