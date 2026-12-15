@@ -159,6 +159,8 @@ CBAM is being extended from goods that are steel to goods that contain it, and t
 
 What matters most is that the new scope cannot be determined from a customs declaration. Today an importer reads a CN code and knows whether CBAM applies. Under an ex-code, scope turns on how much steel or aluminium a product contains and where that metal came from, which is a bill-of-materials question. That is a reporting duty dressed as a carbon charge, and it applies from 1 January 2028 to a population of goods that mostly has no material-composition data today.
 
+For the same question approached from another angle, see [china early december  production material prices](/blog/china-early-december-2026-production-material-prices/).
+
 ## FAQ
 
 ### Is CBAM extending to downstream products?

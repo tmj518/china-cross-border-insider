@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-14T23:21:23.631Z",
+  "lastRun": "2026-12-15T23:21:20.901Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-early-december-2026-production-material-prices",
-  "runs": 87,
-  "published": 68,
+  "lastArticle": "china-consumption-tax-import-retail-2027",
+  "runs": 88,
+  "published": 69,
   "lastUsage": {
-    "calls": 12,
-    "failed": 2,
-    "usd": 0.0382,
-    "promptTokens": 260235,
-    "completionTokens": 12637
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0581,
+    "promptTokens": 165210,
+    "completionTokens": 12280
   }
 }

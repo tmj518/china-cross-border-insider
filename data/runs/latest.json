@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T23:21:23.631Z",
+  "at": "2026-12-15T23:21:20.901Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "86 previous run(s), last 2026-12-14T04:17:59.272Z (PUBLISHED-DEGRADED)"
+      "detail": "87 previous run(s), last 2026-12-14T23:21:23.631Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "1 of 15 net-new this week"
+      "detail": "2 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,7 +28,7 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-early-december-2026-production-material-prices, 8 verified figure(s)"
+      "detail": "proposed china-consumption-tax-import-retail-2027, 8 verified figure(s)"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-early-december-2026-production-material-prices.md"
+      "detail": "draft at /data/drafts/china-consumption-tax-import-retail-2027.md"
     },
     {
       "name": "reviewer",
@@ -58,7 +58,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/china-early-december-2026-production-material-prices.md"
+      "detail": "staged at src/content/blog/china-consumption-tax-import-retail-2027.md"
     },
     {
       "name": "registry",
@@ -80,72 +80,72 @@
   "reasons": [
     "reviewer: 5 objection(s), advisory - published anyway"
   ],
-  "article": "china-early-december-2026-production-material-prices",
+  "article": "china-consumption-tax-import-retail-2027",
   "commit": null,
   "usage": {
-    "calls": 12,
-    "failed": 2,
-    "usd": 0.0382,
-    "promptTokens": 260235,
-    "completionTokens": 12637
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0581,
+    "promptTokens": 165210,
+    "completionTokens": 12280
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 1,
     "trade-policy": 0,
-    "supply-chain": 0,
+    "supply-chain": 1,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
+    "  ok    ministry-of-finance-article    23281B  article archived",
+    "  ok    mofcom-article              14343B  article archived",
+    "  ok    statistics-bureau-article   375483B  article archived",
+    "  ok    statistics-bureau-article   411602B  article archived",
+    "  ok    statistics-bureau-article   192787B  article archived",
+    "  ok    gov-en-article              14990B  article archived",
+    "  ok    gov-en-article              19138B  article archived",
+    "  ok    gov-en-article              13990B  article archived",
+    "  ok    immigration-article         20272B  article archived",
+    "  ok    immigration-article         20306B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-15",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 952 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3512 characters but no document structure, trying the next one",
-    "  stream      : SSE, 966 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3576 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1049 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4189 characters but no document structure, trying the next one",
-    "  spent   : ~0.0130  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 1423 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4849 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1308 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4418 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1368 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4682 characters but no document structure, trying the next one",
+    "  spent   : ~0.0384  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : eu-countervailing-duty-lightweight-thermal-paper-china-2026",
-    "  keyword : EU countervailing duty Chinese lightweight thermal paper 2026",
-    "  duplicate check: score 8 against eu-steel-safeguard-quota-2026-chinese-hrc-cost",
-    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
-    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
-    "  stream      : SSE, 1195 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3459 characters but no document structure, trying the next one",
-    "  stream      : SSE, 555 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 1986 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1312 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4042 characters but no document structure, trying the next one",
-    "  spent   : ~0.0261  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
-    "  feasible: true",
-    "  slug    : china-early-december-2026-production-material-prices",
-    "  keyword : China production material prices December 2026 importer",
+    "  slug    : china-consumption-tax-import-retail-2027",
+    "  keyword : China consumption tax import cars yachts jewellery 2027",
     "  duplicate check: score 0",
-    "  slug    : china-early-december-2026-production-material-prices",
-    "  keyword : China production material prices December 2026 importer",
-    "  category: supply-chain",
+    "  slug    : china-consumption-tax-import-retail-2027",
+    "  keyword : China consumption tax import cars yachts jewellery 2027",
+    "  category: trade-policy",
     "  figures : 8",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0261",
+    "  spend this run: ~$0.0384",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
   "reviewAdvisory": [
-    "The supplied figure records carry only the eight current-period values, not the previous-period values, so the absolute changes (697.5, 2,869.2, 1,036.7, 125.2, 306.9, 5.1, 572.9, 42.6) are not in the evidence and the ranking of 2,869.2 as the largest cannot be derived from the figures given.",
-    "Every change figure in the article (7.7%, 9.1%, 3.0%, 5.7%, 4.5%, 0.2%, 2.1%, 0.1% and the yuan deltas) is absent from the supplied figure records, which contain only current-period prices, so the whole change table and the arithmetic built on it rest on numbers the evidence does not carry.",
-    "The 13,950 yuan total multiplies a 697.5 yuan per-tonne change that is not in the supplied figure records, so the calculation is performed on a baseline the evidence does not contain.",
-    "The ten-day cadence and the claim that this is the first December reading are asserted without any figure record or cited document in the evidence, and the FAQ repeats the cadence and adds an inferred next-release date.",
-    "This is a general claim about supplier pricing behaviour that no supplied figure or document supports, and the article's own confidence section concedes the report does not state whether circulation prices translate into export prices."
+    "The 5% wholesale-stage fireworks rate appears in the body, the table, the worked case and the calculation block, but the figures list contains only the 10% import-stage rate, so this number has no five-part record.",
+    "The 5% wholesale-stage rate is asserted as a rate from the announcement with no figure record (value, unit, period, source, retrieval date) behind it.",
+    "The calculation block repeats the unsourced 5% wholesale-stage rate, so the arithmetic display carries a number the figures list does not contain.",
+    "The reader-facing advice in the For you section turns on a 5% rate that has no figure record in the draft.",
+    "Worked case four is built on the unsourced 5% wholesale-stage rate, so the case cannot be published until that rate carries its own record or is removed."
   ],
-  "seconds": 336
+  "seconds": 122
 }
