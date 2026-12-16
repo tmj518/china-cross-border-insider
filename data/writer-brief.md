@@ -18,6 +18,12 @@ Source: index-audit-2026-12-14.json - URL Inspection of 123 published pages. Do 
 - (none): 6/17 indexed
 - supply-chain: 3/10 indexed
 
+## THE RECIPE GOOGLE TOOK
+
+- Indexed titles average 74 characters; unindexed average 59. Write a descriptive title, not a short one.
+- 90% of indexed pages carry a comparison or cost table; only 80% of unindexed pages do. Every article gets at least one table.
+- Indexed pages average 2100 words and 7 figure records. Meet both.
+
 ## What this means for the next article
 
 - Word count and figure count do not separate the two groups on this site, so padding for length buys nothing.
