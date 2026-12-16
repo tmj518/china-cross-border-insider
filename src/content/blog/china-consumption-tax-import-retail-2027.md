@@ -178,6 +178,8 @@ Bound:
 Effective date: 1 January 2027 (本公告自2027年1月1日起实施)
 ```
 
+For the same question approached from another angle, see [china consumption tax retail import](/blog/china-consumption-tax-retail-import-2027/).
+
 ## The point
 
 Announcement No. 31 of 2026 gives an importer a dated rate table and a deadline, and nothing else. The rates are settled: 1% to 40% on passenger cars, an additional 10% on ultra-luxury cars including electric ones with no engine capacity, 10% on larger motorcycles, 15% on yachts of 24 metres or longer, 5% on precious jewellery and gemstones, and 10% on fireworks at the import stage. What the announcement does not give is the base, the prior rate, or a transition rule for cargo in transit. That gap is the whole decision. An importer who clears before 1 January 2027 is assessed under the rules then in force; an importer who clears after is assessed under this table. The arithmetic is one multiplication, and the only unknown in it is the number the broker already has on the last declaration.

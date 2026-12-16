@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -1488,6 +1488,91 @@
       ],
       "articleSlugs": [
         "china-early-december-2026-production-material-prices"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "2026-31",
+      "source": "财政部 海关总署 税务总局公告2026年第31号",
+      "figures": [
+        {
+          "articleSlug": "china-consumption-tax-retail-import-2027",
+          "articleNum": 534,
+          "value": "1%",
+          "unit": "consumption tax rate for passenger cars with engine capacity 1.0L or below",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局公告2026年第31号",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "articleSlug": "china-consumption-tax-retail-import-2027",
+          "articleNum": 534,
+          "value": "40%",
+          "unit": "consumption tax rate for passenger cars with engine capacity above 4.0L",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局公告2026年第31号",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "articleSlug": "china-consumption-tax-retail-import-2027",
+          "articleNum": 534,
+          "value": "10%",
+          "unit": "additional consumption tax rate for ultra-luxury cars",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局公告2026年第31号",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "articleSlug": "china-consumption-tax-retail-import-2027",
+          "articleNum": 534,
+          "value": "5%",
+          "unit": "consumption tax rate for precious jewelry and jade",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局公告2026年第31号",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "articleSlug": "china-consumption-tax-retail-import-2027",
+          "articleNum": 534,
+          "value": "10%",
+          "unit": "consumption tax rate for yachts with length 5m to 24m",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局公告2026年第31号",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "articleSlug": "china-consumption-tax-retail-import-2027",
+          "articleNum": 534,
+          "value": "15%",
+          "unit": "consumption tax rate for yachts with length 24m or above",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局公告2026年第31号",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "articleSlug": "china-consumption-tax-retail-import-2027",
+          "articleNum": 534,
+          "value": "10%",
+          "unit": "consumption tax rate for fireworks and firecrackers at production and import",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局公告2026年第31号",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "articleSlug": "china-consumption-tax-retail-import-2027",
+          "articleNum": 534,
+          "value": "2027年1月1日",
+          "unit": "effective date of the consumption tax adjustment",
+          "period": "from 2027-01-01",
+          "source": "财政部 海关总署 税务总局公告2026年第31号",
+          "retrieved": "2026-12-16"
+        }
+      ],
+      "articleNums": [
+        534
+      ],
+      "articleSlugs": [
+        "china-consumption-tax-retail-import-2027"
       ],
       "modelOutput": false
     },

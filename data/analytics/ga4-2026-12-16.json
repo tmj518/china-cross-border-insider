@@ -7,16 +7,16 @@
     "newUsers": 187,
     "screenPageViews": 210,
     "sessions": 193,
-    "eventCount": 664
+    "eventCount": 665
   },
   "channels": [
     {
       "channel": "Direct",
-      "sessions": 183
+      "sessions": 182
     },
     {
       "channel": "Organic Search",
-      "sessions": 8
+      "sessions": 9
     },
     {
       "channel": "AI Assistant",
@@ -27,5 +27,5 @@
       "sessions": 1
     }
   ],
-  "at": "2026-12-16T01:21:11.451Z"
+  "at": "2026-12-16T23:21:21.335Z"
 }

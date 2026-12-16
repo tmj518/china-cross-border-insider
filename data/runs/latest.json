@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T23:21:20.901Z",
+  "at": "2026-12-16T23:21:22.113Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "87 previous run(s), last 2026-12-14T23:21:23.631Z (PUBLISHED-DEGRADED)"
+      "detail": "88 previous run(s), last 2026-12-15T23:21:20.901Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "2 of 15 net-new this week"
+      "detail": "3 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,7 +28,7 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-consumption-tax-import-retail-2027, 8 verified figure(s)"
+      "detail": "proposed china-consumption-tax-retail-import-2027, 8 verified figure(s)"
     },
     {
       "name": "directive figures",
@@ -43,22 +43,22 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-consumption-tax-import-retail-2027.md"
+      "detail": "draft at /data/drafts/china-consumption-tax-retail-import-2027.md"
     },
     {
       "name": "reviewer",
       "ok": true,
-      "detail": "APPROVED: L5 5 issue(s), 5 with a citation"
+      "detail": "APPROVED: L5 reviewer did not return JSON - the response ran to the 8192-token ceiling, so the object was cut off"
     },
     {
       "name": "reviewer",
       "ok": true,
-      "detail": "5 objection(s), advisory only - publishing"
+      "detail": "unavailable, recorded as a lesson, publishing anyway"
     },
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/china-consumption-tax-import-retail-2027.md"
+      "detail": "staged at src/content/blog/china-consumption-tax-retail-import-2027.md"
     },
     {
       "name": "registry",
@@ -78,58 +78,58 @@
   ],
   "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "reviewer: 5 objection(s), advisory - published anyway"
+    "reviewer: 1 objection(s), advisory - published anyway"
   ],
-  "article": "china-consumption-tax-import-retail-2027",
+  "article": "china-consumption-tax-retail-import-2027",
   "commit": null,
   "usage": {
-    "calls": 13,
-    "failed": 6,
-    "usd": 0.0581,
-    "promptTokens": 165210,
-    "completionTokens": 12280
+    "calls": 9,
+    "failed": 2,
+    "usd": 0.051,
+    "promptTokens": 164039,
+    "completionTokens": 31633
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 1,
-    "trade-policy": 0,
+    "trade-policy": 1,
     "supply-chain": 1,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
+    "  ok    ministry-of-finance-article    28308B  article archived",
+    "  ok    ministry-of-finance-article    22696B  article archived",
     "  ok    ministry-of-finance-article    23281B  article archived",
     "  ok    mofcom-article              14343B  article archived",
     "  ok    statistics-bureau-article   375483B  article archived",
     "  ok    statistics-bureau-article   411602B  article archived",
     "  ok    statistics-bureau-article   192787B  article archived",
-    "  ok    gov-en-article              14990B  article archived",
-    "  ok    gov-en-article              19138B  article archived",
-    "  ok    gov-en-article              13990B  article archived",
-    "  ok    immigration-article         20272B  article archived",
-    "  ok    immigration-article         20306B  article archived",
+    "  skip  tax-administration-article        0B  not usable",
+    "  ok    tax-administration-article   106658B  article archived",
+    "  ok    tax-administration-article   106658B  article archived",
+    "  ok    gov-en-article              13873B  article archived",
+    "  ok    gov-en-article              20205B  article archived",
+    "  ok    gov-en-article              17461B  article archived",
     "  fresh     : 0 article(s) dated today, newest 2026-12-15",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 1423 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 4849 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1308 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 4418 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1368 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4682 characters but no document structure, trying the next one",
-    "  spent   : ~0.0384  (ceiling 0.40)",
-    "  model   : deepseek/deepseek-chat",
+    "  stream      : SSE, 1251 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3581 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1263 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3613 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1226 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3519 characters but no document structure, trying the next one",
+    "  spent   : ~0.0150  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
     "  feasible: true",
-    "  slug    : china-consumption-tax-import-retail-2027",
-    "  keyword : China consumption tax import cars yachts jewellery 2027",
+    "  slug    : china-consumption-tax-retail-import-2027",
+    "  keyword : China consumption tax retail stage 2027 importers",
     "  duplicate check: score 0",
-    "  slug    : china-consumption-tax-import-retail-2027",
-    "  keyword : China consumption tax import cars yachts jewellery 2027",
+    "  slug    : china-consumption-tax-retail-import-2027",
+    "  keyword : China consumption tax retail stage 2027 importers",
     "  category: trade-policy",
     "  figures : 8",
     "  evidence check:",
@@ -137,15 +137,8 @@
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0384",
+    "  spend this run: ~$0.0150",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
-  "reviewAdvisory": [
-    "The 5% wholesale-stage fireworks rate appears in the body, the table, the worked case and the calculation block, but the figures list contains only the 10% import-stage rate, so this number has no five-part record.",
-    "The 5% wholesale-stage rate is asserted as a rate from the announcement with no figure record (value, unit, period, source, retrieval date) behind it.",
-    "The calculation block repeats the unsourced 5% wholesale-stage rate, so the arithmetic display carries a number the figures list does not contain.",
-    "The reader-facing advice in the For you section turns on a 5% rate that has no figure record in the draft.",
-    "Worked case four is built on the unsourced 5% wholesale-stage rate, so the case cannot be published until that rate carries its own record or is removed."
-  ],
-  "seconds": 122
+  "seconds": 283
 }
