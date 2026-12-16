@@ -191,3 +191,5 @@ For the paperwork and the cost in one place, see China's retail sales of goods, 
 For the paperwork and the cost in one place, see China launches Shenzhou-24 spaceship, opening Tiangong space station to first foreign astronaut.
 
 For the paperwork and the cost in one place, see New growth drivers fuel China's industrial profit gains.
+
+For the paperwork and the cost in one place, see [China's foreign trade expands 20.8 pct in first 11 months](/guide/china-s-foreign-trade-expands-20-8-pct-in-first-11-months/).

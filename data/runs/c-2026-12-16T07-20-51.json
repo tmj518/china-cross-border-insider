@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-16T07:20:51.145Z",
+  "runId": "49742775784",
+  "route": "c",
+  "verdict": "PUBLISHED",
+  "article": "china-s-foreign-trade-expands-20-8-pct-in-first-11-months",
+  "seconds": 21,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0025
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "4 candidate(s)"
+    },
+    {
+      "name": "grounding china-s-foreign-trade-expands-20-8-pct-in-first-11-months",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates china-s-foreign-trade-expands-20-8-pct-in-first-11-months",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build china-s-foreign-trade-expands-20-8-pct-in-first-11-months",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "china-foreign-trade-first-ten-months-2026-import-growth, pingtan-free-trade-port-duty-free-import-2027"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/china-s-foreign-trade-expands-20-8-pct-in-first-11-months/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}
