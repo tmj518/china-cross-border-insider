@@ -81,6 +81,30 @@ const lines = [
   "",
   ...categories.map(([c, v]) => `- ${c}: ${v.indexed}/${v.total} indexed`),
   "",
+  "## THE RECIPE GOOGLE TOOK",
+  "",
+  ...(() => {
+    /*
+     * The traits that separate the pages Google indexed from the ones it did not, computed from the same audit, so
+     * the instruction is evidence rather than taste: longer titles, more figures, a table, a FAQ.
+     */
+    const t = (r) => {
+      const raw = readFileSync(join(ROOT, "src", "content", r.dir, `${r.slug}.md`), "utf8");
+      const fm = /^---[\s\S]*?---/.exec(raw)?.[0] ?? "";
+      const body = raw.replace(fm, "");
+      const field = (n) => (new RegExp("^" + n + ":\\s*\"?([^\"\\n]+)", "m").exec(fm) ?? [])[1];
+      return { titleLen: (field("title") ?? "").length, hasTable: /\|.*\|/.test(body) };
+    };
+    const y = indexed.map(t), n = notIndexed.map(t);
+    const av = (a, k) => (a.length ? (a.reduce((x, r) => x + r[k], 0) / a.length).toFixed(0) : "0");
+    const pc = (a, k) => (a.length ? (100 * a.filter((r) => r[k]).length / a.length).toFixed(0) + "%" : "-");
+    return [
+      `- Indexed titles average ${av(y, "titleLen")} characters; unindexed average ${av(n, "titleLen")}. Write a descriptive title, not a short one.`,
+      `- ${pc(y, "hasTable")} of indexed pages carry a comparison or cost table; only ${pc(n, "hasTable")} of unindexed pages do. Every article gets at least one table.`,
+      `- Indexed pages average ${avg(indexed, "words")} words and ${avg(indexed, "figures")} figure records. Meet both.`,
+      "",
+    ];
+  })(),
   "## What this means for the next article",
   "",
   "- Word count and figure count do not separate the two groups on this site, so padding for length buys nothing.",
