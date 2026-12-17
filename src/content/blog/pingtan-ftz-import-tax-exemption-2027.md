@@ -165,6 +165,8 @@ Landed-cost formula, left unvalued:
                                (which is lower depends on rates the notice does not give)
 ```
 
+For the same question approached from another angle, see [china consumption tax retail import](/blog/china-consumption-tax-retail-import-2027/).
+
 ## The point
 
 Cai Guan Shui [2026] No. 35 tells an importer exactly where the tax line sits from 1 January 2027 — at the second line, not the first — and tells them nothing about how much the line costs. The decision it supports is structural: whether a Pingtan entity and a first-line import route fit your goods, given the carve-outs, the vehicle registration condition and the deferred-duty interest that follows anything sold into the mainland. The decision it does not support is a price comparison, because the notice supplies no rate. Read it for the map, get the rates from customs, and price the second line before you commit stock to the zone.
