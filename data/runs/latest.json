@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T23:21:22.113Z",
+  "at": "2026-12-17T23:21:15.756Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "88 previous run(s), last 2026-12-15T23:21:20.901Z (PUBLISHED-DEGRADED)"
+      "detail": "89 previous run(s), last 2026-12-16T23:21:22.113Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "3 of 15 net-new this week"
+      "detail": "4 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,12 +28,12 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-consumption-tax-retail-import-2027, 8 verified figure(s)"
+      "detail": "proposed pingtan-duty-free-import-2027, 6 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "inbound precheck",
@@ -43,102 +43,171 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-consumption-tax-retail-import-2027.md"
+      "detail": "draft at /data/drafts/pingtan-duty-free-import-2027.md"
     },
     {
       "name": "reviewer",
-      "ok": true,
-      "detail": "APPROVED: L5 reviewer did not return JSON - the response ran to the 8192-token ceiling, so the object was cut off"
+      "ok": false,
+      "detail": "REJECTED: build the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → pingtan-duty-free-import-2027\u001b; L5 not run - an earlier layer failed; L1 strict check as a published file: figure is a measurement                not a measured value: 免征进口关税、进口; calculation shown to reader            section present but no fenced f"
     },
     {
-      "name": "reviewer",
+      "name": "inbound precheck",
       "ok": true,
-      "detail": "unavailable, recorded as a lesson, publishing anyway"
+      "detail": "every internal link resolves"
     },
     {
-      "name": "publish",
+      "name": "writer (revision 1)",
       "ok": true,
-      "detail": "staged at src/content/blog/china-consumption-tax-retail-import-2027.md"
+      "detail": "draft at /data/drafts/pingtan-duty-free-import-2027.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
+      "name": "reviewer (revision 1)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 免征进口关税、进口; calculation shown to reader            section present but no fenced f; L5 not run - an earlier layer failed"
     },
     {
-      "name": "inbound links",
+      "name": "inbound precheck",
       "ok": true,
-      "detail": "2 older article(s) now link here"
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": true,
+      "detail": "draft at /data/drafts/pingtan-duty-free-import-2027.md"
+    },
+    {
+      "name": "reviewer (revision 2)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 免征进口关税、进口; calculation shown to reader            section present but no fenced f; L5 not run - an earlier layer failed"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict PUBLISHED-DEGRADED"
+      "detail": "verdict REJECTED"
     }
   ],
-  "verdict": "PUBLISHED-DEGRADED",
+  "verdict": "REJECTED",
   "reasons": [
-    "reviewer: 1 objection(s), advisory - published anyway"
+    "L1: 2 gate failure(s): structural gates, internal links — dist rebuilt with the draft staged",
+    "L5: not run - an earlier layer failed"
   ],
-  "article": "china-consumption-tax-retail-import-2027",
+  "article": null,
   "commit": null,
   "usage": {
     "calls": 9,
-    "failed": 2,
-    "usd": 0.051,
-    "promptTokens": 164039,
-    "completionTokens": 31633
+    "failed": 0,
+    "usd": 0.0367,
+    "promptTokens": 291853,
+    "completionTokens": 16256
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 1,
-    "trade-policy": 1,
+    "trade-policy": 2,
     "supply-chain": 1,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    ministry-of-finance-article    28308B  article archived",
-    "  ok    ministry-of-finance-article    22696B  article archived",
-    "  ok    ministry-of-finance-article    23281B  article archived",
-    "  ok    mofcom-article              14343B  article archived",
-    "  ok    statistics-bureau-article   375483B  article archived",
-    "  ok    statistics-bureau-article   411602B  article archived",
-    "  ok    statistics-bureau-article   192787B  article archived",
-    "  skip  tax-administration-article        0B  not usable",
-    "  ok    tax-administration-article   106658B  article archived",
-    "  ok    tax-administration-article   106658B  article archived",
-    "  ok    gov-en-article              13873B  article archived",
-    "  ok    gov-en-article              20205B  article archived",
-    "  ok    gov-en-article              17461B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-15",
-    "  articles : 24 followed from the listings",
-    "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 1251 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3581 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1263 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3613 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1226 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3519 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1046 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2943 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1016 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2847 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1240 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3600 characters but no document structure, trying the next one",
     "  spent   : ~0.0150  (ceiling 0.40)",
     "  model   : volces/ep-20251220173606-gzxdg",
     "  feasible: true",
+    "  slug already published: china-consumption-tax-retail-import-2027 - retrying with another subject",
     "  slug    : china-consumption-tax-retail-import-2027",
-    "  keyword : China consumption tax retail stage 2027 importers",
+    "  keyword : China consumption tax retail import 2027",
+    "  duplicate check: score 99 against china-consumption-tax-retail-import-2027",
+    "      the slug china-consumption-tax-retail-import-2027 is already in src/content/blog",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  stream      : SSE, 972 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2862 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1200 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3403 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1081 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 2833 characters but no document structure, trying the next one",
+    "  spent   : ~0.0300  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : pingtan-duty-free-import-2027",
+    "  keyword : Pingtan duty free import 2027",
     "  duplicate check: score 0",
-    "  slug    : china-consumption-tax-retail-import-2027",
-    "  keyword : China consumption tax retail stage 2027 importers",
+    "  slug    : pingtan-duty-free-import-2027",
+    "  keyword : Pingtan duty free import 2027",
     "  category: trade-policy",
-    "  figures : 8",
+    "  figures : 6",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0150",
+    "  spend this run: ~$0.0300",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
-  "seconds": 283
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": 302,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 免征进口关税、进口"
+        },
+        {
+          "fix": "calculation shown to reader            section present but no fenced f"
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "score": 202,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 免征进口关税、进口"
+        },
+        {
+          "fix": "calculation shown to reader            section present but no fenced f"
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "score": 202,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 免征进口关税、进口"
+        },
+        {
+          "fix": "calculation shown to reader            section present but no fenced f"
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "verdict": "REJECTED",
+    "layers": {
+      "L1": {
+        "pass": false,
+        "detail": "strict check as a published file: figure is a measurement                not a measured value: 免征进口关税、进口; calculation shown to reader            section present but no fenced f"
+      },
+      "advisory": {
+        "pass": true,
+        "detail": "csp, structured data and the reviewer found nothing"
+      },
+      "L5": {
+        "pass": false,
+        "detail": "not run - an earlier layer failed"
+      }
+    }
+  },
+  "seconds": 219
 }

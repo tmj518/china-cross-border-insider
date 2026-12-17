@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-16T23:21:22.113Z",
-  "lastVerdict": "PUBLISHED-DEGRADED",
+  "lastRun": "2026-12-17T23:21:15.756Z",
+  "lastVerdict": "REJECTED",
   "lastArticle": "china-consumption-tax-retail-import-2027",
-  "runs": 89,
+  "runs": 90,
   "published": 70,
   "lastUsage": {
     "calls": 9,
-    "failed": 2,
-    "usd": 0.051,
-    "promptTokens": 164039,
-    "completionTokens": 31633
+    "failed": 0,
+    "usd": 0.0367,
+    "promptTokens": 291853,
+    "completionTokens": 16256
   }
 }
