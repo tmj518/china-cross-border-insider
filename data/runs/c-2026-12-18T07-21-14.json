@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-18T07:21:14.096Z",
+  "runId": "50247248166",
+  "route": "c",
+  "verdict": "PUBLISHED",
+  "article": "china-to-shift-consumption-tax-collection-on-some-goods-to-retail-stag",
+  "seconds": 33,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0006
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "3 candidate(s)"
+    },
+    {
+      "name": "grounding china-to-shift-consumption-tax-collection-on-some-goods-to-retail-stag",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates china-to-shift-consumption-tax-collection-on-some-goods-to-retail-stag",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build china-to-shift-consumption-tax-collection-on-some-goods-to-retail-stag",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "china-consumption-tax-retail-import-2027, china-emergency-procurement-rules-imported-goods-2026"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/china-to-shift-consumption-tax-collection-on-some-goods-to-retail-stag/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}

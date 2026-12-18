@@ -188,3 +188,5 @@ For the paperwork and the cost in one place, see Can a Foreigner Buy Property in
 For the paperwork and the cost in one place, see China's retail sales of goods, services up 2.5 pct in first 10 months.
 
 For the paperwork and the cost in one place, see China seeks public comment on draft regulation for supervision of social insurance funds.
+
+For the paperwork and the cost in one place, see [China to shift consumption tax collection on some goods to retail stage](/guide/china-to-shift-consumption-tax-collection-on-some-goods-to-retail-stag/).

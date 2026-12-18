@@ -4703,7 +4703,7 @@
       "unit": "one application",
       "title": "China to shift consumption tax collection on some goods to retail stage",
       "query": "China to shift consumption tax collection on some goods to retail stage",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"China to shift consumption tax collection on some goods to retail stage\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4731,7 +4731,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-12-18"
     },
     {
       "slug": "china-to-ensure-safety-health-of-panda-cubs-born-in-rok-spokesperson",

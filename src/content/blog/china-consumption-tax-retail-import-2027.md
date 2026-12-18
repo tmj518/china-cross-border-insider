@@ -162,3 +162,5 @@ For the same question approached from another angle, see china consumption tax i
 ## The point
 
 China's consumption tax on cars, jewelry, yachts and fireworks moves to the retail stage from 1 January 2027. The rates are set: 1% for small cars, 40% for large cars, 10% extra for ultra-luxury cars, 5% for jewelry, 10% and 15% for yachts by length, and 10% for fireworks at production and import. The notice does not state a transition rule, so importers holding in-transit cargo should file before the deadline to lock in the import-stage rate. The notice does not state whether the rates themselves changed, only that the collection point moves.
+
+For the paperwork and the cost in one place, see [China to shift consumption tax collection on some goods to retail stage](/guide/china-to-shift-consumption-tax-collection-on-some-goods-to-retail-stag/).
