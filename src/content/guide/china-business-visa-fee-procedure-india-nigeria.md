@@ -79,6 +79,9 @@ None of these are about money. All of them cost a reapplication, which is where 
 
 This site's method is to take a published figure and turn it into a per-unit cost. Where a figure is published, that works — see our work on duty and tax rates on imported goods, which follows the same primary-source discipline against a document that does state its rates. The visa fee is the case where the discipline produces a refusal rather than a number, and saying so is the point.
 
+
+The rules that decide whether the visit is possible at all are in [china visa free 49 countries extended 2028](/blog/china-visa-free-49-countries-extended-2028/) and [china work permit visa policy change procedure](/guide/china-work-permit-visa-policy-change-procedure/).
+
 ## How confident
 
 - **What we know:** The National Immigration Administration publishes statistics and news on entry and exit administration through its Chinese and English portals, and the English portal carries a Services section. The State Council English portal is a general government news and policy portal. Neither the NIA statistics index nor the State Council English homepage, as fetched on 2026-12-06, carries a visa fee schedule. Visa applications are lodged with a Chinese mission abroad, not with the National Immigration Administration.
