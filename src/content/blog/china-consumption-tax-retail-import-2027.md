@@ -157,7 +157,7 @@ The only derived statement is the rate difference between yacht bands:
 This difference is stated as a comparison, not as a cost.
 ```
 
-For the same question approached from another angle, see [china consumption tax import retail](/blog/china-consumption-tax-import-retail-2027/).
+For the same question approached from another angle, see china consumption tax import retail.
 
 ## The point
 
