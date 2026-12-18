@@ -110,7 +110,7 @@ A second scenario applies to importers that have split a single large shipment a
 
 > Also read: [China's information disclosure fee schedule: what a foreign](/blog/china-government-information-disclosure-fee-schedule-2026/)
 
-> Also read: [China moves consumption tax on cars, yachts and jewellery](/blog/china-consumption-tax-import-retail-2027/)
+> Also read: China moves consumption tax on cars, yachts and jewellery
 
 > Also read: [China moves car, jewelry, yacht consumption tax to retail](/blog/china-consumption-tax-retail-import-2027/)
 
