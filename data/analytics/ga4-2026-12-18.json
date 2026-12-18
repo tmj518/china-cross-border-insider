@@ -3,20 +3,20 @@
   "account": "",
   "days": 28,
   "totals": {
-    "activeUsers": 185,
-    "newUsers": 184,
-    "screenPageViews": 207,
-    "sessions": 190,
-    "eventCount": 659
+    "activeUsers": 181,
+    "newUsers": 180,
+    "screenPageViews": 203,
+    "sessions": 186,
+    "eventCount": 650
   },
   "channels": [
     {
       "channel": "Direct",
-      "sessions": 180
+      "sessions": 175
     },
     {
       "channel": "Organic Search",
-      "sessions": 8
+      "sessions": 9
     },
     {
       "channel": "AI Assistant",
@@ -27,5 +27,5 @@
       "sessions": 1
     }
   ],
-  "at": "2026-12-18T01:21:01.538Z"
+  "at": "2026-12-18T23:21:10.534Z"
 }

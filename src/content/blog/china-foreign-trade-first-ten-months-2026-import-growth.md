@@ -194,4 +194,4 @@ For the paperwork and the cost in one place, see China launches Shenzhou-24 spac
 
 For the paperwork and the cost in one place, see New growth drivers fuel China's industrial profit gains.
 
-For the paperwork and the cost in one place, see [China's foreign trade expands 20.8 pct in first 11 months](/guide/china-s-foreign-trade-expands-20-8-pct-in-first-11-months/).
+For the paperwork and the cost in one place, see China's foreign trade expands 20.8 pct in first 11 months.

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T01:21:02.114Z",
+  "at": "2026-12-18T23:21:11.346Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "90 previous run(s), last 2026-12-17T23:21:15.756Z (REJECTED)"
+      "detail": "91 previous run(s), last 2026-12-18T01:21:02.114Z (REJECTED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "4 of 15 net-new this week"
+      "detail": "3 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,12 +28,12 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed baiyin-natural-disaster-insurance-2026, 8 verified figure(s)"
+      "detail": "proposed hainan-ftp-30-percent-value-added-duty-free-mainland-2026, 6 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "inbound precheck",
@@ -43,12 +43,12 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/baiyin-natural-disaster-insurance-2026.md"
+      "detail": "draft at /data/drafts/hainan-ftp-30-percent-value-added-duty-free-mainland-2026.md"
     },
     {
       "name": "reviewer",
       "ok": false,
-      "detail": "REJECTED: L1 2 gate failure(s): structural gates, internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+      "detail": "REJECTED: build the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad; L5 not run - an earlier layer failed"
     },
     {
       "name": "inbound precheck",
@@ -58,12 +58,12 @@
     {
       "name": "writer (revision 1)",
       "ok": true,
-      "detail": "draft at /data/drafts/baiyin-natural-disaster-insurance-2026.md"
+      "detail": "draft at /data/drafts/hainan-ftp-30-percent-value-added-duty-free-mainland-2026.md"
     },
     {
       "name": "reviewer (revision 1)",
       "ok": false,
-      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+      "detail": "REJECTED: build the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad; L5 not run - an earlier layer failed"
     },
     {
       "name": "inbound precheck",
@@ -73,12 +73,12 @@
     {
       "name": "writer (revision 2)",
       "ok": true,
-      "detail": "draft at /data/drafts/baiyin-natural-disaster-insurance-2026.md"
+      "detail": "draft at /data/drafts/hainan-ftp-30-percent-value-added-duty-free-mainland-2026.md"
     },
     {
       "name": "reviewer (revision 2)",
       "ok": false,
-      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+      "detail": "REJECTED: build the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad; L5 not run - an earlier layer failed"
     },
     {
       "name": "state written",
@@ -88,68 +88,70 @@
   ],
   "verdict": "REJECTED",
   "reasons": [
-    "L1: 1 gate failure(s): internal links — dist rebuilt with the draft staged",
+    "repaired 10 dangling link(s) in other articles before judging this draft",
+    "build: the draft fails content validation - dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad",
+    "build: the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad",
     "L5: not run - an earlier layer failed",
     "no attempt improved on the first (scores 200 -> 200 -> 200), so the objections are probably not mechanical"
   ],
   "article": null,
   "commit": null,
   "usage": {
-    "calls": 9,
-    "failed": 0,
-    "usd": 0.0352,
-    "promptTokens": 278203,
-    "completionTokens": 16420
+    "calls": 14,
+    "failed": 8,
+    "usd": 0.0602,
+    "promptTokens": 158052,
+    "completionTokens": 15976
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 0,
     "sourcing": 1,
-    "trade-policy": 2,
+    "trade-policy": 1,
     "supply-chain": 1,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
+    "  ok    statistics-bureau-article   411602B  article archived",
+    "  ok    statistics-bureau-article   192787B  article archived",
+    "  ok    tax-administration-article   106658B  article archived",
+    "  ok    tax-administration-article   106658B  article archived",
+    "  ok    tax-administration-article   106658B  article archived",
+    "  ok    gov-en-article              17285B  article archived",
+    "  ok    gov-en-article              20205B  article archived",
+    "  ok    gov-en-article              17461B  article archived",
+    "  ok    immigration-article         20272B  article archived",
+    "  ok    immigration-article         20306B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-18",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 1237 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 4630 characters but no document structure, trying the next one",
-    "  stream      : SSE, 765 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 2773 characters but no document structure, trying the next one",
-    "  stream      : SSE, 326 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 1174 characters but no document structure, trying the next one",
-    "  spent   : ~0.0139  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 963 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3609 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1249 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4648 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1154 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4366 characters but no document structure, trying the next one",
+    "  spent   : ~0.0360  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : china-zero-tariff-african-countries-may-2026",
-    "  keyword : China zero tariff African countries 2026",
-    "  duplicate check: score 21 against china-zero-tariff-20-african-countries-2026",
-    "      shared keyword stems: zero, african, countries",
-    "      shared institution(s): article",
-    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
-    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
-    "  stream      : SSE, 1228 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 4609 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1261 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 4724 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1343 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4801 characters but no document structure, trying the next one",
-    "  spent   : ~0.0282  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
-    "  feasible: true",
-    "  slug    : baiyin-natural-disaster-insurance-2026",
-    "  keyword : Baiyin natural disaster insurance 2026 coverage visitors",
+    "  slug    : hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+    "  keyword : Hainan free trade port 30 percent value added duty free mainland 2026",
     "  duplicate check: score 0",
-    "  slug    : baiyin-natural-disaster-insurance-2026",
-    "  keyword : Baiyin natural disaster insurance 2026 coverage visitors",
+    "  slug    : hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+    "  keyword : Hainan free trade port 30 percent value added duty free mainland 2026",
     "  category: trade-policy",
-    "  figures : 8",
+    "  figures : 6",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0282",
+    "  spend this run: ~$0.0360",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
   "attempts": [
@@ -175,9 +177,9 @@
   "qa": {
     "verdict": "REJECTED",
     "layers": {
-      "L1": {
+      "build": {
         "pass": false,
-        "detail": "1 gate failure(s): internal links — dist rebuilt with the draft staged"
+        "detail": "the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad"
       },
       "advisory": {
         "pass": true,
@@ -189,5 +191,5 @@
       }
     }
   },
-  "seconds": 222
+  "seconds": 123
 }

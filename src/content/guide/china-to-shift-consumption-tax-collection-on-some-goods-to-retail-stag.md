@@ -56,6 +56,9 @@ Keep records of your purchases, especially for high-value items. If you need to 
 For goods that are still taxed at the production stage, you may not see any change in the retail price. However, if you are buying directly from a manufacturer or through a wholesale channel, the tax collection point may affect the price you negotiate. Understand the supply chain to know where the tax is applied.
 Finally, monitor official announcements from the State Taxation Administration or the Ministry of Finance for updates on which goods are moved to retail-stage collection. The reform is ongoing, so the list may expand over time. Staying informed helps you plan your purchases and avoid unexpected price increases.
 
+
+For the same subject from another angle, see [china emergency procurement rules imported goods october 2026](/blog/china-emergency-procurement-rules-imported-goods-october-2026/) and [china october 2026 electricity consumption ev charging data services](/blog/china-october-2026-electricity-consumption-ev-charging-data-services/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-12-18; confirm the current rule with the authority named in each source above before you rely on a deadline.

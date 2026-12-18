@@ -174,4 +174,4 @@ Vehicle test:
 
 财关税〔2026〕35号 gives a real exemption — import duty, import VAT and consumption tax, all three — but only to goods imported across the "first line" and used on Pingtan, and only after the excluded list, the consumption-tax carve-out and the interior-decoration carve-out have been cleared. The notice states no rate, so the saving is the tax you would otherwise pay, computed from rates this document does not contain. An importer whose goods are used on the island and clear the exclusions has a decision to make before 1 January 2027. An importer routing cargo through the island to the mainland does not, because the notice's domestic-sale rule is the one that applies.
 
-For the paperwork and the cost in one place, see [China's foreign trade expands 20.8 pct in first 11 months](/guide/china-s-foreign-trade-expands-20-8-pct-in-first-11-months/).
+For the paperwork and the cost in one place, see China's foreign trade expands 20.8 pct in first 11 months.

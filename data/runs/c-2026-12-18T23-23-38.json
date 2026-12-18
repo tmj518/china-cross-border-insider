@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-18T23:23:38.364Z",
+  "runId": "50409446330",
+  "route": "fallback",
+  "verdict": "PUBLISHED",
+  "article": "fisr",
+  "seconds": 24,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.002700000000000001
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "2 candidate(s)"
+    },
+    {
+      "name": "grounding fisr",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates fisr",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build fisr",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "eu-fdi-screening-2025-notification-rates-importer-compliance-2026, eu-fdi-screening-2026-timeline-notification-rates-importer"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/fisr/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}

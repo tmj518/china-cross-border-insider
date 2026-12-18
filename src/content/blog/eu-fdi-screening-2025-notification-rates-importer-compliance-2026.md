@@ -168,3 +168,5 @@ For the paperwork and the cost in one place, see China work permit processing ti
 For the paperwork and the cost in one place, see Eu fdi screening.
 
 For the paperwork and the cost in one place, see Fdi screening.
+
+For the paperwork and the cost in one place, see [Fisr](/guide/fisr/).
