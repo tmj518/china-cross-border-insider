@@ -162,7 +162,7 @@ number into another.
 
 For the same question approached from another angle, see [china services trade plan   importer export opportunities](/blog/china-services-trade-plan-2026-2030-importer-export-opportunities/).
 
-For the same question approached from another angle, see [china consumption tax import retail](/blog/china-consumption-tax-import-retail-2027/).
+For the same question approached from another angle, see china consumption tax import retail.
 
 For the same question approached from another angle, see [china consumption tax retail import](/blog/china-consumption-tax-retail-import-2027/).
 
