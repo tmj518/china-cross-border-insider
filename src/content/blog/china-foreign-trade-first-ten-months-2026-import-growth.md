@@ -178,7 +178,7 @@ Not computed, because the release does not carry the inputs:
 
 For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
 
-For the same question approached from another angle, see [china consumption tax import retail](/blog/china-consumption-tax-import-retail-2027/).
+For the same question approached from another angle, see china consumption tax import retail.
 
 For the same question approached from another angle, see [china consumption tax retail import](/blog/china-consumption-tax-retail-import-2027/).
 
