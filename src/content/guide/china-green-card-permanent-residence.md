@@ -56,6 +56,9 @@ Keep the contact details you gave the office current, and respond to any request
 If the application is approved, you are issued a permanent residence card. You collect it in person and may be asked to present your passport. Check the personal details on the card before you leave the counter, and report any error immediately.
 If it is refused, ask for the refusal in writing and for the reason. That document is what you would use to decide whether to reapply or to challenge the decision, and it is worth having before you spend anything further.
 
+
+The rules that decide whether the visit is possible at all are in [china work permit visa policy change procedure](/guide/china-work-permit-visa-policy-change-procedure/) and [china visa free 49 countries extended 2028](/blog/china-visa-free-49-countries-extended-2028/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-10-29; confirm the current rule with the authority named in each source above before you rely on a deadline.
