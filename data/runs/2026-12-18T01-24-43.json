@@ -1,0 +1,193 @@
+{
+  "at": "2026-12-18T01:21:02.114Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "90 previous run(s), last 2026-12-17T23:21:15.756Z (REJECTED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "4 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed baiyin-natural-disaster-insurance-2026, 8 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "8 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/baiyin-natural-disaster-insurance-2026.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": false,
+      "detail": "REJECTED: L1 2 gate failure(s): structural gates, internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": true,
+      "detail": "draft at /data/drafts/baiyin-natural-disaster-insurance-2026.md"
+    },
+    {
+      "name": "reviewer (revision 1)",
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": true,
+      "detail": "draft at /data/drafts/baiyin-natural-disaster-insurance-2026.md"
+    },
+    {
+      "name": "reviewer (revision 2)",
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): internal links — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict REJECTED"
+    }
+  ],
+  "verdict": "REJECTED",
+  "reasons": [
+    "L1: 1 gate failure(s): internal links — dist rebuilt with the draft staged",
+    "L5: not run - an earlier layer failed",
+    "no attempt improved on the first (scores 200 -> 200 -> 200), so the objections are probably not mechanical"
+  ],
+  "article": null,
+  "commit": null,
+  "usage": {
+    "calls": 9,
+    "failed": 0,
+    "usd": 0.0352,
+    "promptTokens": 278203,
+    "completionTokens": 16420
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 0,
+    "sourcing": 1,
+    "trade-policy": 2,
+    "supply-chain": 1,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  proposing a subject from 8 archived document(s)...",
+    "  stream      : SSE, 1237 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4630 characters but no document structure, trying the next one",
+    "  stream      : SSE, 765 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2773 characters but no document structure, trying the next one",
+    "  stream      : SSE, 326 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 1174 characters but no document structure, trying the next one",
+    "  spent   : ~0.0139  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : china-zero-tariff-african-countries-may-2026",
+    "  keyword : China zero tariff African countries 2026",
+    "  duplicate check: score 21 against china-zero-tariff-20-african-countries-2026",
+    "      shared keyword stems: zero, african, countries",
+    "      shared institution(s): article",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  stream      : SSE, 1228 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4609 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1261 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4724 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1343 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4801 characters but no document structure, trying the next one",
+    "  spent   : ~0.0282  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : baiyin-natural-disaster-insurance-2026",
+    "  keyword : Baiyin natural disaster insurance 2026 coverage visitors",
+    "  duplicate check: score 0",
+    "  slug    : baiyin-natural-disaster-insurance-2026",
+    "  keyword : Baiyin natural disaster insurance 2026 coverage visitors",
+    "  category: trade-policy",
+    "  figures : 8",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0282",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": 200,
+      "verdict": "REJECTED",
+      "issues": []
+    },
+    {
+      "attempt": 2,
+      "score": 200,
+      "verdict": "REJECTED",
+      "issues": []
+    },
+    {
+      "attempt": 3,
+      "score": 200,
+      "verdict": "REJECTED",
+      "issues": []
+    }
+  ],
+  "qa": {
+    "verdict": "REJECTED",
+    "layers": {
+      "L1": {
+        "pass": false,
+        "detail": "1 gate failure(s): internal links — dist rebuilt with the draft staged"
+      },
+      "advisory": {
+        "pass": true,
+        "detail": "csp, structured data and the reviewer found nothing"
+      },
+      "L5": {
+        "pass": false,
+        "detail": "not run - an earlier layer failed"
+      }
+    }
+  },
+  "seconds": 222
+}
