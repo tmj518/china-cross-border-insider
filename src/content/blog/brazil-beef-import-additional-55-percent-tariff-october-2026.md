@@ -162,7 +162,7 @@ For the same question approached from another angle, see [pingtan free trade por
 
 For the same question approached from another angle, see [pingtan ftz import tax exemption](/blog/pingtan-ftz-import-tax-exemption-2027/).
 
-For the same question approached from another angle, see [china consumption tax import retail](/blog/china-consumption-tax-import-retail-2027/).
+For the same question approached from another angle, see china consumption tax import retail.
 
 For the same question approached from another angle, see [china consumption tax retail import](/blog/china-consumption-tax-retail-import-2027/).
 
