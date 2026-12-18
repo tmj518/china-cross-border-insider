@@ -58,6 +58,9 @@ The usual reasons a student's plan is sent back, or their budget collapses, are 
 - **What we do not know:** The specific figures. The official pages consulted for this article did not return readable text that could be quoted verbatim, so no amount, rate, or threshold appears in this article. We have not supplied one, because a number without a fetched source is worse than no number.
 - **How to check:** Consult the National Immigration Administration for visa and residence categories, the Ministry of Education for institutional recognition, your institution directly for its published fee schedule, and your city's municipal government for local guidance. Each is the primary document for its own component.
 
+
+The rules that decide whether the visit is possible at all are in [china visa free 49 countries extended 2028](/blog/china-visa-free-49-countries-extended-2028/) and [china student visa application procedure](/guide/china-student-visa-application-procedure/).
+
 ## Related reading
 
 This procedure follows the same primary-source discipline used in our coverage of how official Chinese statistics are read and priced per unit, which you can see in our article on China's important production materials prices for late November 2026, where every figure is quoted from the publishing body rather than estimated.
