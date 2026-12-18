@@ -212,6 +212,9 @@ This page is an experiment, and its criteria were fixed on the day it was publis
 - **Pass, 28 days:** at least 10 impressions.
 - **Failure, 28 days:** fewer than 10 impressions and no matching query. The reading then is that this question is asked in forums, not in search, and a page on this site will not rank for it.
 
+
+The rules that decide whether the visit is possible at all are in [china student visa application procedure](/guide/china-student-visa-application-procedure/) and [china visa free 49 countries extended 2028](/blog/china-visa-free-49-countries-extended-2028/).
+
 ## Sources and dates
 
 Every figure above was read from the page named beside it and checked on **2026-10-27**:
