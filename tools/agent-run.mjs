@@ -1743,7 +1743,8 @@ try {
           turns: 0,
           published: [],
           usage: { calls: 0, failed: 0, usd: 0 },
-          reasons: [],
+          /* A verdict without a reason is a defect in the card: this one was declined with nothing recorded. */
+          reasons: [`${subject} is already in src/content/blog - the subject is a duplicate, so nothing was written`],
         },
         null,
         2,
