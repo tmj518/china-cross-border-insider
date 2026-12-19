@@ -4946,6 +4946,86 @@
       "modelOutput": false
     },
     {
+      "id": "hainan-free-trade-port-comprehensive-zero-tariff-policy",
+      "source": "Hainan Free Trade Port comprehensive zero-tariff policy",
+      "figures": [
+        {
+          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+          "articleNum": 537,
+          "value": "38.64 billion yuan",
+          "unit": "value of imports under zero-tariff policy",
+          "period": "past year (since Dec 18, 2025)",
+          "source": "Hainan Free Trade Port comprehensive zero-tariff policy",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+          "articleNum": 537,
+          "value": "34.2 percent",
+          "unit": "year-on-year increase in zero-tariff imports",
+          "period": "past year (since Dec 18, 2025)",
+          "source": "Hainan Free Trade Port comprehensive zero-tariff policy",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+          "articleNum": 537,
+          "value": "5.76 billion U.S. dollars",
+          "unit": "equivalent of zero-tariff imports",
+          "period": "past year (since Dec 18, 2025)",
+          "source": "Hainan Free Trade Port comprehensive zero-tariff policy",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "articleNums": [
+        537
+      ],
+      "articleSlugs": [
+        "hainan-ftp-30-percent-value-added-duty-free-mainland-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "hainan-free-trade-port-special-customs-operations",
+      "source": "Hainan Free Trade Port special customs operations",
+      "figures": [
+        {
+          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+          "articleNum": 537,
+          "value": "30 percent",
+          "unit": "value-added threshold",
+          "period": "ongoing policy",
+          "source": "Hainan Free Trade Port special customs operations",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+          "articleNum": 537,
+          "value": "1.03 billion yuan",
+          "unit": "domestic sales facilitated",
+          "period": "past year (since Dec 18, 2025)",
+          "source": "Hainan Free Trade Port special customs operations",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+          "articleNum": 537,
+          "value": "61.36 million yuan",
+          "unit": "import duties saved",
+          "period": "past year (since Dec 18, 2025)",
+          "source": "Hainan Free Trade Port special customs operations",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "articleNums": [
+        537
+      ],
+      "articleSlugs": [
+        "hainan-ftp-30-percent-value-added-duty-free-mainland-2026"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "lanthanides-io-regulatory-tracker-dataset-dated-5-june-2026",
       "source": "lanthanides.io regulatory tracker, dataset dated 5 June 2026",
       "figures": [

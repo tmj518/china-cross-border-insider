@@ -168,6 +168,8 @@ For the same question approached from another angle, see [china logistics cost g
 
 For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
 
+For the same question approached from another angle, see [hainan ftp 30 percent value added duty free mainland](/blog/hainan-ftp-30-percent-value-added-duty-free-mainland-2026/).
+
 ## The point
 
 The Brazil-specific beef safeguard surcharge is not a distant policy change that you can plan for over weeks. It is a hard, immediate 55% increase to your total duty cost that activates at a precise, publicly confirmed timestamp, with no carve-outs for importers who did not see the notice in time. The only way to avoid absorbing tens of thousands of dollars in unplanned extra cost is to act on the numbers immediately, either by prioritizing clearance for cargo already in port, rerouting in-transit shipments, or renegotiating pricing with your downstream buyers before the deadline passes.
