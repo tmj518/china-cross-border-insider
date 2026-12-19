@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-19",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -1233,91 +1233,6 @@
       ],
       "articleSlugs": [
         "china-91-day-discount-treasury-600-billion-yuan-december-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "ministry-of-finance-general-administration-of-customs-and-st",
-      "source": "Ministry of Finance, General Administration of Customs and State Taxation Administration Announcement No. 31 of 2026",
-      "figures": [
-        {
-          "articleSlug": "china-consumption-tax-import-retail-2027",
-          "articleNum": 533,
-          "value": "1%",
-          "unit": "consumption tax rate on passenger cars with engine capacity of 1.0 litre or less",
-          "period": "from 1 January 2027",
-          "source": "Ministry of Finance, General Administration of Customs and State Taxation Administration Announcement No. 31 of 2026",
-          "retrieved": "2026-12-15"
-        },
-        {
-          "articleSlug": "china-consumption-tax-import-retail-2027",
-          "articleNum": 533,
-          "value": "40%",
-          "unit": "consumption tax rate on passenger cars with engine capacity above 4.0 litres",
-          "period": "from 1 January 2027",
-          "source": "Ministry of Finance, General Administration of Customs and State Taxation Administration Announcement No. 31 of 2026",
-          "retrieved": "2026-12-15"
-        },
-        {
-          "articleSlug": "china-consumption-tax-import-retail-2027",
-          "articleNum": 533,
-          "value": "10%",
-          "unit": "additional consumption tax rate on ultra-luxury passenger cars, and on battery-electric or fuel-cell ultra-luxury cars with no engine capacity",
-          "period": "from 1 January 2027",
-          "source": "Ministry of Finance, General Administration of Customs and State Taxation Administration Announcement No. 31 of 2026",
-          "retrieved": "2026-12-15"
-        },
-        {
-          "articleSlug": "china-consumption-tax-import-retail-2027",
-          "articleNum": 533,
-          "value": "10%",
-          "unit": "consumption tax rate on motorcycles with engine capacity above 250 millilitres",
-          "period": "from 1 January 2027",
-          "source": "Ministry of Finance, General Administration of Customs and State Taxation Administration Announcement No. 31 of 2026",
-          "retrieved": "2026-12-15"
-        },
-        {
-          "articleSlug": "china-consumption-tax-import-retail-2027",
-          "articleNum": 533,
-          "value": "15%",
-          "unit": "consumption tax rate on yachts 24 metres or longer",
-          "period": "from 1 January 2027",
-          "source": "Ministry of Finance, General Administration of Customs and State Taxation Administration Announcement No. 31 of 2026",
-          "retrieved": "2026-12-15"
-        },
-        {
-          "articleSlug": "china-consumption-tax-import-retail-2027",
-          "articleNum": 533,
-          "value": "5%",
-          "unit": "consumption tax rate on precious jewellery and gemstones",
-          "period": "from 1 January 2027",
-          "source": "Ministry of Finance, General Administration of Customs and State Taxation Administration Announcement No. 31 of 2026",
-          "retrieved": "2026-12-15"
-        },
-        {
-          "articleSlug": "china-consumption-tax-import-retail-2027",
-          "articleNum": 533,
-          "value": "10%",
-          "unit": "consumption tax rate on fireworks and firecrackers at the production and import stage",
-          "period": "from 1 January 2027",
-          "source": "Ministry of Finance, General Administration of Customs and State Taxation Administration Announcement No. 31 of 2026",
-          "retrieved": "2026-12-15"
-        },
-        {
-          "articleSlug": "china-consumption-tax-import-retail-2027",
-          "articleNum": 533,
-          "value": "2027年1月1日",
-          "unit": "effective date of the consumption tax adjustment",
-          "period": "from 1 January 2027",
-          "source": "Ministry of Finance, General Administration of Customs and State Taxation Administration Announcement No. 31 of 2026",
-          "retrieved": "2026-12-15"
-        }
-      ],
-      "articleNums": [
-        533
-      ],
-      "articleSlugs": [
-        "china-consumption-tax-import-retail-2027"
       ],
       "modelOutput": false
     },
@@ -5548,6 +5463,46 @@
       ],
       "articleSlugs": [
         "section-301-exclusions-extended-january-2027"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "xinhua-citing-official-data",
+      "source": "Xinhua, citing official data",
+      "figures": [
+        {
+          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-2026",
+          "articleNum": 536,
+          "value": "61.36 million yuan",
+          "unit": "import duties waived on goods processed in Hainan and sold to the Chinese mainland",
+          "period": "from launch of island-wide special customs operations through Nov. 30, 2026",
+          "source": "Xinhua, citing official data",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-2026",
+          "articleNum": 536,
+          "value": "1.03 billion yuan",
+          "unit": "value of goods processed in Hainan and sold duty-free to the Chinese mainland",
+          "period": "from launch of island-wide special customs operations through Nov. 30, 2026",
+          "source": "Xinhua, citing official data",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-2026",
+          "articleNum": 536,
+          "value": "38.64 billion yuan",
+          "unit": "total value of goods benefiting from zero-tariff policies",
+          "period": "from launch of island-wide special customs operations through Nov. 30, 2026",
+          "source": "Xinhua, citing official data",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "articleNums": [
+        536
+      ],
+      "articleSlugs": [
+        "hainan-ftp-30-percent-value-added-duty-free-2026"
       ],
       "modelOutput": false
     },

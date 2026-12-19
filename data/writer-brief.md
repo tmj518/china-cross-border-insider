@@ -1,28 +1,28 @@
 # Writer brief (generated)
 
-Source: index-audit-2026-12-14.json - URL Inspection of 123 published pages. Do not edit by hand.
+Source: index-audit-2026-12-14.json - URL Inspection of 119 published pages. Do not edit by hand.
 
 ## What Google did with this site
 
-- Indexed: 49 of 123
-- Indexed pages average 2101 words and 7 figure records
-- Unindexed pages average 1874 words and 6 figure records
+- Indexed: 49 of 119
+- Indexed pages average 2104 words and 7 figure records
+- Unindexed pages average 1920 words and 6 figure records
 - The newest page Google has indexed is dated 2026-11-05; anything after that is uncrawled, not rejected.
 
 ## Which sections Google took
 
+- (none): 6/13 indexed
 - sourcing: 5/11 indexed
 - logistics: 6/14 indexed
 - trade-policy: 27/66 indexed
 - platforms: 2/5 indexed
-- (none): 6/17 indexed
 - supply-chain: 3/10 indexed
 
 ## THE RECIPE GOOGLE TOOK
 
-- Indexed titles average 74 characters; unindexed average 59. Write a descriptive title, not a short one.
-- 90% of indexed pages carry a comparison or cost table; only 80% of unindexed pages do. Every article gets at least one table.
-- Indexed pages average 2101 words and 7 figure records. Meet both.
+- Indexed titles average 74 characters; unindexed average 60. Write a descriptive title, not a short one.
+- 90% of indexed pages carry a comparison or cost table; only 84% of unindexed pages do. Every article gets at least one table.
+- Indexed pages average 2104 words and 7 figure records. Meet both.
 
 ## What this means for the next article
 

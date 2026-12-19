@@ -114,6 +114,8 @@ A second scenario applies to importers that have split a single large shipment a
 
 > Also read: [China moves car, jewelry, yacht consumption tax to retail](/blog/china-consumption-tax-retail-import-2027/)
 
+> Also read: [Hainan's 30 percent value-added rule: the duty-free route](/blog/hainan-ftp-30-percent-value-added-duty-free-2026/)
+
 ## For you
 
 - **Importers holding in-transit Brazilian beef cargo:** calculate the exact cost difference between diverting the vessel to a nearby third port and absorbing the full 55% additional tariff, and submit a revised declaration plan to your customs broker no later than 23:59 on 30 September 2026.

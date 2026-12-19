@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-18T23:21:11.346Z",
-  "lastVerdict": "REJECTED",
-  "lastArticle": "china-consumption-tax-retail-import-2027",
-  "runs": 92,
-  "published": 70,
+  "lastRun": "2026-12-19T01:21:08.036Z",
+  "lastVerdict": "PUBLISHED-DEGRADED",
+  "lastArticle": "hainan-ftp-30-percent-value-added-duty-free-2026",
+  "runs": 93,
+  "published": 71,
   "lastUsage": {
-    "calls": 14,
-    "failed": 8,
-    "usd": 0.0602,
-    "promptTokens": 158052,
-    "completionTokens": 15976
+    "calls": 12,
+    "failed": 4,
+    "usd": 0.035,
+    "promptTokens": 114827,
+    "completionTokens": 18722
   }
 }

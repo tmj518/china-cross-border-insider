@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T23:21:11.346Z",
+  "at": "2026-12-19T01:21:08.036Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,7 +13,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "91 previous run(s), last 2026-12-18T01:21:02.114Z (REJECTED)"
+      "detail": "92 previous run(s), last 2026-12-18T23:21:11.346Z (REJECTED)"
     },
     {
       "name": "weekly ceiling",
@@ -28,7 +28,7 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed hainan-ftp-30-percent-value-added-duty-free-mainland-2026, 6 verified figure(s)"
+      "detail": "proposed hainan-ftp-30-percent-value-added-duty-free-2026, 6 verified figure(s)"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/hainan-ftp-30-percent-value-added-duty-free-mainland-2026.md"
+      "detail": "draft at /data/drafts/hainan-ftp-30-percent-value-added-duty-free-2026.md"
     },
     {
       "name": "reviewer",
@@ -58,50 +58,51 @@
     {
       "name": "writer (revision 1)",
       "ok": true,
-      "detail": "draft at /data/drafts/hainan-ftp-30-percent-value-added-duty-free-mainland-2026.md"
+      "detail": "draft at /data/drafts/hainan-ftp-30-percent-value-added-duty-free-2026.md"
     },
     {
       "name": "reviewer (revision 1)",
-      "ok": false,
-      "detail": "REJECTED: build the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad; L5 not run - an earlier layer failed"
-    },
-    {
-      "name": "inbound precheck",
       "ok": true,
-      "detail": "every internal link resolves"
+      "detail": "APPROVED: L5 5 issue(s), 5 with a citation"
     },
     {
-      "name": "writer (revision 2)",
+      "name": "reviewer",
       "ok": true,
-      "detail": "draft at /data/drafts/hainan-ftp-30-percent-value-added-duty-free-mainland-2026.md"
+      "detail": "5 objection(s), advisory only - publishing"
     },
     {
-      "name": "reviewer (revision 2)",
-      "ok": false,
-      "detail": "REJECTED: build the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad; L5 not run - an earlier layer failed"
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/hainan-ftp-30-percent-value-added-duty-free-2026.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict REJECTED"
+      "detail": "verdict PUBLISHED-DEGRADED"
     }
   ],
-  "verdict": "REJECTED",
+  "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "repaired 10 dangling link(s) in other articles before judging this draft",
-    "build: the draft fails content validation - dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad",
-    "build: the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad",
-    "L5: not run - an earlier layer failed",
-    "no attempt improved on the first (scores 200 -> 200 -> 200), so the objections are probably not mechanical"
+    "reviewer: 5 objection(s), advisory - published anyway"
   ],
-  "article": null,
+  "article": "hainan-ftp-30-percent-value-added-duty-free-2026",
   "commit": null,
   "usage": {
-    "calls": 14,
-    "failed": 8,
-    "usd": 0.0602,
-    "promptTokens": 158052,
-    "completionTokens": 15976
+    "calls": 12,
+    "failed": 4,
+    "usd": 0.035,
+    "promptTokens": 114827,
+    "completionTokens": 18722
   },
   "route": "script",
   "categoryActivity": {
@@ -113,36 +114,36 @@
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    statistics-bureau-article   411602B  article archived",
-    "  ok    statistics-bureau-article   192787B  article archived",
-    "  ok    tax-administration-article   106658B  article archived",
-    "  ok    tax-administration-article   106658B  article archived",
-    "  ok    tax-administration-article   106658B  article archived",
-    "  ok    gov-en-article              17285B  article archived",
     "  ok    gov-en-article              20205B  article archived",
     "  ok    gov-en-article              17461B  article archived",
     "  ok    immigration-article         20272B  article archived",
     "  ok    immigration-article         20306B  article archived",
+    "  ok    immigration-article         20199B  article archived",
+    "  ok    safe-article                36603B  article archived",
+    "  ok    safe-article                58842B  article archived",
+    "  ok    safe-article               100558B  article archived",
+    "  ok    mot-article                 36956B  article archived",
+    "  ok    mot-article                 31362B  article archived",
     "  fresh     : 0 article(s) dated today, newest 2026-12-18",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
     "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 963 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3609 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1276 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4779 characters but no document structure, trying the next one",
     "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1249 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 4648 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1104 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4163 characters but no document structure, trying the next one",
     "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1154 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4366 characters but no document structure, trying the next one",
-    "  spent   : ~0.0360  (ceiling 0.40)",
+    "  stream      : SSE, 1104 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4164 characters but no document structure, trying the next one",
+    "  spent   : ~0.0215  (ceiling 0.40)",
     "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+    "  slug    : hainan-ftp-30-percent-value-added-duty-free-2026",
     "  keyword : Hainan free trade port 30 percent value added duty free mainland 2026",
     "  duplicate check: score 0",
-    "  slug    : hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+    "  slug    : hainan-ftp-30-percent-value-added-duty-free-2026",
     "  keyword : Hainan free trade port 30 percent value added duty free mainland 2026",
     "  category: trade-policy",
     "  figures : 6",
@@ -151,45 +152,15 @@
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0360",
+    "  spend this run: ~$0.0215",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
-  "attempts": [
-    {
-      "attempt": 1,
-      "score": 200,
-      "verdict": "REJECTED",
-      "issues": []
-    },
-    {
-      "attempt": 2,
-      "score": 200,
-      "verdict": "REJECTED",
-      "issues": []
-    },
-    {
-      "attempt": 3,
-      "score": 200,
-      "verdict": "REJECTED",
-      "issues": []
-    }
+  "reviewAdvisory": [
+    "The 34.2 percent year-on-year increase appears in the prose and is repeated in Why now, but no figure record in the figures list carries that value, unit, period, source and retrieval date.",
+    "Dividing duties waived by the value of goods entering duty-free produces a ratio of two aggregates, not an average duty rate, because the waived duties and the goods value are not the same base and the draft itself says the report states no rate.",
+    "The 15 percent figure is presented as a duty rate when the figures only give a saving and a chassis cost, and the draft concedes the report states no rate, so the rate is an invented baseline.",
+    "The figure record for the 30 percent threshold gives a period of December 2025 through 2026, while the draft says the rule expanded island-wide in December 2025 and is in force through 2026, so the record and the prose describe different start points.",
+    "The figures list carries a visa-free nationality count that the draft never uses, which is a record without a corresponding claim in the prose."
   ],
-  "qa": {
-    "verdict": "REJECTED",
-    "layers": {
-      "build": {
-        "pass": false,
-        "detail": "the draft does not match the content schema, so the site does not build: dist rebuild failed: Command failed: pnpm exec astro build\n\u001b[31m[InvalidContentEntryDataError]\u001b[39m \u001b[1mblog → hainan-ftp-30-percent-value-ad"
-      },
-      "advisory": {
-        "pass": true,
-        "detail": "csp, structured data and the reviewer found nothing"
-      },
-      "L5": {
-        "pass": false,
-        "detail": "not run - an earlier layer failed"
-      }
-    }
-  },
-  "seconds": 123
+  "seconds": 486
 }

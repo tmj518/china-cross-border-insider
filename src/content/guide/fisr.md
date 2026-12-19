@@ -62,6 +62,9 @@ Ask what you must do next with the document you have been given. Some results re
 Keep a copy of the result and of your receipt together. If you later apply again, or if an employer asks for proof of your status, you will need both. Photograph them and store the photographs somewhere you can reach from your phone.
 Finally, note the expiry date of the document you have been given and put a reminder somewhere you will see it well before that date. The process you have just completed will need to be repeated, and starting early is the only thing that makes it easier.
 
+
+For the same subject from another angle, see [eu fdi screening case timing fisr 2028](/blog/eu-fdi-screening-case-timing-fisr-2028/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-12-19; confirm the current rule with the authority named in each source above before you rely on a deadline.
