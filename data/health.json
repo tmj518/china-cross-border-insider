@@ -1,27 +1,27 @@
 {
-  "at": "2026-12-18T07:21:14.138Z",
+  "at": "2026-12-19T07:20:32.369Z",
   "streaks": {
     "c": {
       "verdict": "PUBLISHED",
-      "count": 6,
+      "count": 5,
       "at": "2026-12-18T07:21:14.096Z"
     },
     "fallback": {
       "verdict": "PUBLISHED",
       "count": 2,
-      "at": "2026-12-09T01:21:31.592Z"
+      "at": "2026-12-18T23:23:38.364Z"
     },
     "script": {
-      "verdict": "REJECTED",
+      "verdict": "PUBLISHED-DEGRADED",
       "count": 1,
-      "at": "2026-12-18T01:21:02.114Z"
+      "at": "2026-12-19T01:21:08.036Z"
     }
   },
   "lastRun": {
-    "at": "2026-12-18T07:21:14.096Z",
-    "route": "c",
-    "verdict": "PUBLISHED",
-    "article": "china-to-shift-consumption-tax-collection-on-some-goods-to-retail-stag"
+    "at": "2026-12-19T01:21:08.036Z",
+    "route": "script",
+    "verdict": "PUBLISHED-DEGRADED",
+    "article": "hainan-ftp-30-percent-value-added-duty-free-2026"
   },
   "metrics": {
     "files": 1,
@@ -42,7 +42,7 @@
     ]
   },
   "warnings": [
-    "c has ended PUBLISHED 6 runs in a row.",
+    "c has ended PUBLISHED 5 runs in a row.",
     "The last run had 212 failures no fallback recovered ({\"no provider key present\":205,\"HTTP 401\":6,\"network timeout\":1}). Recovered failures are a fact about the route; unrecovered ones are a fault in the run."
   ]
 }

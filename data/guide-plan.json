@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T07:20:41.320Z",
+  "at": "2026-12-19T07:20:32.125Z",
   "days": 90,
   "gsc": true,
   "plan": [
@@ -237,45 +237,6 @@
       }
     },
     {
-      "slug": "china-to-shift-consumption-tax-collection-on-some-goods-to-retail-stag",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China to shift consumption tax collection on some goods to retail stage",
-      "query": "China to shift consumption tax collection on some goods to retail stage",
-      "status": "queued",
-      "evidence": "demand matrix: \"China to shift consumption tax collection on some goods to retail stage\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China",
-        "shift",
-        "consumption",
-        "collection",
-        "some"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
       "slug": "china-to-ensure-safety-health-of-panda-cubs-born-in-rok-spokesperson",
       "topic": "residence",
       "audience": [
@@ -315,34 +276,77 @@
       }
     },
     {
-      "slug": "fisr",
+      "slug": "world-s-largest-ftp-further-fueling-china-s-opening-up-drive",
       "topic": "residence",
       "audience": [
         "relocating"
       ],
       "unit": "one application",
-      "title": "Fisr",
-      "query": "fisr",
+      "title": "World's largest FTP further fueling China's opening-up drive",
+      "query": "World's largest FTP further fueling China's opening-up drive",
       "status": "queued",
-      "evidence": "demand matrix: \"fisr\" (gsc)",
+      "evidence": "demand matrix: \"World's largest FTP further fueling China's opening-up drive\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
         "https://english.www.gov.cn/",
         "https://www.gov.cn/zhengce/zuixin/"
       ],
       "fetchKeywords": [
-        "fisr"
+        "World's",
+        "largest",
+        "further",
+        "fueling",
+        "China's"
       ],
       "facts": [],
       "mustSay": [],
       "avoid": [],
-      "priorityScore": 0.66,
+      "priorityScore": 1.8,
       "priorityWhy": {
-        "basis": "measured",
-        "base": 1.1,
-        "demandImpressions": 2,
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
         "demandBreadth": 0,
-        "demandQuery": "fisr",
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "china-unveils-standards-roadmap-for-humanoid-robot-industry",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China unveils standards roadmap for humanoid robot industry",
+      "query": "China unveils standards roadmap for humanoid robot industry",
+      "status": "queued",
+      "evidence": "demand matrix: \"China unveils standards roadmap for humanoid robot industry\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China",
+        "unveils",
+        "standards",
+        "roadmap",
+        "humanoid"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
         "intent": 0.6,
         "gap": 1,
         "pageImpressions": 0,
