@@ -89,7 +89,7 @@ For cargo, the service is not a substitute for freight rail. China-Russia freigh
 
 The directional cost consequence is this: the relaunch gives a traveler a priced alternative to flying. The hard sleeper fare of 2,411 yuan is the entry point. The deluxe soft sleeper fare of 3,763 yuan is the premium option. Neither figure includes visa fees, meals beyond the dining car, or onward travel from Irkutsk.
 
-For context on how China structures cross-border logistics and tracking, see [China's Beidou network now runs 42 million industrial](/blog/beidou-terminal-devices-china-2026-importer-tracking/) and [China cuts petrol and diesel prices by 645 and 625 yuan a tonne](/blog/china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne/). For trade flows between China and its partners, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
+For context on how China structures cross-border logistics and tracking, see [China's Beidou network now runs 42 million industrial](/blog/beidou-terminal-devices-china-2026-importer-tracking/) and China cuts petrol and diesel prices by 645 and 625 yuan a tonne. For trade flows between China and its partners, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
 
 ## How confident
 
