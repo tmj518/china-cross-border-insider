@@ -168,7 +168,7 @@ For the same question approached from another angle, see [china logistics cost g
 
 For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
 
-For the same question approached from another angle, see [hainan ftp 30 percent value added duty free mainland](/blog/hainan-ftp-30-percent-value-added-duty-free-mainland-2026/).
+For the same question approached from another angle, see hainan ftp 30 percent value added duty free mainland.
 
 ## The point
 
