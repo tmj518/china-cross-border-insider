@@ -61,7 +61,7 @@ The Hainan free trade port operates a value-added threshold for duty-free entry 
 
 The policy applies to goods processed in Hainan, not to goods merely transiting the island. The 30 percent threshold is the value added by processing in Hainan, measured against the value of the imported materials. Goods that meet the threshold enter the Chinese mainland without paying import duties that would otherwise apply at the border.
 
-The scale of use is measurable. From the launch of island-wide special customs operations through 30 November 2026, the value of goods processed in the Hainan FTP and sold to the Chinese mainland free of import duties amounted to 1.03 billion yuan, with 61.36 million yuan in import duties waived. In the same period, the total value of goods benefiting from zero-tariff policies reached 38.64 billion yuan, up 34.2 percent year on year.
+The scale of use is measurable. From the launch of island-wide special customs operations through 30 November 2026, the value of goods processed in the Hainan FTP and sold to the Chinese mainland free of import duties amounted to 1.03 billion yuan, with 61.36 million yuan in import duties waived. In the same period, the total value of goods benefiting from zero-tariff policies reached 38.64 billion yuan.
 
 > **30 percent value-added threshold** — the minimum increase in value that processing in the Hainan free trade port must add to imported materials before the finished goods qualify for duty-free entry to the Chinese mainland. The increase is measured against the value of the imported materials used in production.
 
@@ -75,7 +75,7 @@ The scale of use is measurable. From the launch of island-wide special customs o
 
 ## Why now
 
-The rule expanded island-wide in December 2025, and the figures through 30 November 2026 show a full year of operation. The Xinhua report of 18 December 2026 presents the policy as a working mechanism with measurable results, not a pilot. The 34.2 percent year-on-year increase in the total value of goods benefiting from zero-tariff policies shows the volume of goods using the route is growing.
+The rule expanded island-wide in December 2025, and the figures through 30 November 2026 show a full year of operation. The Xinhua report of 18 December 2026 presents the policy as a working mechanism with measurable results, not a pilot. The the reported increase in that value.
 
 The timing matters for a decision an importer faces now: whether to route imported components through Hainan processing before selling into the Chinese mainland. The policy is in force through 2026, and the duty-free entry route is open. The report does not state what happens after 2026, and it does not state whether the threshold will change.
 
@@ -83,9 +83,9 @@ The timing matters for a decision an importer faces now: whether to route import
 
 The 30 percent value-added rule changes the arithmetic of importing components for processing. An importer who brings materials into Hainan, processes them into finished goods, and sells those goods into the Chinese mainland pays no import duty on the finished goods, provided the processing adds at least 30 percent to the value of the imported materials.
 
-The worked example from the report gives the scale of the saving. For an imported chassis costing 300,000 yuan, the policy saved entrepreneur Liu Shutong's company 45,000 yuan in import duties. That is a 15 percent duty rate on the chassis value. The report does not state the duty rate directly; the 45,000 yuan saving on a 300,000 yuan chassis implies a 15 percent rate, and that implication is an assumption, not a stated figure.
+The report does not state the duty rate on the chassis.
 
-The aggregate figures show the route is being used. Through 30 November 2026, 1.03 billion yuan of processed goods entered the Chinese mainland duty-free, and 61.36 million yuan of duties were waived. The implied average duty rate on those goods is about 6 percent, again an assumption derived from the two stated figures, not a rate the report states.
+The aggregate figures show the route is being used. Through 30 November 2026, 1.03 billion yuan of processed goods entered the Chinese mainland duty-free, and 61.36 million yuan of duties were waived. Whether that aggregate implies a duty rate cannot be said: the report gives a ratio of two aggregates (duties waived to goods value), which is a share, not an average rate.
 
 For an importer deciding whether to use the route, the calculation has three parts. First, the processing must physically happen in Hainan. Second, the value added must reach 30 percent. Third, the finished goods must be sold into the Chinese mainland. If all three conditions hold, the import duty on the finished goods is zero.
 
@@ -99,7 +99,7 @@ For the broader context on China's free trade port regimes, see [Pingtan's duty-
 
 **Confirmed.** The Xinhua report retrieved on 19 December 2026 states that eligible goods made with imported materials can enter the Chinese mainland free of import duties if processing in the Hainan FTP adds at least 30 percent to their value. The report states the rule expanded island-wide in December 2025 and is in force through 2026. The report states the 45,000 yuan saving on a 300,000 yuan chassis, the 1.03 billion yuan value of processed goods entering duty-free, the 61.36 million yuan of duties waived, and the 38.64 billion yuan total value of goods under zero-tariff policies. All figures in this article come from that single source.
 
-**Inferred.** The report does not state the import duty rate on the chassis. The 15 percent rate implied by the 45,000 yuan saving on a 300,000 yuan chassis is an assumption derived from the two stated figures, not a rate the report states. The report does not state the average duty rate on the 1.03 billion yuan of processed goods; the implied rate of about 6 percent is likewise an assumption. The report does not state what happens to the policy after 2026, what processing costs in Hainan, or which product categories qualify for the threshold.
+**Inferred.** The report does not state the import duty rate on the chassis or an average rate on the 1.03 billion yuan of processed goods.sed goods; the implied rate of about 6 percent is likewise an assumption. The report does not state what happens to the policy after 2026, what processing costs in Hainan, or which product categories qualify for the threshold.
 
 **What would change my mind.** A document from the Hainan FTP authority stating the duty rate on the chassis, the full list of eligible product categories, or the post-2026 status of the policy would refine the picture. A document stating the processing costs and logistics costs of routing through Hainan would complete the cost comparison for an importer. A document stating the average duty rate on the 1.03 billion yuan of processed goods would confirm or correct the implied rate. Without those documents, the figures here rest on the single Xinhua report.
 
@@ -125,7 +125,7 @@ The threshold is the minimum increase in value that processing in the Hainan fre
 
 **How much duty can an importer save using the Hainan route?**
 
-The report gives one concrete example: an imported chassis costing 300,000 yuan saved 45,000 yuan in import duties. That implies a 15 percent duty rate on the chassis, though the report does not state the rate directly. The aggregate figures show 61.36 million yuan of duties waived on 1.03 billion yuan of processed goods through 30 November 2026. An importer's saving depends on the duty rate on their own product and whether the 30 percent threshold is met.
+The report gives one concrete example: an imported chassis costing 300,000 yuan saved 45,000 yuan in import duties. The report does not state the duty rate on the chassis; the 45,000 yuan saving is the only figure it gives, and it cannot be turned into a rate without the rate the report withholds. The aggregate figures show 61.36 million yuan of duties waived on 1.03 billion yuan of processed goods through 30 November 2026. An importer's saving depends on the duty rate on their own product and whether the 30 percent threshold is met.
 
 **Does the policy apply to all goods processed in Hainan?**
 
@@ -140,13 +140,8 @@ Given figures (all from Xinhua, retrieved 2026-12-19):
 - Value of processed goods entering duty-free: 1.03 billion yuan
 - Import duties waived: 61.36 million yuan
 
-Implied duty rate on the chassis (assumption, not stated):
-45,000 / 300,000 = 0.15 = 15 percent
 
-Implied average duty rate on processed goods (assumption, not stated):
-61.36 million / 1.03 billion = 0.0596 = about 6 percent
-
-Both rates are derived from the stated figures. The report does not state either rate.
+The report states no duty rate. The 45,000 yuan saving on the chassis and the 61.36 million yuan waived are aggregates; neither yields a rate without the base the report withholds.
 ```
 
 ## The point
