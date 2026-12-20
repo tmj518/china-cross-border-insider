@@ -129,9 +129,9 @@ Eight dollars on a container is noise. Seventy-nine dollars on every container, 
 
 > Also read: [China cuts diesel and gasoline wholesale prices by 625 and](/blog/china-fuel-price-cut-november-12-2026-diesel-per-tonne/)
 
-> Also read: [China cuts gasoline and diesel prices by 645 and 625 yuan](/blog/china-fuel-price-cut-november-12-2026-per-tonne/)
+> Also read: China cuts gasoline and diesel prices by 645 and 625 yuan
 
-> Also read: [China cuts petrol and diesel prices by 645 and 625 yuan a](/blog/china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne/)
+> Also read: China cuts petrol and diesel prices by 645 and 625 yuan a
 
 ## For you
 
