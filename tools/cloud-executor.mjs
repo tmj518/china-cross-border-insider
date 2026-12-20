@@ -563,6 +563,11 @@ Also required:
   divide or back out the prior value and present it as a comparison point. Say the source gives the change only.
 - NEVER CALL A PRICE A FLOOR: one period of movement does not establish a bottom. Report the period's value and say
   the source publishes no forward view.
+- FIGURE VALUE FORMAT: every figure's value must be a number with a unit - digits, a percentage, a date
+  or a currency amount (e.g. "99,512.5", "10%", "2027-01-01"). Never put a sentence, a document title or an
+  attachment name in a value field. If the only wording you have is a phrase, quote it in the body instead.
+- CALCULATION BLOCK: the "How we calculated this" section carries the arithmetic in a fenced code block (```text),
+  with the numbers and the operations on separate lines. A section without the fenced block fails the gate.
 - A total you derive rather than read is an assumption. State the assumption in the same sentence, give the bound
   (what the figure is if the assumption fails), and never present the sum as the price.
   - 1,200 to 1,800 words of body prose if the article carries a cost table
