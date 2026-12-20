@@ -168,7 +168,7 @@ For the same question approached from another angle, see [china consumption tax 
 
 For the same question approached from another angle, see [hainan ftp 30 percent value added duty free](/blog/hainan-ftp-30-percent-value-added-duty-free-2026/).
 
-For the same question approached from another angle, see [hainan ftp 30 percent value added duty free mainland](/blog/hainan-ftp-30-percent-value-added-duty-free-mainland-2026/).
+For the same question approached from another angle, see hainan ftp 30 percent value added duty free mainland.
 
 ## The point
 
