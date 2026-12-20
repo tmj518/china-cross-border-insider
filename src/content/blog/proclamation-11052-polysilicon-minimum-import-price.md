@@ -139,7 +139,7 @@ Three things follow, and the third is the one nobody is pricing.
 
 > Also read: [EU FDI screening: 667 notifications in 2025, 12% sent to in-depth review, new FISR applies from 17 January 2028](/blog/eu-fdi-screening-notification-threshold-2026/)
 
-> Also read: [China's beef safeguard trigger adds 55% to Brazilian beef from 1 October 2026](/blog/china-brazil-beef-safeguard-55-percent-tariff-october-2026/)
+> Also read: China's beef safeguard trigger adds 55% to Brazilian beef from 1 October 2026
 
 > Also read: [EU safeguard tariff-rate quotas hit grain-oriented electrical steel from 18 September 2026](/blog/eu-goes-safeguard-tariff-rate-quota-2026/)
 
@@ -168,7 +168,7 @@ Three things follow, and the third is the one nobody is pricing.
 
 > Also read: [EU imposes definitive anti-dumping duties on PET Spunbond](/blog/eu-pet-spunbond-definitive-anti-dumping-duties-2026/)
 
-> Also read: [Brazil beef imports to China now face an extra 55% tariff](/blog/china-brazil-beef-55-percent-tariff-trigger-october-2026/)
+> Also read: Brazil beef imports to China now face an extra 55% tariff
 
 > Also read: [China's 91-day discount treasury bill: 600 billion yuan](/blog/china-91-day-discount-treasury-600-billion-yuan-november-2026/)
 
@@ -225,7 +225,7 @@ Substitute your own invoice price. A lower invoice raises the effective rate rat
 
 For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
 
-For the same question approached from another angle, see [pingtan ftz import tax exemption](/blog/pingtan-ftz-import-tax-exemption-2027/).
+For the same question approached from another angle, see pingtan ftz import tax exemption.
 
 ## The point
 
