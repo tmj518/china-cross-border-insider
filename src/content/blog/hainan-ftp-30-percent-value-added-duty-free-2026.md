@@ -93,7 +93,7 @@ The cost consequence is priced, not directional. The report gives one concrete s
 
 The 38.64 billion yuan total value of goods benefiting from zero-tariff policies shows the broader free trade port mechanism is moving substantial volume. The 1.03 billion yuan of processed goods entering duty-free is a smaller slice, but it is the slice that matters for an importer considering the processing route.
 
-For the broader context on China's free trade port regimes, see [Pingtan's duty-free import regime from 2027: who qualifies](/blog/pingtan-free-trade-port-duty-free-import-2027/) and [Pingtan free trade port: duty-free and bonded import rules](/blog/pingtan-ftz-import-tax-exemption-2027/). For how China is shifting consumption taxes, see [China moves car, jewelry, yacht consumption tax to retail](/blog/china-consumption-tax-retail-import-2027/).
+For the broader context on China's free trade port regimes, see [Pingtan's duty-free import regime from 2027: who qualifies](/blog/pingtan-free-trade-port-duty-free-import-2027/) and Pingtan free trade port: duty-free and bonded import rules. For how China is shifting consumption taxes, see [China moves car, jewelry, yacht consumption tax to retail](/blog/china-consumption-tax-retail-import-2027/).
 
 ## How confident
 
