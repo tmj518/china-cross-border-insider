@@ -104,7 +104,7 @@ Importers should therefore put the 15-day figure in the base closing timetable o
 
 **What would change my mind.** A corrected Commission release, a later annual report, FISR implementing measures with fixed review periods, or Member State-level duration data would change the planning model. A different 2025 closure or escalation share would change the arithmetic. Published data showing a reliable end date for in-depth assessments would also support a firmer monetary estimate than the formula used here.
 
-> Also read: [EU imposes provisional safeguard measures on grain-oriented electrical steel](/blog/eu-goes-provisional-safeguard-tariff-rate-quotas-price-thresholds-2026/)
+> Also read: EU imposes provisional safeguard measures on grain-oriented electrical steel
 
 > Also read: [EU trade defence stayed high in 2025, and three cases carried retroactive duties](/blog/eu-trade-defence-2025-retroactive-duty-risk/)
 
@@ -153,7 +153,7 @@ Importers should therefore put the 15-day figure in the base closing timetable o
 
 > Also read: [Pingtan's duty-free import regime from 2027: who qualifies](/blog/pingtan-free-trade-port-duty-free-import-2027/)
 
-> Also read: [Pingtan free trade port: duty-free and bonded import rules](/blog/pingtan-ftz-import-tax-exemption-2027/)
+> Also read: Pingtan free trade port: duty-free and bonded import rules
 
 > Also read: Hainan's 30% value-added rule: how imported goods processed
 
