@@ -155,7 +155,7 @@ Importers should therefore put the 15-day figure in the base closing timetable o
 
 > Also read: [Pingtan free trade port: duty-free and bonded import rules](/blog/pingtan-ftz-import-tax-exemption-2027/)
 
-> Also read: [Hainan's 30% value-added rule: how imported goods processed](/blog/hainan-ftp-30-percent-value-added-duty-free-mainland-2026/)
+> Also read: Hainan's 30% value-added rule: how imported goods processed
 
 ## For you
 
