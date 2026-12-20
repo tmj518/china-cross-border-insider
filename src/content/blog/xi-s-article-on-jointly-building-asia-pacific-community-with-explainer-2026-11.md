@@ -44,7 +44,7 @@ The cost of a container does not move because a diplomatic article was published
 
 The assumption is expensive in both directions. An importer who raises a landed-cost estimate on the strength of a diplomatic article overprices a shipment and loses the order. An importer who lowers one on the same strength underprices it and absorbs the difference.
 
-The discipline is to separate the class of document from the class of number. Rate changes reach an importer through a narrow set of channels: a customs tariff schedule, a ministry of finance or commerce notice, a chamber of commerce circular, a port authority fee schedule. An authored article is not one of those channels. When a genuine rate change does land, it lands in one of them, and it can be priced per unit — as with the fuel price adjustment covered in [China's 12 November fuel price cut, priced per tonne](/blog/china-fuel-price-cut-november-12-2026-per-tonne/), where the document itself carried the amount and the effective date.
+The discipline is to separate the class of document from the class of number. Rate changes reach an importer through a narrow set of channels: a customs tariff schedule, a ministry of finance or commerce notice, a chamber of commerce circular, a port authority fee schedule. An authored article is not one of those channels. When a genuine rate change does land, it lands in one of them, and it can be priced per unit — as with the fuel price adjustment covered in China's 12 November fuel price cut, priced per tonne, where the document itself carried the amount and the effective date.
 
 ## How confident
 
