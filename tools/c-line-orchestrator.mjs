@@ -214,6 +214,18 @@ candidates = candidates.filter((t) => {
    * that phrase a month later, so the page cannot earn an impression no matter how well it is written. The
    * detector lives in site-rules so the queue builders and this last gate agree on what a news item is.
    */
+  /*
+   * A FRAGMENT IS NOT A TOPIC.
+   *
+   * 2026-12-19: the fallback published a guide called "fisr" - a four-letter search-query fragment that had shown
+   * one impression in Search Console - and a second candidate was "correct?". Nobody searches a fragment expecting
+   * a procedure; a page written for it is a page with no reader. A topic needs at least two words.
+   */
+  const words = String(t.title ?? t.query ?? t.slug ?? "").trim().split(/\s+/).filter(Boolean);
+  if (words.length < 2 || String(t.slug ?? "").length < 8) {
+    console.log("  refused topic (query fragment, not a question): " + t.slug);
+    return false;
+  }
   if (isNewsTopic(t.slug, t.title, t.keyword)) {
     console.log("  refused topic (news wire, not a procedure): " + t.slug);
     return false;
@@ -936,5 +948,6 @@ if (!succeeded) {
 
 article = succeeded.slug;
 verdict = succeeded.dry ? "DRY-RUN" : "PUBLISHED";
+reasons.push(`published /guide/${succeeded.slug}/ from the queue${succeeded.title ? " (" + succeeded.title + ")" : ""}`);
 step("published", true, `/guide/${succeeded.slug}/`);
 finish(0);
