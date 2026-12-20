@@ -94,7 +94,9 @@
       "why": "",
       "directionMix": {
         "within-china": 20
-      }
+      },
+      "produced": "taken",
+      "producedAt": "2026-12-20"
     },
     {
       "moment": "arrive",

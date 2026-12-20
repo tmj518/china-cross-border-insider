@@ -153,6 +153,8 @@ Both markets did the same thing in 2026 — they ended duty-free treatment for s
 
 The practical version of the question does have an answer, and it is per seller: take your average parcel and price it both ways. The second EU charge starts on 1 November 2026 and the first US change has already survived a court challenge, so neither is speculative any more. The only number that is still yours to choose is how your catalogue is packed.
 
+For the same question approached from another angle, see [hainan ftp 30 percent value added duty free](/blog/hainan-ftp-30-percent-value-added-duty-free-2026/).
+
 ## FAQ
 
 ### Which is more expensive for a Chinese seller shipping low-value parcels, the US or the EU?
