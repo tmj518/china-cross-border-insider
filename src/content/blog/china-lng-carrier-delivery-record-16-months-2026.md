@@ -112,7 +112,7 @@ For an importer planning LNG purchases, the practical takeaway is about lead tim
 
 The 17 new orders secured in 2026 show that charterers are committing to new tonnage. The report does not state who placed those orders, what charter terms they carry, or when those vessels will be delivered. The orders do confirm that the shipyard's capacity is being used.
 
-For context on how China's logistics infrastructure affects import costs, see [China's Beidou network now runs 42 million industrial](/blog/beidou-terminal-devices-china-2026-importer-tracking/) and [China cuts petrol and diesel prices by 645 and 625 yuan a tonne](/blog/china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne/). For trade flows that drive shipping demand, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
+For context on how China's logistics infrastructure affects import costs, see [China's Beidou network now runs 42 million industrial](/blog/beidou-terminal-devices-china-2026-importer-tracking/) and China cuts petrol and diesel prices by 645 and 625 yuan a tonne. For trade flows that drive shipping demand, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
 
 ## How confident
 
