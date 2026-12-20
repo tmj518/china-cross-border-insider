@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T07:20:32.369Z",
+  "at": "2026-12-20T07:20:31.158Z",
   "streaks": {
     "c": {
       "verdict": "PUBLISHED",
@@ -14,14 +14,14 @@
     "script": {
       "verdict": "PUBLISHED-DEGRADED",
       "count": 1,
-      "at": "2026-12-19T01:21:08.036Z"
+      "at": "2026-12-19T23:21:14.240Z"
     }
   },
   "lastRun": {
-    "at": "2026-12-19T01:21:08.036Z",
+    "at": "2026-12-19T23:21:14.240Z",
     "route": "script",
     "verdict": "PUBLISHED-DEGRADED",
-    "article": "hainan-ftp-30-percent-value-added-duty-free-2026"
+    "article": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026"
   },
   "metrics": {
     "files": 1,
