@@ -168,4 +168,4 @@ For the paperwork and the cost in one place, see "investment screening".
 
 For the paperwork and the cost in one place, see Fdi screening.
 
-For the paperwork and the cost in one place, see [Fisr](/guide/fisr/).
+For the paperwork and the cost in one place, see Fisr.
