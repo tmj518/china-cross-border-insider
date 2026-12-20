@@ -123,7 +123,7 @@ Run a second case. An importer bringing in high-tech components sits in the fast
 - **Importers building a landed-cost model:** keep the 13.1 percent ratio out of the per-unit calculation entirely — it is a national aggregate over GDP — and use it only as a directional assumption about whether inland costs rise more slowly than your goods value.
 - **Importers comparing Chinese inland cost against an alternative origin:** the plan gives you a stated official direction of travel for China's logistics cost burden and nothing comparable for the alternative, so any comparison needs the other origin's own cost data before the 13.1 percent figure is used.
 
-For how China's freight fuel costs move, see [China cuts petrol and diesel prices by 645 and 625 yuan a tonne](/blog/china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne/). For tracking on Chinese freight, see [China's Beidou network now runs 42 million industrial](/blog/beidou-terminal-devices-china-2026-importer-tracking/). For the import volume behind these logistics figures, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
+For how China's freight fuel costs move, see China cuts petrol and diesel prices by 645 and 625 yuan a tonne. For tracking on Chinese freight, see [China's Beidou network now runs 42 million industrial](/blog/beidou-terminal-devices-china-2026-importer-tracking/). For the import volume behind these logistics figures, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
 
 ## The data point
 
