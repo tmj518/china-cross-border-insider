@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "note": "The C line's subject queue. `facts` is optional: when it is empty the orchestrator fetches `sources`, follows same-site links matching `fetchKeywords`, and keeps only figures that come back with a verbatim quote found in the fetched text. `marketPrice: true` requires at least three independent hosts and relabels the source as an estimate. | 2026-11-27: removed 35 news-wire topics; a wire story is not a guide.",
+  "note": "The C line's subject queue. `facts` is optional: when it is empty the orchestrator fetches `sources`, follows same-site links matching `fetchKeywords`, and keeps only figures that come back with a verbatim quote found in the fetched text. `marketPrice: true` requires at least three independent hosts and relabels the source as an estimate. | 2026-11-27: removed 35 news-wire topics; a wire story is not a guide. | 2026-12-20: removed query fragments (fisr, correct?).",
   "topics": [
     {
       "slug": "144-hour-visa-free-transit",
@@ -2999,41 +2999,6 @@
       "doneAt": "2026-11-13"
     },
     {
-      "slug": "correct",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Correct?",
-      "query": "correct?",
-      "status": "queued",
-      "evidence": "demand matrix: \"correct?\" (gsc)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "correct?"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 0.42,
-      "priorityWhy": {
-        "basis": "measured",
-        "base": 0.69,
-        "demandImpressions": 1,
-        "demandBreadth": 0,
-        "demandQuery": "correct?",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
       "slug": "fdi-screening",
       "topic": "residence",
       "audience": [
@@ -3464,42 +3429,6 @@
         "pagePosition": null
       },
       "doneAt": "2026-11-21"
-    },
-    {
-      "slug": "fisr",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Fisr",
-      "query": "fisr",
-      "status": "done",
-      "evidence": "demand matrix: \"fisr\" (gsc)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "fisr"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 0.66,
-      "priorityWhy": {
-        "basis": "measured",
-        "base": 1.1,
-        "demandImpressions": 2,
-        "demandBreadth": 0,
-        "demandQuery": "fisr",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-12-19"
     },
     {
       "slug": "china-africa-health-ties-bolster-local-capabilities",
@@ -4853,5 +4782,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T07:20:31.583Z"
+  "updatedAt": "2026-12-20T01:08:59.344Z"
 }
