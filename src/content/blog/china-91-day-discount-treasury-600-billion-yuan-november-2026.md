@@ -103,7 +103,7 @@ Take a foreign holder of yuan who wants a short dated sovereign exposure. The bi
 
 The 600 billion yuan face value is the size of the competitive tender. It tells a reader the issue is large enough that secondary market liquidity is likely, but the notice does not state the secondary market turnover, the bid-ask spread, or the settlement cycle for trades after listing. Those are the numbers a trader needs and the notice does not carry them.
 
-For readers tracking how Chinese policy documents translate into cost, the same discipline applies to trade measures: see [Section 301 exclusions extended to January 9, 2027](/blog/section-301-exclusions-extended-january-2027/) for a dated deadline that changes importer cost, and [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/) for the flow the yuan cash sits against. For the cost of moving goods once the cash is released, see [China cuts petrol and diesel prices by 645 and 625 yuan a tonne](/blog/china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne/).
+For readers tracking how Chinese policy documents translate into cost, the same discipline applies to trade measures: see [Section 301 exclusions extended to January 9, 2027](/blog/section-301-exclusions-extended-january-2027/) for a dated deadline that changes importer cost, and [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/) for the flow the yuan cash sits against. For the cost of moving goods once the cash is released, see China cuts petrol and diesel prices by 645 and 625 yuan a tonne.
 
 ## How confident
 
