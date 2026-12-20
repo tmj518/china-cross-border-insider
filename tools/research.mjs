@@ -1044,7 +1044,15 @@ const directive = {
   category: proposal.category,
   audience: proposal.audience,
   angle: proposal.angle,
-  figures: proposal.figures,
+  /*
+   * FIGURE VALUES MUST MEASURE.
+   *
+   * 2026-12-18: the researcher handed the writer figures whose "value" was a Chinese sentence ("免征进口关税、
+   * 进口环节增值税和消费税") and an attachment title. The writer copied them faithfully, the new gate rejected three
+   * attempts in a row, and the day produced nothing. A figure without a number is not a figure, so it is dropped
+   * here, at the point it is produced, rather than rejected three attempts later.
+   */
+  figures: (proposal.figures ?? []).filter((f) => /\d/.test(String(f?.value ?? ""))),
   /* An explainer says so, because the orchestrator accepts a no-figure directive only when it declares it. */
   explainer: Boolean(proposal.explainer),
   title: proposal.title ?? proposal.title_idea,
