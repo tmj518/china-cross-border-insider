@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T23:21:14.240Z",
+  "at": "2026-12-20T23:21:08.407Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,7 +13,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "93 previous run(s), last 2026-12-19T01:21:08.036Z (PUBLISHED-DEGRADED)"
+      "detail": "94 previous run(s), last 2026-12-19T23:21:14.240Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
@@ -28,66 +28,48 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed hainan-ftp-30-percent-value-added-duty-free-mainland-2026, 6 verified figure(s)"
+      "detail": "proposed china-humanoid-robot-standards-2028-identification-code, 5 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
-    },
-    {
-      "name": "inbound precheck",
-      "ok": true,
-      "detail": "every internal link resolves"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
-      "ok": true,
-      "detail": "draft at /data/drafts/hainan-ftp-30-percent-value-added-duty-free-mainland-2026.md"
+      "ok": false,
+      "detail": "exit 1: SyntaxError: Unexpected identifier 'text'"
     },
     {
-      "name": "reviewer",
-      "ok": true,
-      "detail": "APPROVED: L5 12 issue(s), 12 with a citation"
+      "name": "writer (revision 1)",
+      "ok": false,
+      "detail": "exit 1: SyntaxError: Unexpected identifier 'text'"
     },
     {
-      "name": "reviewer",
-      "ok": true,
-      "detail": "12 objection(s), advisory only - publishing"
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "staged at src/content/blog/hainan-ftp-30-percent-value-added-duty-free-mainland-2026.md"
-    },
-    {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "writer (revision 2)",
+      "ok": false,
+      "detail": "exit 1: SyntaxError: Unexpected identifier 'text'"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict PUBLISHED-DEGRADED"
+      "detail": "verdict WRITE-FAILED"
     }
   ],
-  "verdict": "PUBLISHED-DEGRADED",
+  "verdict": "WRITE-FAILED",
   "reasons": [
-    "reviewer: 12 objection(s), advisory - published anyway"
+    "attempt 1: no draft produced",
+    "attempt 2: no draft produced",
+    "the writer did not produce china-humanoid-robot-standards-2028-identification-code.md on attempt 3"
   ],
-  "article": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
+  "article": null,
   "commit": null,
   "usage": {
-    "calls": 12,
+    "calls": 11,
     "failed": 2,
-    "usd": 0.0491,
-    "promptTokens": 266942,
-    "completionTokens": 22274
+    "usd": 0.0639,
+    "promptTokens": 194808,
+    "completionTokens": 10271
   },
   "route": "script",
   "categoryActivity": {
@@ -99,54 +81,46 @@
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ledger: 36 published subject(s) to avoid repeating",
-    "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 1287 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 4398 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1319 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 4537 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1178 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4074 characters but no document structure, trying the next one",
-    "  spent   : ~0.0137  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
+    "  stream      : SSE, 1024 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3480 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1051 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3472 characters but no document structure, trying the next one",
+    "  spent   : ~0.0421  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : hainan-ftp-zero-tariff-imports-38-64-billion-yuan",
-    "  keyword : Hainan Free Trade Port zero tariff imports 2026",
-    "  duplicate check: score 8 against china-zero-tariff-20-african-countries-2026",
-    "      shared keyword stems: zero",
+    "  slug    : china-nev-export-vat-rebate-13-to-9-april-2027",
+    "  keyword : China NEV export VAT rebate cut 2027 13% to 9%",
+    "  duplicate check: score 14 against china-export-tax-rebate-removal-battery-solar",
+    "      shared keyword stems: rebate",
     "  REJECTED as a duplicate - trying another subject rather than ending the day.",
-    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
-    "  stream      : SSE, 1342 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 4821 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1065 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3858 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1069 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3928 characters but no document structure, trying the next one",
-    "  spent   : ~0.0274  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
+    "  proposing a subject from 8 archived document(s) (attempt 3 of 6)...",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1421 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 5748 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1078 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4381 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1366 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 5617 characters but no document structure, trying the next one",
+    "  spent   : ~0.0639  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
-    "  keyword : Hainan FTP 30% value added duty free mainland",
+    "  slug    : china-humanoid-robot-standards-2028-identification-code",
+    "  keyword : China humanoid robot standards 2028 identification code",
     "  duplicate check: score 0",
-    "  slug    : hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
-    "  keyword : Hainan FTP 30% value added duty free mainland",
+    "  slug    : china-humanoid-robot-standards-2028-identification-code",
+    "  keyword : China humanoid robot standards 2028 identification code",
     "  category: trade-policy",
-    "  figures : 6",
+    "  figures : 8",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0274",
+    "  spend this run: ~$0.0639",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
-  "reviewAdvisory": [
-    "The 6 percent is 61.36 million yuan divided by 1.03 billion yuan of domestic sales, so it is a share of domestic sales value, not of the value of goods entering the mainland, a baseline the figures do not contain.",
-    "The draft asserts the 1.03 billion yuan is the share of the 38.64 billion yuan that cleared the 30 percent threshold, which the figures do not establish and the same paragraph says the article does not state.",
-    "The 1.4 million yuan applies an assumed 10 percent rate to the 14 million yuan finished value, a baseline the supplied figures do not contain, and the draft itself concedes no duty rate is stated.",
-    "The 10 million and 14 million yuan inputs are invented baselines not present in the figures, so the 40 percent and the 1.4 million yuan saving are not derivable from the supplied evidence.",
-    "The calculation block presents a 10 percent duty rate as an assumption and then derives a 1.4 million yuan saving from it, which is arithmetic on a baseline the figures do not contain.",
-    "This states a saving formula that requires a duty rate the supplied figures do not contain, so the reader is given a calculation the evidence cannot support."
-  ],
-  "seconds": 364
+  "seconds": 98
 }

@@ -116,6 +116,8 @@ Four things follow, and the first is the one that decides eligibility.
 
 For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
 
+For the same question approached from another angle, see [hainan ftp 30 percent value added duty free](/blog/hainan-ftp-30-percent-value-added-duty-free-2026/).
+
 ## Related reading
 
 The commercial backdrop for a 2027 visit is in [China's first ten months of foreign trade](/blog/china-foreign-trade-first-ten-months-2026-import-growth/), and the same question of which rule applies to a shipment is worked through in [the low-value shipment entry rule](/blog/us-low-value-shipment-entry-rule-2026/).

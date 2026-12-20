@@ -210,6 +210,8 @@ For the same question approached from another angle, see [steel circumvention vi
 
 For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
 
+For the same question approached from another angle, see [hainan ftp 30 percent value added duty free](/blog/hainan-ftp-30-percent-value-added-duty-free-2026/).
+
 ## The point
 
 This is a duty where the amount is published clearly and the unit is what gets copied wrong, and the difference between the two versions is a factor of a thousand. That is a specific risk of publishing in English about measures that originate in another language: the number travels and the unit does not.

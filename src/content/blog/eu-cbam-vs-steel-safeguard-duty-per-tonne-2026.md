@@ -179,6 +179,8 @@ For the same question approached from another angle, see [steel circumvention vi
 
 For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
 
+For the same question approached from another angle, see [hainan ftp 30 percent value added duty free](/blog/hainan-ftp-30-percent-value-added-duty-free-2026/).
+
 ## FAQ
 
 ### Which charge is larger on Chinese steel entering the EU, CBAM or the safeguard duty?
