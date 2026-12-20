@@ -14,3 +14,13 @@
 # placed before any catch-all. The splat carries the path and query through, so a deep link keeps its
 # destination rather than landing on the homepage - the failure mode of a redirect written without one.
 https://landedmath.com/* https://www.landedmath.com/:splat 301
+
+# 2026-12-20 duplicate consolidation: near-identical pages point to the one kept
+/blog/china-fuel-price-cut-november-12-2026-per-tonne/ /blog/china-fuel-price-cut-november-12-2026-diesel-per-tonne/ 301
+/blog/china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne/ /blog/china-fuel-price-cut-november-12-2026-diesel-per-tonne/ 301
+/blog/china-brazil-beef-55-percent-tariff-trigger-october-2026/ /blog/brazil-beef-import-additional-55-percent-tariff-october-2026/ 301
+/blog/china-brazil-beef-safeguard-55-percent-tariff-october-2026/ /blog/china-brazil-beef-safeguard-55-percent-trigger-2026/ 301
+/blog/eu-goes-provisional-safeguard-tariff-rate-quotas-price-thresholds-2026/ /blog/eu-goes-provisional-safeguard-tariff-rate-quotas-2026/ 301
+/blog/pingtan-ftz-import-tax-exemption-2027/ /blog/pingtan-free-trade-port-duty-free-import-2027/ 301
+/guide/china-student-visa-x-application-procedure-2026-12/ /guide/china-student-visa-application-procedure/ 301
+/guide/china-business-visa-fee-procedure-india-nigeria/ /guide/china-business-visa-fee-procedure/ 301
