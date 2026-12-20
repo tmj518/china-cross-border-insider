@@ -160,7 +160,7 @@ For the same question approached from another angle, see [china 7 year treasury 
 
 For the same question approached from another angle, see [pingtan free trade port duty free import](/blog/pingtan-free-trade-port-duty-free-import-2027/).
 
-For the same question approached from another angle, see [pingtan ftz import tax exemption](/blog/pingtan-ftz-import-tax-exemption-2027/).
+For the same question approached from another angle, see pingtan ftz import tax exemption.
 
 For the same question approached from another angle, see china consumption tax import retail.
 
