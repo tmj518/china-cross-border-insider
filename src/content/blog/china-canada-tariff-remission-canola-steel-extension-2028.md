@@ -137,7 +137,7 @@ The fourth use is the beef figure. The 500 million Canadian dollars projected fo
 
 > Also read: [Pingtan's duty-free import regime from 2027: who qualifies](/blog/pingtan-free-trade-port-duty-free-import-2027/)
 
-> Also read: [Pingtan free trade port: duty-free and bonded import rules](/blog/pingtan-ftz-import-tax-exemption-2027/)
+> Also read: Pingtan free trade port: duty-free and bonded import rules
 
 > Also read: Hainan's 30% value-added rule: how imported goods processed
 
