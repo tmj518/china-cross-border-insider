@@ -150,6 +150,8 @@ For the same question approached from another angle, see [china logistics cost g
 
 For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
 
+For the same question approached from another angle, see [hainan ftp 30 percent value added duty free](/blog/hainan-ftp-30-percent-value-added-duty-free-2026/).
+
 ## The point
 
 Thailand's 35% excise tax on imported BEVs and REEVs, effective 1 January 2027, is a material cost increase that importers must price into every forward contract and shipment plan. The arithmetic is simple — 35% of the CIF value — but the impact is large: USD 10,500 on a USD 30,000 vehicle. Importers who act before the deadline can lock in the current rate; those who do not will absorb the increase or pass it to the buyer. The decision is confirmed, the date is fixed, and the cost is calculable. The only unknown is the current rate, which the directive does not specify, so importers should verify their current excise liability with Thai authorities before making pricing decisions.

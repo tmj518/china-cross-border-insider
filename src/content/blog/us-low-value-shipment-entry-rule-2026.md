@@ -213,6 +213,8 @@ The duty line is value multiplied by the tariff rate plus whatever Section 232 o
 
 For the same question approached from another angle, see [china asean fta 3 0 upgrade protocol entry into force december](/blog/china-asean-fta-3-0-upgrade-protocol-entry-into-force-december-2026/).
 
+For the same question approached from another angle, see [hainan ftp 30 percent value added duty free](/blog/hainan-ftp-30-percent-value-added-duty-free-2026/).
+
 ## The point
 
 This rule makes one thing cheaper and several things harder, and the cheaper part is buried in a conforming amendment. The formal-entry fee floor is 12.5 times the informal fee, so route eligibility beats any rate on a small shipment — and the deletion of the $250 ceiling is the first change in this sequence to favour the importer.
