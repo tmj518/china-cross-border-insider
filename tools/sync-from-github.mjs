@@ -26,6 +26,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const REPO = "tmj518/china-cross-border-insider";
 const CHECK = process.argv.includes("--check");
 const MIRROR = ["tools", "src", "docs", "data", ".github"];
+const FORCE = process.argv.includes("--force");
 const FILES = ["package.json", "astro.config.mjs", "tsconfig.json", ".gitignore", "README.md", "wrangler.toml"];
 
 function token() {
@@ -95,6 +96,7 @@ try {
   const src = join(work, top);
 
   let copied = 0;
+  const localOnly = [];
   const failed = [];
   /* Copy file by file: cpSync throws on one locked file and leaves the rest undone. */
   const SKIP = ["docs/collab"];   /* the live channel is not a mirror */
@@ -108,6 +110,20 @@ try {
       const st = statSync(a);
       if (st.isDirectory()) walkCopy(a, b);
       else {
+        /*
+         * KEEP LOCAL TOOL EDITS.
+         *
+         * Twice on 2026-12-18 and 12-20 an edit to tools/ was written locally, then this mirror overwrote it with
+         * the remote copy before it was pushed - twice a fix was reported as done while the cloud never had it.
+         * A tools/ or .github/ file that differs locally is a change waiting to be pushed, so the mirror leaves it
+         * alone and says so. --force makes the mirror win.
+         */
+        const rel = b.replace(ROOT + "\\", "").replace(/\\/g, "/");
+        if (/^(tools|\.github)\//.test(rel) && !FORCE && existsSync(b)) {
+          try {
+            if (readFileSync(b, "utf8") !== readFileSync(a, "utf8")) { localOnly.push(rel); continue; }
+          } catch {}
+        }
         try { copyFileSync(a, b); copied++; } catch (e) { failed.push(b.replace(ROOT, "") + " (" + (e.code ?? e.message) + ")"); }
       }
     }
@@ -145,6 +161,7 @@ try {
   writeFileSync(markerPath, JSON.stringify({ sha: remoteSha, at: new Date().toISOString() }, null, 2), "utf8");
   console.log("SYNC\n" + "=".repeat(70));
   console.log(`  mirrored ${copied} file(s) from ${remoteSha.slice(0, 7)}`);
+  if (localOnly.length) console.log(`  kept ${localOnly.length} local tool edit(s) not on the remote - push them first: ` + localOnly.slice(0, 5).join(", "));
   if (failed.length) console.log(`  skipped ${failed.length}: ` + failed.slice(0, 3).join(", "));
   console.log(`  marker   .sync-state.json`);
 } catch (e) {
