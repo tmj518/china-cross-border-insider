@@ -155,7 +155,7 @@ For the same question approached from another angle, see [china 91 day discount 
 
 For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
 
-For the same question approached from another angle, see [china 91 day discount treasury december  yield](/blog/china-91-day-discount-treasury-december-2026-yield/).
+For the same question approached from another angle, see china 91 day discount treasury december  yield.
 
 For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
 
