@@ -842,6 +842,37 @@ for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
   wroteIt = existsSync(draftPath);
 
   /*
+   * A NEAR-IDENTICAL TITLE IS A DUPLICATE, WHATEVER THE LEDGER SAYS.
+   *
+   * 2026-12-20..21: eleven clusters of near-identical pages accumulated because research's duplicate check compares
+   * figures and hosts, not titles - so the same event was written again with different figures. This checks the
+   * draft's title against every published title before the reviewer sees it.
+   */
+  if (wroteIt) {
+    try {
+      const STOP = ["china", "chinese", "2026", "2027", "2028", "the", "and", "from", "with", "for", "that", "percent"];
+      const toks = (t) => new Set(t.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 3 && !STOP.includes(w)));
+      const titleOf = (raw) => ((/^title:\s*"?(.*?)"?$/m.exec(/^---[\s\S]*?---/.exec(raw)?.[0] ?? "") ?? [])[1] ?? "");
+      const draftT = toks(titleOf(readFileSync(draftPath, "utf8")));
+      let clash = null;
+      for (const f of readdirSync(join(ROOT, "src", "content", "blog"))) {
+        if (!f.endsWith(".md")) continue;
+        const otherT = toks(titleOf(readFileSync(join(ROOT, "src", "content", "blog", f), "utf8")));
+        if (!draftT.size || !otherT.size) continue;
+        const shared = [...draftT].filter((w) => otherT.has(w)).length;
+        if (shared >= 4 && shared / Math.min(draftT.size, otherT.size) >= 0.6) { clash = f.replace(/\.md$/, ""); break; }
+      }
+      if (clash) {
+        console.log("  duplicate  : title too close to " + clash + " - refusing a near-identical page");
+        run.verdict = "DUPLICATE-SUBJECT";
+        run.reasons.push("the draft's title is a near-duplicate of " + clash + "; a second page on the same event splits the signals");
+        writeRunReport(run);
+        process.exit(2);
+      }
+    } catch {}
+  }
+
+  /*
    * REPAIR THE DRAFT'S LINKS BEFORE THE REVIEWER STAGES IT.
    *
    * fixInternalLinks lived in the publish path, which runs after cloud-qa - and cloud-qa is what stages the
