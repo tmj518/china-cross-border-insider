@@ -276,6 +276,12 @@ jobs:
           PUBLIC_GOOGLE_SITE_VERIFICATION: ${{ vars.PUBLIC_GOOGLE_SITE_VERIFICATION }}
         run: pnpm exec astro build
 
+      - name: Score scarce topics from demand and gaps
+        # Demand comes from the autocomplete harvest, gaps from Search Console. The score favours long-tail questions
+        # whose answer needs arithmetic on a document, which is the only kind of topic a small site can win.
+        continue-on-error: true
+        run: node tools/scarcity-topics.mjs --top=10 || echo "scarcity scoring skipped"
+
       - name: Use the curated directive if one exists for today
         # The operator asked for the articles to be good enough that Google indexes them. The research step picks a
         # subject from a ledger; this lets a subject chosen from a primary document win, when one is committed at
@@ -546,12 +552,6 @@ jobs:
         if: always()
         continue-on-error: true
         run: node tools/link-new-article.mjs --days=2 || echo "inbound linking skipped"
-
-      - name: Score scarce topics from demand and gaps
-        # Demand comes from the autocomplete harvest, gaps from Search Console. The score favours long-tail questions
-        # whose answer needs arithmetic on a document, which is the only kind of topic a small site can win.
-        continue-on-error: true
-        run: node tools/scarcity-topics.mjs --top=10 || echo "scarcity scoring skipped"
 
       - name: Rebuild the writer brief from the latest index audit
         # The brief is the evidence the writer reads: indexed versus uncrawled pages, by section and by size. It is
