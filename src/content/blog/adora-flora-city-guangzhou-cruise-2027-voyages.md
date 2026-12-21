@@ -162,4 +162,4 @@ Bound: the article does not state the year-by-year trajectory.
 
 The announced 2027 schedule of more than 50 Guangzhou voyages and nearly 20 Hong Kong voyages aboard the Adora Flora City is a scale signal for port services and supply at Nansha. The ship's capacity of 5,232 guests and the port's 770-meter shoreline define the physical envelope. The article states no prices, so the cost consequence is directional: plan for volume, but do not price a contract on it until the port publishes its fees.
 
-For the paperwork and the cost in one place, see [World's largest FTP further fueling China's opening-up drive](/guide/world-s-largest-ftp-further-fueling-china-s-opening-up-drive/).
+For the paperwork and the cost in one place, see World's largest FTP further fueling China's opening-up drive.
