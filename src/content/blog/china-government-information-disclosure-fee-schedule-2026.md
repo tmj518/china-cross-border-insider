@@ -109,7 +109,7 @@ For a foreign buyer, the practical question is whether the information is worth 
 
 The directional comparison with other jurisdictions is not available from these figures. The measures state only the Chinese fee structure. An importer comparing costs across countries needs the fee schedules of the other jurisdictions separately.
 
-For related cost arithmetic on Chinese trade policy, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/), [China-ASEAN FTA 3.0 takes effect 1 December](/blog/china-asean-fta-3-0-december-2026-legal-rules-alignment/), and [China's revised human genetic resources rules require NHC approval](/blog/china-human-genetic-resources-export-approval-2026/).
+For related cost arithmetic on Chinese trade policy, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/), China-ASEAN FTA 3.0 takes effect 1 December, and [China's revised human genetic resources rules require NHC approval](/blog/china-human-genetic-resources-export-approval-2026/).
 
 ## How confident
 
