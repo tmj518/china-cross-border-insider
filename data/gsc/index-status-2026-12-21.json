@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-21T01:22:47.409Z",
+  "at": "2026-12-21T23:27:39.346Z",
   "site": "sc-domain:landedmath.com",
   "recentDays": 7,
-  "sampled": 5,
+  "sampled": 6,
   "counts": {
-    "URL is unknown to Google": 1,
-    "Discovered - currently not indexed": 4
+    "URL is unknown to Google": 4,
+    "Discovered - currently not indexed": 2
   },
   "rows": [
     {
@@ -15,8 +15,14 @@
       "lastCrawl": ""
     },
     {
+      "url": "https://www.landedmath.com/blog/china-wind-turbine-blade-recycling-cost-2027/",
+      "state": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "lastCrawl": ""
+    },
+    {
       "url": "https://www.landedmath.com/blog/hainan-ftp-30-percent-value-added-duty-free-2026/",
-      "state": "Discovered - currently not indexed",
+      "state": "URL is unknown to Google",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
@@ -34,7 +40,7 @@
     },
     {
       "url": "https://www.landedmath.com/blog/china-important-production-materials-prices-early-december-2026/",
-      "state": "Discovered - currently not indexed",
+      "state": "URL is unknown to Google",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     }

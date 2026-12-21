@@ -195,69 +195,6 @@
           "retrieved": "2026-10-20"
         },
         {
-          "articleSlug": "eu-fdi-screening-case-timing-fisr-2028",
-          "articleNum": 47,
-          "value": "40%",
-          "unit": "increase in notifications to the EU FDI cooperation mechanism",
-          "period": "between 2024 and 2025",
-          "source": "European Commission Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-20"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-case-timing-fisr-2028",
-          "articleNum": 47,
-          "value": "667",
-          "unit": "investments notified to the Commission by EU Member States",
-          "period": "2025",
-          "source": "European Commission Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-20"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-case-timing-fisr-2028",
-          "articleNum": 47,
-          "value": "477",
-          "unit": "notifications to the Commission by EU Member States",
-          "period": "2024",
-          "source": "European Commission Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-20"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-case-timing-fisr-2028",
-          "articleNum": 47,
-          "value": "88%",
-          "unit": "notified cases closed",
-          "period": "2025",
-          "source": "European Commission Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-20"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-case-timing-fisr-2028",
-          "articleNum": 47,
-          "value": "15",
-          "unit": "days within which 88% of notified cases were closed",
-          "period": "2025",
-          "source": "European Commission Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-20"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-case-timing-fisr-2028",
-          "articleNum": 47,
-          "value": "12%",
-          "unit": "notified investments requiring an in-depth security risk assessment",
-          "period": "2025",
-          "source": "European Commission Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-20"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-case-timing-fisr-2028",
-          "articleNum": 47,
-          "value": "less than 2%",
-          "unit": "cases in which the Commission issued opinions",
-          "period": "2025, consistent with 2024 and 2023",
-          "source": "European Commission Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-20"
-        },
-        {
           "articleSlug": "eu-fdi-screening-rules-2028-in-depth-review-risk",
           "articleNum": 0,
           "value": "40",
@@ -426,14 +363,12 @@
         40,
         43,
         46,
-        47,
         69
       ],
       "articleSlugs": [
         "eu-fdi-screening-2025-notification-rates-importer-compliance-2026",
         "eu-fdi-screening-2026-timeline-notification-rates-importer",
         "eu-fdi-screening-2028-regime-timing-risk",
-        "eu-fdi-screening-case-timing-fisr-2028",
         "eu-fdi-screening-rules-2028-in-depth-review-risk",
         "eu-pea-protein-anti-dumping-definitive-duties-2026",
         "eu-provisional-safeguard-grain-oriented-electrical-steel-2026"
@@ -569,129 +504,6 @@
       "articleSlugs": [
         "eu-fdi-screening-notification-threshold-2028",
         "eu-goes-safeguard-tariff-rate-quota-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "european-commission-sixth-annual-fdi-screening-report",
-      "source": "European Commission, sixth annual FDI screening report",
-      "figures": [
-        {
-          "articleSlug": "eu-fdi-screening-notification-surge-2026-2026-10-19",
-          "articleNum": 45,
-          "value": "40%",
-          "unit": "increase in notifications to the EU cooperation mechanism between 2024 and 2025",
-          "period": "2024 to 2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-surge-2026-2026-10-19",
-          "articleNum": 45,
-          "value": "667",
-          "unit": "investments notified to the Commission in 2025",
-          "period": "2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-surge-2026-2026-10-19",
-          "articleNum": 45,
-          "value": "477",
-          "unit": "investments notified to the Commission in 2024",
-          "period": "2024",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-surge-2026-2026-10-19",
-          "articleNum": 45,
-          "value": "88%",
-          "unit": "share of notified cases closed within 15 days",
-          "period": "2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-surge-2026-2026-10-19",
-          "articleNum": 45,
-          "value": "12%",
-          "unit": "share of notified investments requiring an in-depth security risk assessment",
-          "period": "2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-surge-2026-2026-10-19",
-          "articleNum": 45,
-          "value": "53%",
-          "unit": "share of in-depth assessments in manufacturing",
-          "period": "2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
-          "articleNum": 42,
-          "value": "667",
-          "unit": "investments notified to the Commission in 2025",
-          "period": "2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
-          "articleNum": 42,
-          "value": "477",
-          "unit": "notifications in 2024",
-          "period": "2024",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
-          "articleNum": 42,
-          "value": "40%",
-          "unit": "increase in notifications between 2024 and 2025",
-          "period": "2024-2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
-          "articleNum": 42,
-          "value": "88%",
-          "unit": "share of notified cases closed within 15 days",
-          "period": "2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
-          "articleNum": 42,
-          "value": "12%",
-          "unit": "share of notified investments requiring in-depth security risk assessment",
-          "period": "2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
-          "articleNum": 42,
-          "value": "53%",
-          "unit": "share of in-depth assessments in manufacturing",
-          "period": "2025",
-          "source": "European Commission, sixth annual FDI screening report",
-          "retrieved": "2026-10-19"
-        }
-      ],
-      "articleNums": [
-        42,
-        45
-      ],
-      "articleSlugs": [
-        "eu-fdi-screening-notification-surge-2026-2026-10-19",
-        "eu-fdi-screening-notification-threshold-2026"
       ],
       "modelOutput": false
     },
@@ -2332,6 +2144,73 @@
       "modelOutput": false
     },
     {
+      "id": "european-commission-sixth-annual-fdi-screening-report",
+      "source": "European Commission, sixth annual FDI screening report",
+      "figures": [
+        {
+          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
+          "articleNum": 42,
+          "value": "667",
+          "unit": "investments notified to the Commission in 2025",
+          "period": "2025",
+          "source": "European Commission, sixth annual FDI screening report",
+          "retrieved": "2026-10-19"
+        },
+        {
+          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
+          "articleNum": 42,
+          "value": "477",
+          "unit": "notifications in 2024",
+          "period": "2024",
+          "source": "European Commission, sixth annual FDI screening report",
+          "retrieved": "2026-10-19"
+        },
+        {
+          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
+          "articleNum": 42,
+          "value": "40%",
+          "unit": "increase in notifications between 2024 and 2025",
+          "period": "2024-2025",
+          "source": "European Commission, sixth annual FDI screening report",
+          "retrieved": "2026-10-19"
+        },
+        {
+          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
+          "articleNum": 42,
+          "value": "88%",
+          "unit": "share of notified cases closed within 15 days",
+          "period": "2025",
+          "source": "European Commission, sixth annual FDI screening report",
+          "retrieved": "2026-10-19"
+        },
+        {
+          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
+          "articleNum": 42,
+          "value": "12%",
+          "unit": "share of notified investments requiring in-depth security risk assessment",
+          "period": "2025",
+          "source": "European Commission, sixth annual FDI screening report",
+          "retrieved": "2026-10-19"
+        },
+        {
+          "articleSlug": "eu-fdi-screening-notification-threshold-2026",
+          "articleNum": 42,
+          "value": "53%",
+          "unit": "share of in-depth assessments in manufacturing",
+          "period": "2025",
+          "source": "European Commission, sixth annual FDI screening report",
+          "retrieved": "2026-10-19"
+        }
+      ],
+      "articleNums": [
+        42
+      ],
+      "articleSlugs": [
+        "eu-fdi-screening-notification-threshold-2026"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "general-administration-of-customs-of-the-prc-announcement-no-1",
       "source": "General Administration of Customs of the PRC, Announcement No. 74 of 2026",
       "figures": [
@@ -2531,73 +2410,6 @@
       ],
       "articleSlugs": [
         "china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "ministry-of-finance-of-the-prc-notice-2026-255",
-      "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
-      "figures": [
-        {
-          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
-          "articleNum": 516,
-          "value": "91天",
-          "unit": "tenor of the discount treasury bill",
-          "period": "December 2026 issuance",
-          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
-          "retrieved": "2026-12-03"
-        },
-        {
-          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
-          "articleNum": 516,
-          "value": "600亿元",
-          "unit": "competitive-tender face value total",
-          "period": "December 2026 issuance",
-          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
-          "retrieved": "2026-12-03"
-        },
-        {
-          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
-          "articleNum": 516,
-          "value": "2026年12月3日",
-          "unit": "interest accrual start date",
-          "period": "December 2026 issuance",
-          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
-          "retrieved": "2026-12-03"
-        },
-        {
-          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
-          "articleNum": 516,
-          "value": "2027年3月4日",
-          "unit": "maturity / redemption date at par",
-          "period": "December 2026 issuance",
-          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
-          "retrieved": "2026-12-03"
-        },
-        {
-          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
-          "articleNum": 516,
-          "value": "0.002元",
-          "unit": "bid price increment",
-          "period": "December 2026 issuance",
-          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
-          "retrieved": "2026-12-03"
-        },
-        {
-          "articleSlug": "china-91-day-discount-treasury-december-2026-yield",
-          "articleNum": 516,
-          "value": "2026年12月7日",
-          "unit": "listing / trading start date",
-          "period": "December 2026 issuance",
-          "source": "Ministry of Finance of the PRC, Notice 财办债〔2026〕255号",
-          "retrieved": "2026-12-03"
-        }
-      ],
-      "articleNums": [
-        516
-      ],
-      "articleSlugs": [
-        "china-91-day-discount-treasury-december-2026-yield"
       ],
       "modelOutput": false
     },
@@ -3071,64 +2883,6 @@
       "modelOutput": false
     },
     {
-      "id": "china-daily-report-on-the-eighth-china-asean-legal",
-      "source": "China Daily report on the eighth China-ASEAN Legal Cooperation Forum",
-      "figures": [
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-rules-alignment",
-          "articleNum": 116,
-          "value": "Dec 1",
-          "unit": "effective date of the China-ASEAN Free Trade Area 3.0 Upgrade Protocol",
-          "period": "from December 1, 2026",
-          "source": "China Daily report on the eighth China-ASEAN Legal Cooperation Forum",
-          "retrieved": "2026-11-21"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-rules-alignment",
-          "articleNum": 116,
-          "value": "17 consecutive years",
-          "unit": "duration China has been ASEAN's largest trading partner",
-          "period": "as of November 2026",
-          "source": "China Daily report on the eighth China-ASEAN Legal Cooperation Forum",
-          "retrieved": "2026-11-21"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-rules-alignment",
-          "articleNum": 116,
-          "value": "six consecutive years",
-          "unit": "duration ASEAN has been China's largest trading partner",
-          "period": "as of November 2026",
-          "source": "China Daily report on the eighth China-ASEAN Legal Cooperation Forum",
-          "retrieved": "2026-11-21"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-rules-alignment",
-          "articleNum": 116,
-          "value": "about 200",
-          "unit": "senior officials, experts, lawyers and business representatives attending the forum",
-          "period": "November 2026",
-          "source": "China Daily report on the eighth China-ASEAN Legal Cooperation Forum",
-          "retrieved": "2026-11-21"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-rules-alignment",
-          "articleNum": 116,
-          "value": "13 countries",
-          "unit": "countries represented at the forum",
-          "period": "November 2026",
-          "source": "China Daily report on the eighth China-ASEAN Legal Cooperation Forum",
-          "retrieved": "2026-11-21"
-        }
-      ],
-      "articleNums": [
-        116
-      ],
-      "articleSlugs": [
-        "china-asean-fta-3-0-december-2026-rules-alignment"
-      ],
-      "modelOutput": false
-    },
-    {
       "id": "ciie-organizers-reported-by-xinhua",
       "source": "CIIE organizers, reported by Xinhua",
       "figures": [
@@ -3535,55 +3289,6 @@
       "modelOutput": false
     },
     {
-      "id": "china-daily-report",
-      "source": "China Daily report",
-      "figures": [
-        {
-          "articleSlug": "china-asean-fta-3-0-upgrade-protocol-december-2026",
-          "articleNum": 115,
-          "value": "17 consecutive years",
-          "unit": "China as ASEAN's largest trading partner",
-          "period": "as of 2026",
-          "source": "China Daily report",
-          "retrieved": "2026-11-20"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-upgrade-protocol-december-2026",
-          "articleNum": 115,
-          "value": "six consecutive years",
-          "unit": "ASEAN as China's largest trading partner",
-          "period": "as of 2026",
-          "source": "China Daily report",
-          "retrieved": "2026-11-20"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-upgrade-protocol-december-2026",
-          "articleNum": 115,
-          "value": "about 200",
-          "unit": "senior officials, experts, lawyers and business representatives",
-          "period": "at the eighth China-ASEAN Legal Cooperation Forum, Nov 2026",
-          "source": "China Daily report",
-          "retrieved": "2026-11-20"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-upgrade-protocol-december-2026",
-          "articleNum": 115,
-          "value": "13 countries",
-          "unit": "countries represented at the forum",
-          "period": "at the eighth China-ASEAN Legal Cooperation Forum, Nov 2026",
-          "source": "China Daily report",
-          "retrieved": "2026-11-20"
-        }
-      ],
-      "articleNums": [
-        115
-      ],
-      "articleSlugs": [
-        "china-asean-fta-3-0-upgrade-protocol-december-2026"
-      ],
-      "modelOutput": false
-    },
-    {
       "id": "counted-from-the-annex-to-announcement-no-5-of",
       "source": "Counted from the annex to Announcement No. 5 of 2026",
       "figures": [
@@ -3831,57 +3536,6 @@
       "modelOutput": false
     },
     {
-      "id": "ministry-of-commerce-cited-by-china-daily",
-      "source": "Ministry of Commerce, cited by China Daily",
-      "figures": [
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-legal-rules-alignment",
-          "articleNum": 117,
-          "value": "$744.41 billion",
-          "unit": "bilateral China-ASEAN trade value",
-          "period": "January through July 2026",
-          "source": "Ministry of Commerce, cited by China Daily",
-          "retrieved": "2026-11-22"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-legal-rules-alignment",
-          "articleNum": 117,
-          "value": "24.7 percent",
-          "unit": "year-on-year growth in China-ASEAN bilateral trade",
-          "period": "January through July 2026",
-          "source": "Ministry of Commerce, cited by China Daily",
-          "retrieved": "2026-11-22"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-rules-alignment",
-          "articleNum": 116,
-          "value": "$744.41 billion",
-          "unit": "bilateral China-ASEAN trade value",
-          "period": "January through July 2026",
-          "source": "Ministry of Commerce, cited by China Daily",
-          "retrieved": "2026-11-21"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-rules-alignment",
-          "articleNum": 116,
-          "value": "24.7 percent",
-          "unit": "year-on-year growth in China-ASEAN bilateral trade",
-          "period": "January through July 2026",
-          "source": "Ministry of Commerce, cited by China Daily",
-          "retrieved": "2026-11-21"
-        }
-      ],
-      "articleNums": [
-        116,
-        117
-      ],
-      "articleSlugs": [
-        "china-asean-fta-3-0-december-2026-legal-rules-alignment",
-        "china-asean-fta-3-0-december-2026-rules-alignment"
-      ],
-      "modelOutput": false
-    },
-    {
       "id": "ministry-of-finance-of-the-prc-and-state-taxation",
       "source": "Ministry of Finance of the PRC and State Taxation Administration, export tax rebate adjustment announcement, January 2026",
       "figures": [
@@ -4027,6 +3681,55 @@
       "articleSlugs": [
         "china-container-suitability-check-frozen-food-export-2026",
         "importing-from-china-documents-checklist"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "shanxi-cig-installation-group",
+      "source": "Shanxi CIG Installation Group",
+      "figures": [
+        {
+          "articleSlug": "china-wind-turbine-blade-recycling-cost-2027",
+          "articleNum": 539,
+          "value": "155 million yuan",
+          "unit": "yuan (first-phase investment)",
+          "period": "facility scheduled to open by June 2027",
+          "source": "Shanxi CIG Installation Group",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "articleSlug": "china-wind-turbine-blade-recycling-cost-2027",
+          "articleNum": 539,
+          "value": "10,000 metric tons",
+          "unit": "metric tons of retired blades per year",
+          "period": "from June 2027",
+          "source": "Shanxi CIG Installation Group",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "articleSlug": "china-wind-turbine-blade-recycling-cost-2027",
+          "articleNum": 539,
+          "value": "5,000 tons",
+          "unit": "tons of solar panels per year",
+          "period": "from June 2027",
+          "source": "Shanxi CIG Installation Group",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "articleSlug": "china-wind-turbine-blade-recycling-cost-2027",
+          "articleNum": 539,
+          "value": "20,000 tons",
+          "unit": "tons of recycled products per year",
+          "period": "from June 2027",
+          "source": "Shanxi CIG Installation Group",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "articleNums": [
+        539
+      ],
+      "articleSlugs": [
+        "china-wind-turbine-blade-recycling-cost-2027"
       ],
       "modelOutput": false
     },
@@ -4483,46 +4186,6 @@
       ],
       "articleSlugs": [
         "adora-flora-city-guangzhou-cruise-2027-voyages"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "china-daily-reporting-the-eighth-china-asean-legal-cooperati",
-      "source": "China Daily, reporting the eighth China-ASEAN Legal Cooperation Forum",
-      "figures": [
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-legal-rules-alignment",
-          "articleNum": 117,
-          "value": "Dec 1",
-          "unit": "effective date of the China-ASEAN Free Trade Area 3.0 Upgrade Protocol",
-          "period": "2026",
-          "source": "China Daily, reporting the eighth China-ASEAN Legal Cooperation Forum",
-          "retrieved": "2026-11-22"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-legal-rules-alignment",
-          "articleNum": 117,
-          "value": "about 200",
-          "unit": "senior officials, experts, lawyers and business representatives attending the forum",
-          "period": "November 2026",
-          "source": "China Daily, reporting the eighth China-ASEAN Legal Cooperation Forum",
-          "retrieved": "2026-11-22"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-legal-rules-alignment",
-          "articleNum": 117,
-          "value": "13 countries",
-          "unit": "countries represented at the forum",
-          "period": "November 2026",
-          "source": "China Daily, reporting the eighth China-ASEAN Legal Cooperation Forum",
-          "retrieved": "2026-11-22"
-        }
-      ],
-      "articleNums": [
-        117
-      ],
-      "articleSlugs": [
-        "china-asean-fta-3-0-december-2026-legal-rules-alignment"
       ],
       "modelOutput": false
     },
@@ -5527,37 +5190,6 @@
       "modelOutput": false
     },
     {
-      "id": "china-daily",
-      "source": "China Daily",
-      "figures": [
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-legal-rules-alignment",
-          "articleNum": 117,
-          "value": "17 consecutive years",
-          "unit": "duration China has been ASEAN's largest trading partner",
-          "period": "as of November 2026",
-          "source": "China Daily",
-          "retrieved": "2026-11-22"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-december-2026-legal-rules-alignment",
-          "articleNum": 117,
-          "value": "six consecutive years",
-          "unit": "duration ASEAN has been China's largest trading partner",
-          "period": "as of November 2026",
-          "source": "China Daily",
-          "retrieved": "2026-11-22"
-        }
-      ],
-      "articleNums": [
-        117
-      ],
-      "articleSlugs": [
-        "china-asean-fta-3-0-december-2026-legal-rules-alignment"
-      ],
-      "modelOutput": false
-    },
-    {
       "id": "china-federation-of-logistics-and-purchasing-xinhua-logistic",
       "source": "China Federation of Logistics and Purchasing / Xinhua, logistics network development plan",
       "figures": [
@@ -5585,37 +5217,6 @@
       ],
       "articleSlugs": [
         "china-logistics-cost-gdp-13-1-percent-2030"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "commission-implementing-regulation-eu-2026-1740-annex-i",
-      "source": "Commission Implementing Regulation (EU) 2026/1740, Annex I",
-      "figures": [
-        {
-          "articleSlug": "eu-cbam-vs-steel-safeguard-duty-per-tonne-2026",
-          "articleNum": 15,
-          "value": "428.24",
-          "unit": "EUR per tonne — CBAM carbon cost for Chinese screws and bolts, CN 7318 15, at the Q1 2026 certificate price",
-          "period": "Q1 2026 certificate price of EUR 75.36 per tonne of CO2e",
-          "source": "Commission Implementing Regulation (EU) 2026/1740, Annex I",
-          "retrieved": "2026-10-07"
-        },
-        {
-          "articleSlug": "eu-cbam-vs-steel-safeguard-duty-per-tonne-2026",
-          "articleNum": 15,
-          "value": "144.13",
-          "unit": "EUR per tonne — CBAM carbon cost for Chinese unwrought aluminium, CN 7601, at the Q1 2026 certificate price",
-          "period": "Q1 2026 certificate price of EUR 75.36 per tonne of CO2e",
-          "source": "Commission Implementing Regulation (EU) 2026/1740, Annex I",
-          "retrieved": "2026-10-07"
-        }
-      ],
-      "articleNums": [
-        15
-      ],
-      "articleSlugs": [
-        "eu-cbam-vs-steel-safeguard-duty-per-tonne-2026"
       ],
       "modelOutput": false
     },
@@ -5678,6 +5279,37 @@
       ],
       "articleSlugs": [
         "china-zero-tariff-20-african-countries-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "datang-environment-industry-group-north-china-electric-power",
+      "source": "Datang Environment Industry Group / North China Electric Power University",
+      "figures": [
+        {
+          "articleSlug": "china-wind-turbine-blade-recycling-cost-2027",
+          "articleNum": 539,
+          "value": "5.6 percent",
+          "unit": "investment return during demonstration stage",
+          "period": "demonstration stage (targeted completion by late 2027)",
+          "source": "Datang Environment Industry Group / North China Electric Power University",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "articleSlug": "china-wind-turbine-blade-recycling-cost-2027",
+          "articleNum": 539,
+          "value": "10 percent to 15 percent",
+          "unit": "investment return after expansion",
+          "period": "after expansion (post-2027)",
+          "source": "Datang Environment Industry Group / North China Electric Power University",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "articleNums": [
+        539
+      ],
+      "articleSlugs": [
+        "china-wind-turbine-blade-recycling-cost-2027"
       ],
       "modelOutput": false
     },
@@ -6198,37 +5830,6 @@
       "modelOutput": false
     },
     {
-      "id": "ministry-of-commerce",
-      "source": "Ministry of Commerce",
-      "figures": [
-        {
-          "articleSlug": "china-asean-fta-3-0-upgrade-protocol-december-2026",
-          "articleNum": 115,
-          "value": "$744.41 billion",
-          "unit": "bilateral trade value",
-          "period": "January through July 2026",
-          "source": "Ministry of Commerce",
-          "retrieved": "2026-11-20"
-        },
-        {
-          "articleSlug": "china-asean-fta-3-0-upgrade-protocol-december-2026",
-          "articleNum": 115,
-          "value": "24.7 percent",
-          "unit": "year-on-year trade growth",
-          "period": "January through July 2026",
-          "source": "Ministry of Commerce",
-          "retrieved": "2026-11-20"
-        }
-      ],
-      "articleNums": [
-        115
-      ],
-      "articleSlugs": [
-        "china-asean-fta-3-0-upgrade-protocol-december-2026"
-      ],
-      "modelOutput": false
-    },
-    {
       "id": "ministry-of-finance-ministry-of-emergency-management-cai-ku-52",
       "source": "Ministry of Finance / Ministry of Emergency Management, Cai Ku [2026] No. 12, Article 13",
       "figures": [
@@ -6353,39 +5954,6 @@
       "articleSlugs": [
         "us-de-minimis-postal-route-closes-october-2026",
         "us-low-value-shipment-entry-rule-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "regulation-eu-2026-1384-recital-18",
-      "source": "Regulation (EU) 2026/1384, recital 18",
-      "figures": [
-        {
-          "articleSlug": "eu-cbam-vs-steel-safeguard-duty-per-tonne-2026",
-          "articleNum": 15,
-          "value": "18,345,922",
-          "unit": "tonnes — total EU steel tariff-rate quota across all covered categories",
-          "period": "quota year 1 July 2026 to 30 June 2027",
-          "source": "Regulation (EU) 2026/1384, recital 18",
-          "retrieved": "2026-10-07"
-        },
-        {
-          "articleSlug": "eu-steel-safeguard-quota-2026-chinese-hrc-cost",
-          "articleNum": 14,
-          "value": "18,345,922",
-          "unit": "tonnes — total annual tariff-rate quota across all covered categories",
-          "period": "quota year 1 July 2026 to 30 June 2027",
-          "source": "Regulation (EU) 2026/1384, recital 18",
-          "retrieved": "2026-10-05"
-        }
-      ],
-      "articleNums": [
-        14,
-        15
-      ],
-      "articleSlugs": [
-        "eu-cbam-vs-steel-safeguard-duty-per-tonne-2026",
-        "eu-steel-safeguard-quota-2026-chinese-hrc-cost"
       ],
       "modelOutput": false
     },

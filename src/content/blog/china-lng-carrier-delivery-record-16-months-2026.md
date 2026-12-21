@@ -126,6 +126,8 @@ For context on how China's logistics infrastructure affects import costs, see [C
 
 > Also read: [China early-December 2026 material prices: LLDPE up](/blog/china-early-december-2026-production-material-prices/)
 
+> Also read: [China's wind turbine blade recycling: treatment costs](/blog/china-wind-turbine-blade-recycling-cost-2027/)
+
 ## For you
 
 - **Charterers seeking LNG tonnage:** treat the 16-month build time as the current floor for lead times; if you need a vessel sooner, ask whether the shipyard can deliver ahead of schedule, as it did with the Petronas vessels at an average of 185 days early.

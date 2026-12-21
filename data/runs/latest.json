@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T00:35:01.812Z",
+  "at": "2026-12-21T23:21:25.345Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "95 previous run(s), last 2026-12-20T23:21:08.407Z (WRITE-FAILED)"
+      "detail": "96 previous run(s), last 2026-12-21T00:35:01.812Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "0 of 15 net-new this week"
+      "detail": "1 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,7 +28,7 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed adora-flora-city-guangzhou-cruise-2027-voyages, 8 verified figure(s)"
+      "detail": "proposed china-wind-turbine-blade-recycling-cost-2027, 8 verified figure(s)"
     },
     {
       "name": "directive figures",
@@ -43,37 +43,22 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/adora-flora-city-guangzhou-cruise-2027-voyages.md"
-    },
-    {
-      "name": "reviewer",
-      "ok": false,
-      "detail": "REJECTED: L1 1 gate failure(s): structural gates — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
-    },
-    {
-      "name": "inbound precheck",
-      "ok": true,
-      "detail": "every internal link resolves"
-    },
-    {
-      "name": "writer (revision 1)",
-      "ok": true,
-      "detail": "draft at /data/drafts/adora-flora-city-guangzhou-cruise-2027-voyages.md"
-    },
-    {
-      "name": "reviewer (revision 1)",
-      "ok": true,
-      "detail": "APPROVED: L5 5 issue(s), 5 with a citation"
+      "detail": "draft at /data/drafts/china-wind-turbine-blade-recycling-cost-2027.md"
     },
     {
       "name": "reviewer",
       "ok": true,
-      "detail": "5 objection(s), advisory only - publishing"
+      "detail": "APPROVED: L5 8 issue(s), 8 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "8 objection(s), advisory only - publishing"
     },
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/adora-flora-city-guangzhou-cruise-2027-voyages.md"
+      "detail": "staged at src/content/blog/china-wind-turbine-blade-recycling-cost-2027.md"
     },
     {
       "name": "registry",
@@ -93,20 +78,20 @@
   ],
   "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "reviewer: 5 objection(s), advisory - published anyway"
+    "reviewer: 8 objection(s), advisory - published anyway"
   ],
-  "article": "adora-flora-city-guangzhou-cruise-2027-voyages",
+  "article": "china-wind-turbine-blade-recycling-cost-2027",
   "commit": null,
   "usage": {
-    "calls": 10,
+    "calls": 12,
     "failed": 2,
-    "usd": 0.022,
-    "promptTokens": 112050,
-    "completionTokens": 13154
+    "usd": 0.028,
+    "promptTokens": 153975,
+    "completionTokens": 14889
   },
   "route": "script",
   "categoryActivity": {
-    "logistics": 0,
+    "logistics": 1,
     "sourcing": 0,
     "trade-policy": 0,
     "supply-chain": 0,
@@ -114,53 +99,54 @@
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    globaltimes-china-article    12201B  article archived",
-    "  ok    gov-en-article              17285B  article archived",
-    "  ok    gov-en-article              20205B  article archived",
-    "  ok    gov-en-article              17461B  article archived",
-    "  ok    immigration-article         20272B  article archived",
-    "  ok    immigration-article         20306B  article archived",
-    "  ok    immigration-article         20199B  article archived",
-    "  ok    safe-article                36603B  article archived",
-    "  ok    safe-article                58842B  article archived",
-    "  ok    safe-article               100558B  article archived",
-    "  ok    mot-article                 36956B  article archived",
-    "  ok    mot-article                 31362B  article archived",
-    "  ok    mot-article                 32282B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-15",
-    "  articles : 24 followed from the listings",
-    "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 1345 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 4827 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1271 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 4433 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1294 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4554 characters but no document structure, trying the next one",
-    "  spent   : ~0.0080  (ceiling 0.40)",
+    "  stream      : SSE, 1293 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4519 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1241 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4382 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1336 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4821 characters but no document structure, trying the next one",
+    "  spent   : ~0.0074  (ceiling 0.40)",
     "  model   : volces/ep-20251220173606-gzxdg",
     "  feasible: true",
+    "  slug already published: adora-flora-city-guangzhou-cruise-2027-voyages - retrying with another subject",
     "  slug    : adora-flora-city-guangzhou-cruise-2027-voyages",
     "  keyword : China cruise ship 2027 Guangzhou voyages Adora Flora City",
+    "  duplicate check: score 99 against adora-flora-city-guangzhou-cruise-2027-voyages",
+    "      the slug adora-flora-city-guangzhou-cruise-2027-voyages is already in src/content/blog",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  stream      : SSE, 1242 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4574 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1274 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4625 characters but no document structure, trying the next one",
+    "  stream      : SSE, 1226 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4309 characters but no document structure, trying the next one",
+    "  spent   : ~0.0148  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : china-wind-turbine-blade-recycling-cost-2027",
+    "  keyword : China wind turbine blade recycling cost per ton 2027",
     "  duplicate check: score 0",
-    "  slug    : adora-flora-city-guangzhou-cruise-2027-voyages",
-    "  keyword : China cruise ship 2027 Guangzhou voyages Adora Flora City",
-    "  category: logistics",
+    "  slug    : china-wind-turbine-blade-recycling-cost-2027",
+    "  keyword : China wind turbine blade recycling cost per ton 2027",
+    "  category: supply-chain",
     "  figures : 8",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0080",
+    "  spend this run: ~$0.0148",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
   "reviewAdvisory": [
-    "The length of 341 meters is used repeatedly in the body, the FAQ and the confidence section, but no figure record in the supplied list carries a length value, so the number has no five-part record.",
-    "The 2019 start of operations is asserted as fact but no figure record or source line in the supplied evidence carries that date, and the same claim is repeated in the FAQ.",
-    "No figure in the supplied records compares the Adora Flora City with other vessels at Nansha, so the ranking claim is unsupported.",
-    "The once-a-week cadence is derived from an assumed even distribution across 365 days, a baseline the figures do not contain, and the draft then presents it as a planning fact before disclosing the assumption.",
-    "Every figure in the article rests on one China Daily article, and the single-source note appears only at the end of the confidence section rather than where the figures are first used."
+    "The 15 to 20 ton blade weight is not in the supplied figures, so the 15,000 to 60,000 yuan disposal cost is computed on an invented baseline, and the draft then repeats it in the For you section as a budgeting figure.",
+    "The low end of the weight range is multiplied by the low end of the cost range and the high by the high, producing a spread that is the product of two assumptions rather than a cost any figure supports.",
+    "The 5.3-hectare site area appears nowhere in the figures the writer was given, so it is an unsourced number in the prose.",
+    "The 40 to 100 meter blade length is not among the supplied figures and carries no record, so it is an unsourced number inside the quoted definition.",
+    "Neither the 20-25 year design life nor the early-2000s installation claim is in the supplied figures, and the sentence asserts a trend the draft elsewhere says the article does not quantify.",
+    "The draft compares 20,000 tons of output against 15,000 tons of input and then explains the gap with 'any additives', a mechanism no supplied figure contains."
   ],
-  "seconds": 336
+  "seconds": 335
 }

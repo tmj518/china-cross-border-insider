@@ -134,6 +134,8 @@ The following table frames the directional cost implications across resource typ
 
 > Also read: [China early-December 2026 material prices: LLDPE up](/blog/china-early-december-2026-production-material-prices/)
 
+> Also read: [China's wind turbine blade recycling: treatment costs](/blog/china-wind-turbine-blade-recycling-cost-2027/)
+
 ## For you
 
 - **Importers of deep-sea minerals:** Track whether this system accelerates China's mineral assessment programs. The 2,004.8-meter depth capability expands the range of seabed deposits that can be drilled and cored, which is the first step toward any future mineral production. Revisit your supply assumptions for cobalt, nickel, and manganese if Chinese deep-sea assessment activity increases.

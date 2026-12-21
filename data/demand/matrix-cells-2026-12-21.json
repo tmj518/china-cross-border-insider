@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T01:27:20.570Z",
+  "at": "2026-12-21T23:32:12.621Z",
   "date": "2026-12-21",
   "instrument": "Google and Bing public autocomplete. Returns phrasings, not volume; read it as a scope map, not a ranking.",
   "qualityRules": [
@@ -157,13 +157,12 @@
       "clean": 43,
       "own": 42,
       "calc": 42,
-      "pages": 58,
+      "pages": 56,
       "pageIds": [
         "blog/beidou-terminal-devices-china-2026-importer-tracking",
         "blog/brazil-beef-import-additional-55-percent-tariff-october-2026",
         "blog/china-2026-export-duty-wrought-metals",
         "blog/china-accounting-15th-five-year-plan-2026",
-        "blog/china-asean-fta-3-0-upgrade-protocol-december-2026",
         "blog/china-brazil-beef-safeguard-55-percent-trigger-2026",
         "blog/china-brazil-beef-safeguard-55-percent-trigger-october-2026",
         "blog/china-canada-tariff-remission-canola-steel-extension-2028",
@@ -190,7 +189,6 @@
         "blog/china-zero-tariff-20-african-countries-2026",
         "blog/eaeu-anti-dumping-oil-well-pipe-2026",
         "blog/eu-anti-dumping-cellulose-ethers-ad760-registration-2026",
-        "blog/eu-cbam-vs-steel-safeguard-duty-per-tonne-2026",
         "blog/eu-cellulose-ethers-duty-timeline",
         "blog/eu-fdi-screening-2025-notification-rates-importer-compliance-2026",
         "blog/eu-fdi-screening-2026-timeline-notification-rates-importer",
