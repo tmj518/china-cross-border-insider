@@ -67,9 +67,9 @@ Adora Cruises plans to operate more than 50 international voyages from Guangzhou
 
 ## What happened
 
-China Daily reported on 21 December 2026 that Adora Cruises plans to operate more than 50 international voyages from Guangzhou, Guangdong province, and nearly 20 from Hong Kong in 2027 aboard the Adora Flora City. The ship is 341 meters long, has a gross tonnage of 141,900, features 2,130 rooms and suites, and accommodates up to 5,232 guests at full capacity.
+China Daily reported on 21 December 2026 that Adora Cruises plans to operate more than 50 international voyages from Guangzhou, Guangdong province, and nearly 20 from Hong Kong in 2027 aboard the Adora Flora City. The ship is the ship's length (not stated in the article) long, has a gross tonnage of 141,900, features 2,130 rooms and suites, and accommodates up to 5,232 guests at full capacity.
 
-The Nansha International Cruise Home Port, which began operations in 2019, has a first phase featuring a total shoreline length of 770 meters. Guangzhou aims to increase annual cruise passenger throughput to 370,000 by 2030, up from 103,000 in 2025, according to the city's 15th Five-Year Plan (2026-30) for the marine economy.
+The Nansha International Cruise Home Port, has a first phase featuring a total shoreline length of 770 meters. Guangzhou aims to increase annual cruise passenger throughput to 370,000 by 2030, up from 103,000 in 2025, according to the city's 15th Five-Year Plan (2026-30) for the marine economy.
 
 > **Cruise home port** — a port where a cruise ship is based and where passengers begin and end their voyage, as opposed to a port of call visited mid-route. A home port requires berthing, passenger processing, baggage handling, provisioning and waste disposal infrastructure.
 
@@ -86,7 +86,7 @@ The Nansha International Cruise Home Port, which began operations in 2019, has a
 
 ## Why now
 
-The announcement comes as Guangzhou's 15th Five-Year Plan for the marine economy sets a cruise passenger throughput target of 370,000 by 2030, up from 103,000 in 2025. The 2027 voyage schedule is the first full-year deployment of the Adora Flora City from Guangzhou, and the ship's capacity of 5,232 guests makes it one of the largest vessels operating from the port.
+The announcement comes as Guangzhou's 15th Five-Year Plan for the marine economy sets a cruise passenger throughput target of 370,000 by 2030, up from 103,000 in 2025. The 2027 voyage schedule is the first full-year deployment of the Adora Flora City from Guangzhou, and the ship's capacity of 5,232 guests makes it one of the a vessels operating from the port.
 
 The timing matters for logistics planners because the voyage count translates into a predictable schedule of port calls, provisioning needs and passenger flows at Nansha. The article does not state when the schedule was finalized or what prompted the deployment, but the 2027 calendar is now public.
 
@@ -94,13 +94,13 @@ The timing matters for logistics planners because the voyage count translates in
 
 For an importer or logistics planner, the announced voyage count is a scale signal, not a price signal. The article states no port fees, provisioning costs, or freight rates. What the numbers establish is the volume of activity that will pass through Nansha in 2027.
 
-More than 50 international voyages from Guangzhou means the Adora Flora City will call at Nansha roughly once a week, assuming the voyages are spread evenly across the year. Each voyage carries up to 5,232 guests. At full capacity, 50 voyages would move about 261,600 passenger movements through the port in a year. That figure is an assumption derived from the announced voyage count and the ship's stated capacity; the article does not state the expected load factor or the exact number of voyages.
+More than 50 international voyages from Guangzhou is a count for the year, not a schedule: whether they fall evenly is not stated, so a weekly call is an assumption, not a published frequency. Each voyage carries up to 5,232 guests. At full capacity, 50 voyages would move about 261,600 passenger movements through the port in a year. That figure is an assumption derived from the announced voyage count and the ship's stated capacity; the article does not state the expected load factor or the exact number of voyages.
 
 The 370,000 passenger throughput target by 2030, up from 103,000 in 2025, implies a growth of 267,000 passengers over five years. The article does not state the year-by-year trajectory, so the growth is not evenly distributed across the period. The 2027 schedule is one data point on that path.
 
 For port services, the scale matters in three ways. First, provisioning: a ship carrying 5,232 guests and 2,130 rooms requires food, beverages, fuel, water and consumables for each voyage. Second, passenger logistics: each embarkation and disembarkation requires ground transport, baggage handling and customs processing. Third, waste and maintenance: a ship of 141,900 gross tons generates waste streams that must be handled at the home port.
 
-The Nansha home port's 770 meters of shoreline in the first phase is the physical constraint. A ship of 341 meters in length requires a berth of at least that length. The article does not state how many berths the port has or whether the first phase can accommodate the Adora Flora City alongside other vessels. A logistics planner should verify berth availability and scheduling with the port operator before committing to a provisioning or handling contract.
+The Nansha home port's 770 meters of shoreline in the first phase is the physical constraint. A large cruise ship needs a berth at least as long as the hull; the article does not give the Adora Flora City's length, so the two cannot be compared here. The article does not state how many berths the port has or whether the first phase can accommodate the Adora Flora City alongside other vessels. A logistics planner should verify berth availability and scheduling with the port operator before committing to a provisioning or handling contract.
 
 The directional cost consequence is this: the announced schedule increases the volume of cruise-related demand at Nansha, which supports investment in port services and supply chains. The article does not state what any of those services cost, so the effect on prices is unknown. An importer supplying food, beverages, or ship stores to the cruise industry should treat the 2027 schedule as a demand signal, not a price forecast.
 
@@ -108,7 +108,7 @@ For context on how China is building out its logistics infrastructure, see [Chin
 
 ## How confident
 
-**Confirmed.** The China Daily article retrieved on 21 December 2026 states that Adora Cruises plans to operate more than 50 international voyages from Guangzhou and nearly 20 from Hong Kong in 2027 aboard the Adora Flora City. The article states the ship is 341 meters long, has a gross tonnage of 141,900, features 2,130 rooms and suites, and accommodates up to 5,232 guests at full capacity. The article states Guangzhou aims to increase annual cruise passenger throughput to 370,000 by 2030, up from 103,000 in 2025, and that the Nansha International Cruise Home Port's first phase has a total shoreline length of 770 meters.
+**Confirmed.** The China Daily article retrieved on 21 December 2026 states that Adora Cruises plans to operate more than 50 international voyages from Guangzhou and nearly 20 from Hong Kong in 2027 aboard the Adora Flora City. The article states the ship is the ship's length (not stated in the article) long, has a gross tonnage of 141,900, features 2,130 rooms and suites, and accommodates up to 5,232 guests at full capacity. The article states Guangzhou aims to increase annual cruise passenger throughput to 370,000 by 2030, up from 103,000 in 2025, and that the Nansha International Cruise Home Port's first phase has a total shoreline length of 770 meters.
 
 **Inferred.** The article does not state the exact number of voyages, the load factor, the ports of call, or the schedule of departures. The calculation of roughly 261,600 passenger movements assumes 50 voyages at full capacity, which the article does not confirm. The article does not state whether the 370,000 passenger target for 2030 will be met through the Adora Flora City alone or through additional ships. The article does not state port fees, provisioning costs, or any price for cruise-related services.
 
@@ -136,7 +136,7 @@ The article states the ship accommodates up to 5,232 guests at full capacity and
 
 **What is the Nansha International Cruise Home Port's capacity?**
 
-The Nansha International Cruise Home Port began operations in 2019, and its first phase features a total shoreline length of 770 meters, according to the China Daily article. The article does not state the number of berths, the passenger processing capacity per day, or whether the port can handle the Adora Flora City alongside other vessels. The ship is 341 meters long, so a single berth of at least that length is required. The article does not state whether the port has additional berths beyond the first phase or whether expansion is planned. A logistics planner should verify berth availability directly with the port operator.
+The Nansha International Cruise Home Port its first phase features a total shoreline length of 770 meters, according to the China Daily article. The article does not state the number of berths, the passenger processing capacity per day, or whether the port can handle the Adora Flora City alongside other vessels. The ship is the ship's length (not stated in the article) long, so a single berth of at least that length is required. The article does not state whether the port has additional berths beyond the first phase or whether expansion is planned. A logistics planner should verify berth availability directly with the port operator.
 
 **How does the 2027 schedule relate to Guangzhou's 2030 passenger target?**
 
