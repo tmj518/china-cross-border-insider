@@ -84,11 +84,11 @@ The two instruments test different things, and an importer has to test both.
 
 **What would change this.** Reading the regulation would change it, and only that. A quota volume and period, an in-quota and out-of-quota rate, and a threshold level with its basis would turn this from a description of instruments into a per-tonne number. If the regulation shows the quota is allocated by country rather than first-come-first-served, the timing risk described above drops away for an importer with a fixed origin.
 
-> Also read: [EU FDI screening notifications jumped 40% in 2025, and 12% of deals now face in-depth review](/blog/eu-fdi-screening-notification-surge-2026-2026-10-19/)
+> Also read: EU FDI screening notifications jumped 40% in 2025, and 12% of deals now face in-depth review
 
 > Also read: [EU FDI screening will move to a new 2028 regime after a 40% rise in notified cases](/blog/eu-fdi-screening-2028-regime-timing-risk/)
 
-> Also read: [EU FDI screening closed 88% of 2025 cases within 15 days before the new 2028 regime](/blog/eu-fdi-screening-case-timing-fisr-2028/)
+> Also read: EU FDI screening closed 88% of 2025 cases within 15 days before the new 2028 regime
 
 ## For you
 
