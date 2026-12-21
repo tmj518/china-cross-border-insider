@@ -4712,7 +4712,7 @@
       "unit": "one application",
       "title": "World's largest FTP further fueling China's opening-up drive",
       "query": "World's largest FTP further fueling China's opening-up drive",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"World's largest FTP further fueling China's opening-up drive\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4740,7 +4740,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-12-21"
     },
     {
       "slug": "china-unveils-standards-roadmap-for-humanoid-robot-industry",
