@@ -54,7 +54,10 @@ export default defineConfig({
        * /search/ joins the list because it sets noindex. It is a tool, not a document: a result page whose query
        * lives in the URL has nothing stable to index and would compete with the articles it points at.
        */
-      filter: (page) => !/\/(privacy|confirmed|search)\/$/.test(page),
+      filter: (page) =>
+        !/\/(privacy|confirmed|search)\/$/.test(page) &&
+        /* 2026-12-21: instrument and brief pages ask not to be indexed; a page with noindex must not be in the sitemap. */
+        !/\/(instrument|brief)\//.test(page),
     }),
     /*
      * Adds a real `lastmod` to sitemap entries, derived from the content rather than from the
