@@ -111,11 +111,11 @@ The fourth use is the beef figure. The 500 million Canadian dollars projected fo
 
 > Also read: [China commits $20 million to APEC practical cooperation](/blog/china-apec-20-million-usd-practical-cooperation-fund/)
 
-> Also read: [China-ASEAN FTA 3.0 Upgrade Protocol takes effect Dec](/blog/china-asean-fta-3-0-upgrade-protocol-december-2026/)
+> Also read: China-ASEAN FTA 3.0 Upgrade Protocol takes effect Dec
 
-> Also read: [China-ASEAN FTA 3.0 Upgrade Protocol Takes Effect December](/blog/china-asean-fta-3-0-december-2026-rules-alignment/)
+> Also read: China-ASEAN FTA 3.0 Upgrade Protocol Takes Effect December
 
-> Also read: [China-ASEAN FTA 3.0 takes effect 1 December](/blog/china-asean-fta-3-0-december-2026-legal-rules-alignment/)
+> Also read: China-ASEAN FTA 3.0 takes effect 1 December
 
 > Also read: [China's 2026-2030 Services Trade Plan: What Importers Can](/blog/china-services-trade-plan-2026-2030-importer-export-opportunities/)
 
@@ -123,7 +123,7 @@ The fourth use is the beef figure. The 500 million Canadian dollars projected fo
 
 > Also read: [China's new export controls on legged robots: what](/blog/china-export-controls-legged-robots-december-2026/)
 
-> Also read: [China's 91-day discount treasury bill of December](/blog/china-91-day-discount-treasury-december-2026-yield/)
+> Also read: China's 91-day discount treasury bill of December
 
 > Also read: [China reissues 7-year treasury at 1.49%: what](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/)
 
