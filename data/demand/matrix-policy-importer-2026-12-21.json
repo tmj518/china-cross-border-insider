@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T00:43:15.591Z",
+  "at": "2026-12-21T01:24:50.369Z",
   "date": "2026-12-21",
   "persona": "importer",
   "moment": "policy",
@@ -10,9 +10,9 @@
     "china export controls"
   ],
   "status": "ok",
-  "okCalls": 8,
-  "failCalls": 0,
-  "total": 53,
+  "okCalls": 4,
+  "failCalls": 4,
+  "total": 28,
   "rows": [
     {
       "query": "china's new import export policy",
@@ -45,169 +45,6 @@
       "query": "china maximum export to which country",
       "engines": [
         "google"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "china import and export",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "import export agreement china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "china new car export policy",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "current import duty for china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "china export import data",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "import duty from china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "china import and export data",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "china announcement on restrictions of export",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "china export control law",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "imports and exports from china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "importing products from china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "importing goods from china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "customs rules importing from china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy",
-        "china customs rules"
-      ]
-    },
-    {
-      "query": "import requirements from china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "china agents for import export",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "import duty on goods from china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "how to import products from china",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china import export policy"
-      ]
-    },
-    {
-      "query": "china item returned from export customs",
-      "engines": [
-        "bing"
       ],
       "seeds": [
         "china import export policy"
@@ -279,8 +116,7 @@
     {
       "query": "china customs rules",
       "engines": [
-        "google",
-        "bing"
+        "google"
       ],
       "seeds": [
         "china customs rules"
@@ -343,8 +179,7 @@
     {
       "query": "china export controls",
       "engines": [
-        "google",
-        "bing"
+        "google"
       ],
       "seeds": [
         "china export controls"
@@ -426,69 +261,6 @@
       "query": "china export controls graphite",
       "engines": [
         "google"
-      ],
-      "seeds": [
-        "china export controls"
-      ]
-    },
-    {
-      "query": "china export controls rare earths",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china export controls"
-      ]
-    },
-    {
-      "query": "china export controls list",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china export controls"
-      ]
-    },
-    {
-      "query": "china export controls batteries",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china export controls"
-      ]
-    },
-    {
-      "query": "china export controls on beryllium",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china export controls"
-      ]
-    },
-    {
-      "query": "china export controls on dual-use items",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china export controls"
-      ]
-    },
-    {
-      "query": "mofcom china export control list",
-      "engines": [
-        "bing"
-      ],
-      "seeds": [
-        "china export controls"
-      ]
-    },
-    {
-      "query": "china ai export controls",
-      "engines": [
-        "bing"
       ],
       "seeds": [
         "china export controls"

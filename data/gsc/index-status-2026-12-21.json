@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-21T00:41:10.776Z",
+  "at": "2026-12-21T01:22:47.409Z",
   "site": "sc-domain:landedmath.com",
   "recentDays": 7,
   "sampled": 5,
   "counts": {
-    "URL is unknown to Google": 4,
-    "Discovered - currently not indexed": 1
+    "URL is unknown to Google": 1,
+    "Discovered - currently not indexed": 4
   },
   "rows": [
     {
@@ -16,19 +16,19 @@
     },
     {
       "url": "https://www.landedmath.com/blog/hainan-ftp-30-percent-value-added-duty-free-2026/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
     {
       "url": "https://www.landedmath.com/blog/china-consumption-tax-retail-import-2027/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
     {
       "url": "https://www.landedmath.com/blog/china-early-december-2026-production-material-prices/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
