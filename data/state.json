@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-20T23:21:08.407Z",
-  "lastVerdict": "WRITE-FAILED",
-  "lastArticle": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
-  "runs": 95,
-  "published": 72,
+  "lastRun": "2026-12-21T00:35:01.812Z",
+  "lastVerdict": "PUBLISHED-DEGRADED",
+  "lastArticle": "adora-flora-city-guangzhou-cruise-2027-voyages",
+  "runs": 96,
+  "published": 73,
   "lastUsage": {
-    "calls": 11,
+    "calls": 10,
     "failed": 2,
-    "usd": 0.0639,
-    "promptTokens": 194808,
-    "completionTokens": 10271
+    "usd": 0.022,
+    "promptTokens": 112050,
+    "completionTokens": 13154
   }
 }

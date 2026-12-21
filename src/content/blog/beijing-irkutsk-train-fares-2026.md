@@ -101,6 +101,8 @@ For context on how China structures cross-border logistics and tracking, see [Ch
 
 > Also read: [China's logistics plan targets 13.1 percent of GDP by 2030](/blog/china-logistics-cost-gdp-13-1-percent-2030/)
 
+> Also read: [Adora Flora City to run 50+ Guangzhou cruises in 2027: what](/blog/adora-flora-city-guangzhou-cruise-2027-voyages/)
+
 ## For you
 
 - **Importers traveling between Beijing and Irkutsk:** book the hard sleeper at 2,411 yuan one-way if the 55-hour journey fits your schedule; the deluxe soft sleeper at 3,763 yuan is the premium option but the article does not state what the extra 1,352 yuan buys beyond the class difference.

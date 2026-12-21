@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-21",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -330,60 +330,6 @@
           "retrieved": "2026-10-19"
         },
         {
-          "articleSlug": "eu-goes-provisional-safeguard-tariff-rate-quotas-price-thresholds-2026",
-          "articleNum": 50,
-          "value": "18 September 2026",
-          "unit": "provisional safeguard imposition and publication date",
-          "period": "from 18 September 2026",
-          "source": "European Commission, Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-22"
-        },
-        {
-          "articleSlug": "eu-goes-provisional-safeguard-tariff-rate-quotas-price-thresholds-2026",
-          "articleNum": 50,
-          "value": "March 2026",
-          "unit": "safeguard investigation launch date",
-          "period": "investigation launched March 2026",
-          "source": "European Commission, Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-22"
-        },
-        {
-          "articleSlug": "eu-goes-provisional-safeguard-tariff-rate-quotas-price-thresholds-2026",
-          "articleNum": 50,
-          "value": "nine months",
-          "unit": "normal safeguard investigation completion period",
-          "period": "from investigation launch",
-          "source": "European Commission, Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-22"
-        },
-        {
-          "articleSlug": "eu-goes-provisional-safeguard-tariff-rate-quotas-price-thresholds-2026",
-          "articleNum": 50,
-          "value": "11 months",
-          "unit": "exceptional extended investigation completion period",
-          "period": "from investigation launch in exceptional circumstances",
-          "source": "European Commission, Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-22"
-        },
-        {
-          "articleSlug": "eu-goes-provisional-safeguard-tariff-rate-quotas-price-thresholds-2026",
-          "articleNum": 50,
-          "value": "15",
-          "unit": "Member States needed for a qualified majority in the Safeguard Committee",
-          "period": "vote on definitive measures",
-          "source": "European Commission, Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-22"
-        },
-        {
-          "articleSlug": "eu-goes-provisional-safeguard-tariff-rate-quotas-price-thresholds-2026",
-          "articleNum": 50,
-          "value": "65%",
-          "unit": "EU population representation needed for a qualified majority",
-          "period": "vote on definitive measures",
-          "source": "European Commission, Directorate-General for Trade and Economic Security",
-          "retrieved": "2026-10-22"
-        },
-        {
           "articleSlug": "eu-pea-protein-anti-dumping-definitive-duties-2026",
           "articleNum": 38,
           "value": "40.5%",
@@ -481,7 +427,6 @@
         43,
         46,
         47,
-        50,
         69
       ],
       "articleSlugs": [
@@ -490,7 +435,6 @@
         "eu-fdi-screening-2028-regime-timing-risk",
         "eu-fdi-screening-case-timing-fisr-2028",
         "eu-fdi-screening-rules-2028-in-depth-review-risk",
-        "eu-goes-provisional-safeguard-tariff-rate-quotas-price-thresholds-2026",
         "eu-pea-protein-anti-dumping-definitive-duties-2026",
         "eu-provisional-safeguard-grain-oriented-electrical-steel-2026"
       ],
@@ -748,131 +692,6 @@
       "articleSlugs": [
         "eu-fdi-screening-notification-surge-2026-2026-10-19",
         "eu-fdi-screening-notification-threshold-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "mofcom-trade-remedy-bureau-notice-2026-58",
-      "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-      "figures": [
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-tariff-october-2026",
-          "articleNum": 44,
-          "value": "55%",
-          "unit": "additional tariff on top of the applicable tariff rate",
-          "period": "from 00:00 on 1 October 2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-tariff-october-2026",
-          "articleNum": 44,
-          "value": "100%",
-          "unit": "share of the country-specific quota quantity reached",
-          "period": "reached on 29 September 2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-tariff-october-2026",
-          "articleNum": 44,
-          "value": "第 3 日",
-          "unit": "day count after the 100% trigger before the surcharge starts",
-          "period": "trigger 29 September 2026, surcharge from 1 October 2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-tariff-october-2026",
-          "articleNum": 44,
-          "value": "2026-09-30",
-          "unit": "date the execution notice was issued",
-          "period": "notice date",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-2026",
-          "articleNum": 55,
-          "value": "100%",
-          "unit": "share of the country-specific quota quantity reached",
-          "period": "reached 29 September 2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-10-29"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-2026",
-          "articleNum": 55,
-          "value": "55%",
-          "unit": "additional tariff on top of the applicable MFN rate",
-          "period": "from 00:00 on 1 October 2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-10-29"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-2026",
-          "articleNum": 55,
-          "value": "第 3 日",
-          "unit": "day count from the 100% trigger to the surcharge start",
-          "period": "trigger 29 September 2026, surcharge from 1 October 2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-10-29"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-2026",
-          "articleNum": 55,
-          "value": "2026 年 09 月 30 日",
-          "unit": "publication date of the execution notice",
-          "period": "notice issued 30 September 2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-10-29"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-october-2026",
-          "articleNum": 72,
-          "value": "100%",
-          "unit": "share of the country-specific quota quantity reached",
-          "period": "reached on 29 September 2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-01"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-october-2026",
-          "articleNum": 72,
-          "value": "第 3 日",
-          "unit": "day count after the quota is filled before the surcharge starts",
-          "period": "counting from 29 September 2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-01"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-october-2026",
-          "articleNum": 72,
-          "value": "2026 年 9 月 29 日",
-          "unit": "date the Brazilian quota was exhausted",
-          "period": "2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-01"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-october-2026",
-          "articleNum": 72,
-          "value": "2026-09-30",
-          "unit": "publication date of the notice",
-          "period": "2026",
-          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-01"
-        }
-      ],
-      "articleNums": [
-        44,
-        55,
-        72
-      ],
-      "articleSlugs": [
-        "china-brazil-beef-safeguard-55-percent-tariff-october-2026",
-        "china-brazil-beef-safeguard-55-percent-trigger-2026",
-        "china-brazil-beef-safeguard-55-percent-trigger-october-2026"
       ],
       "modelOutput": false
     },
@@ -1318,6 +1137,93 @@
       ],
       "articleSlugs": [
         "china-mengxiang-riserless-drilling-2004-meters-importer-cost"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "mofcom-trade-remedy-bureau-notice-2026-58",
+      "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
+      "figures": [
+        {
+          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-2026",
+          "articleNum": 55,
+          "value": "100%",
+          "unit": "share of the country-specific quota quantity reached",
+          "period": "reached 29 September 2026",
+          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
+          "retrieved": "2026-10-29"
+        },
+        {
+          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-2026",
+          "articleNum": 55,
+          "value": "55%",
+          "unit": "additional tariff on top of the applicable MFN rate",
+          "period": "from 00:00 on 1 October 2026",
+          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
+          "retrieved": "2026-10-29"
+        },
+        {
+          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-2026",
+          "articleNum": 55,
+          "value": "第 3 日",
+          "unit": "day count from the 100% trigger to the surcharge start",
+          "period": "trigger 29 September 2026, surcharge from 1 October 2026",
+          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
+          "retrieved": "2026-10-29"
+        },
+        {
+          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-2026",
+          "articleNum": 55,
+          "value": "2026 年 09 月 30 日",
+          "unit": "publication date of the execution notice",
+          "period": "notice issued 30 September 2026",
+          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
+          "retrieved": "2026-10-29"
+        },
+        {
+          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-october-2026",
+          "articleNum": 72,
+          "value": "100%",
+          "unit": "share of the country-specific quota quantity reached",
+          "period": "reached on 29 September 2026",
+          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
+          "retrieved": "2026-11-01"
+        },
+        {
+          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-october-2026",
+          "articleNum": 72,
+          "value": "第 3 日",
+          "unit": "day count after the quota is filled before the surcharge starts",
+          "period": "counting from 29 September 2026",
+          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
+          "retrieved": "2026-11-01"
+        },
+        {
+          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-october-2026",
+          "articleNum": 72,
+          "value": "2026 年 9 月 29 日",
+          "unit": "date the Brazilian quota was exhausted",
+          "period": "2026",
+          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
+          "retrieved": "2026-11-01"
+        },
+        {
+          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-october-2026",
+          "articleNum": 72,
+          "value": "2026-09-30",
+          "unit": "publication date of the notice",
+          "period": "2026",
+          "source": "MOFCOM Trade Remedy Bureau notice 商救济进一函〔2026〕58号",
+          "retrieved": "2026-11-01"
+        }
+      ],
+      "articleNums": [
+        55,
+        72
+      ],
+      "articleSlugs": [
+        "china-brazil-beef-safeguard-55-percent-trigger-2026",
+        "china-brazil-beef-safeguard-55-percent-trigger-october-2026"
       ],
       "modelOutput": false
     },
@@ -2964,73 +2870,6 @@
       "modelOutput": false
     },
     {
-      "id": "national-development-and-reform-commission-price-department",
-      "source": "National Development and Reform Commission, Price Department",
-      "figures": [
-        {
-          "articleSlug": "china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne",
-          "articleNum": 104,
-          "value": "645",
-          "unit": "yuan per tonne, cut in gasoline (standard product) retail price",
-          "period": "effective 24:00 on 12 November 2026",
-          "source": "National Development and Reform Commission, Price Department",
-          "retrieved": "2026-11-15"
-        },
-        {
-          "articleSlug": "china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne",
-          "articleNum": 104,
-          "value": "625",
-          "unit": "yuan per tonne, cut in diesel (standard product) retail price",
-          "period": "effective 24:00 on 12 November 2026",
-          "source": "National Development and Reform Commission, Price Department",
-          "retrieved": "2026-11-15"
-        },
-        {
-          "articleSlug": "china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne",
-          "articleNum": 104,
-          "value": "10",
-          "unit": "working days, the averaging window used for the price adjustment",
-          "period": "the ten working days before the 12 November 2026 adjustment",
-          "source": "National Development and Reform Commission, Price Department",
-          "retrieved": "2026-11-15"
-        },
-        {
-          "articleSlug": "china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne",
-          "articleNum": 104,
-          "value": "11月12日24时",
-          "unit": "effective time of the price cut",
-          "period": "12 November 2026, 24:00",
-          "source": "National Development and Reform Commission, Price Department",
-          "retrieved": "2026-11-15"
-        },
-        {
-          "articleSlug": "china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne",
-          "articleNum": 104,
-          "value": "10月29日",
-          "unit": "date of the previous fuel price adjustment",
-          "period": "29 October 2026",
-          "source": "National Development and Reform Commission, Price Department",
-          "retrieved": "2026-11-15"
-        },
-        {
-          "articleSlug": "china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne",
-          "articleNum": 104,
-          "value": "12315",
-          "unit": "hotline for reporting price-law violations",
-          "period": "in force at publication, 12 November 2026",
-          "source": "National Development and Reform Commission, Price Department",
-          "retrieved": "2026-11-15"
-        }
-      ],
-      "articleNums": [
-        104
-      ],
-      "articleSlugs": [
-        "china-fuel-price-cut-november-12-2026-diesel-petrol-per-tonne"
-      ],
-      "modelOutput": false
-    },
-    {
       "id": "national-energy-administration-via-xinhua",
       "source": "National Energy Administration via Xinhua",
       "figures": [
@@ -3518,64 +3357,6 @@
       ],
       "articleSlugs": [
         "china-human-genetic-resources-export-approval-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "mofcom-notice-2026-58",
-      "source": "MOFCOM notice 商救济进一函〔2026〕58号",
-      "figures": [
-        {
-          "articleSlug": "china-brazil-beef-55-percent-tariff-trigger-october-2026",
-          "articleNum": 87,
-          "value": "100%",
-          "unit": "of the country-specific quota for Brazil",
-          "period": "as of 2026-09-29",
-          "source": "MOFCOM notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-08"
-        },
-        {
-          "articleSlug": "china-brazil-beef-55-percent-tariff-trigger-october-2026",
-          "articleNum": 87,
-          "value": "55%",
-          "unit": "additional tariff on the current applicable duty rate",
-          "period": "from 2026-10-01 00:00",
-          "source": "MOFCOM notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-08"
-        },
-        {
-          "articleSlug": "china-brazil-beef-55-percent-tariff-trigger-october-2026",
-          "articleNum": 87,
-          "value": "第3日",
-          "unit": "days after reaching 100% of quota",
-          "period": "trigger date for the additional tariff",
-          "source": "MOFCOM notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-08"
-        },
-        {
-          "articleSlug": "china-brazil-beef-55-percent-tariff-trigger-october-2026",
-          "articleNum": 87,
-          "value": "2026 年 9 月 29 日",
-          "unit": "date the quota was reached",
-          "period": "2026-09-29",
-          "source": "MOFCOM notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-08"
-        },
-        {
-          "articleSlug": "china-brazil-beef-55-percent-tariff-trigger-october-2026",
-          "articleNum": 87,
-          "value": "10 月 1 日零点起",
-          "unit": "effective start of the additional tariff",
-          "period": "2026-10-01",
-          "source": "MOFCOM notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-08"
-        }
-      ],
-      "articleNums": [
-        87
-      ],
-      "articleSlugs": [
-        "china-brazil-beef-55-percent-tariff-trigger-october-2026"
       ],
       "modelOutput": false
     },
@@ -4150,7 +3931,7 @@
       "modelOutput": false
     },
     {
-      "id": "national-development-and-reform-commission-ndrc-price-adjust-101",
+      "id": "national-development-and-reform-commission-ndrc-price-adjust",
       "source": "National Development and Reform Commission (NDRC), price adjustment notice",
       "figures": [
         {
@@ -4666,6 +4447,46 @@
       "modelOutput": false
     },
     {
+      "id": "china-daily-ship-specification",
+      "source": "China Daily ship specification",
+      "figures": [
+        {
+          "articleSlug": "adora-flora-city-guangzhou-cruise-2027-voyages",
+          "articleNum": 538,
+          "value": "141,900",
+          "unit": "gross tonnage",
+          "period": "current",
+          "source": "China Daily ship specification",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "articleSlug": "adora-flora-city-guangzhou-cruise-2027-voyages",
+          "articleNum": 538,
+          "value": "5,232",
+          "unit": "guests at full capacity",
+          "period": "current",
+          "source": "China Daily ship specification",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "articleSlug": "adora-flora-city-guangzhou-cruise-2027-voyages",
+          "articleNum": 538,
+          "value": "2,130",
+          "unit": "rooms and suites",
+          "period": "current",
+          "source": "China Daily ship specification",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "articleNums": [
+        538
+      ],
+      "articleSlugs": [
+        "adora-flora-city-guangzhou-cruise-2027-voyages"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "china-daily-reporting-the-eighth-china-asean-legal-cooperati",
       "source": "China Daily, reporting the eighth China-ASEAN Legal Cooperation Forum",
       "figures": [
@@ -4942,86 +4763,6 @@
       ],
       "articleSlugs": [
         "china-return-shipping-refund-procedure-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "hainan-free-trade-port-comprehensive-zero-tariff-policy",
-      "source": "Hainan Free Trade Port comprehensive zero-tariff policy",
-      "figures": [
-        {
-          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
-          "articleNum": 537,
-          "value": "38.64 billion yuan",
-          "unit": "value of imports under zero-tariff policy",
-          "period": "past year (since Dec 18, 2025)",
-          "source": "Hainan Free Trade Port comprehensive zero-tariff policy",
-          "retrieved": "2026-12-19"
-        },
-        {
-          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
-          "articleNum": 537,
-          "value": "34.2 percent",
-          "unit": "year-on-year increase in zero-tariff imports",
-          "period": "past year (since Dec 18, 2025)",
-          "source": "Hainan Free Trade Port comprehensive zero-tariff policy",
-          "retrieved": "2026-12-19"
-        },
-        {
-          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
-          "articleNum": 537,
-          "value": "5.76 billion U.S. dollars",
-          "unit": "equivalent of zero-tariff imports",
-          "period": "past year (since Dec 18, 2025)",
-          "source": "Hainan Free Trade Port comprehensive zero-tariff policy",
-          "retrieved": "2026-12-19"
-        }
-      ],
-      "articleNums": [
-        537
-      ],
-      "articleSlugs": [
-        "hainan-ftp-30-percent-value-added-duty-free-mainland-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "hainan-free-trade-port-special-customs-operations",
-      "source": "Hainan Free Trade Port special customs operations",
-      "figures": [
-        {
-          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
-          "articleNum": 537,
-          "value": "30 percent",
-          "unit": "value-added threshold",
-          "period": "ongoing policy",
-          "source": "Hainan Free Trade Port special customs operations",
-          "retrieved": "2026-12-19"
-        },
-        {
-          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
-          "articleNum": 537,
-          "value": "1.03 billion yuan",
-          "unit": "domestic sales facilitated",
-          "period": "past year (since Dec 18, 2025)",
-          "source": "Hainan Free Trade Port special customs operations",
-          "retrieved": "2026-12-19"
-        },
-        {
-          "articleSlug": "hainan-ftp-30-percent-value-added-duty-free-mainland-2026",
-          "articleNum": 537,
-          "value": "61.36 million yuan",
-          "unit": "import duties saved",
-          "period": "past year (since Dec 18, 2025)",
-          "source": "Hainan Free Trade Port special customs operations",
-          "retrieved": "2026-12-19"
-        }
-      ],
-      "articleNums": [
-        537
-      ],
-      "articleSlugs": [
-        "hainan-ftp-30-percent-value-added-duty-free-mainland-2026"
       ],
       "modelOutput": false
     },
@@ -5623,6 +5364,37 @@
       ],
       "articleSlugs": [
         "china-accounting-15th-five-year-plan-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "adora-cruises-via-china-daily",
+      "source": "Adora Cruises via China Daily",
+      "figures": [
+        {
+          "articleSlug": "adora-flora-city-guangzhou-cruise-2027-voyages",
+          "articleNum": 538,
+          "value": "more than 50",
+          "unit": "international voyages from Guangzhou in 2027",
+          "period": "2027",
+          "source": "Adora Cruises via China Daily",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "articleSlug": "adora-flora-city-guangzhou-cruise-2027-voyages",
+          "articleNum": 538,
+          "value": "nearly 20",
+          "unit": "voyages from Hong Kong in 2027",
+          "period": "2027",
+          "source": "Adora Cruises via China Daily",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "articleNums": [
+        538
+      ],
+      "articleSlugs": [
+        "adora-flora-city-guangzhou-cruise-2027-voyages"
       ],
       "modelOutput": false
     },
@@ -6395,6 +6167,37 @@
       "modelOutput": false
     },
     {
+      "id": "guangzhou-s-15th-five-year-plan-for-marine-economy",
+      "source": "Guangzhou's 15th Five-Year Plan for marine economy",
+      "figures": [
+        {
+          "articleSlug": "adora-flora-city-guangzhou-cruise-2027-voyages",
+          "articleNum": 538,
+          "value": "370,000",
+          "unit": "annual cruise passenger throughput target by 2030",
+          "period": "by 2030",
+          "source": "Guangzhou's 15th Five-Year Plan for marine economy",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "articleSlug": "adora-flora-city-guangzhou-cruise-2027-voyages",
+          "articleNum": 538,
+          "value": "103,000",
+          "unit": "cruise passenger throughput in 2025",
+          "period": "2025",
+          "source": "Guangzhou's 15th Five-Year Plan for marine economy",
+          "retrieved": "2026-12-21"
+        }
+      ],
+      "articleNums": [
+        538
+      ],
+      "articleSlugs": [
+        "adora-flora-city-guangzhou-cruise-2027-voyages"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "ministry-of-commerce",
       "source": "Ministry of Commerce",
       "figures": [
@@ -6422,37 +6225,6 @@
       ],
       "articleSlugs": [
         "china-asean-fta-3-0-upgrade-protocol-december-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "ministry-of-finance-gacc-sta",
-      "source": "Ministry of Finance / GACC / STA",
-      "figures": [
-        {
-          "articleSlug": "pingtan-ftz-import-tax-exemption-2027",
-          "articleNum": 530,
-          "value": "财关税〔2026〕35号",
-          "unit": "document number",
-          "period": "issued 30 November 2026",
-          "source": "Ministry of Finance / GACC / STA",
-          "retrieved": "2026-12-12"
-        },
-        {
-          "articleSlug": "pingtan-ftz-import-tax-exemption-2027",
-          "articleNum": 530,
-          "value": "财关税〔2013〕62号",
-          "unit": "superseded document number",
-          "period": "repealed from 1 January 2027",
-          "source": "Ministry of Finance / GACC / STA",
-          "retrieved": "2026-12-12"
-        }
-      ],
-      "articleNums": [
-        530
-      ],
-      "articleSlugs": [
-        "pingtan-ftz-import-tax-exemption-2027"
       ],
       "modelOutput": false
     },
@@ -6521,72 +6293,6 @@
       "modelOutput": false
     },
     {
-      "id": "mofcom-announcement-2025-no-87-cited-in-notice-2026",
-      "source": "MOFCOM announcement 2025 No. 87, cited in notice 商救济进一函〔2026〕58号",
-      "figures": [
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-tariff-october-2026",
-          "articleNum": 44,
-          "value": "2025 年第 87 号",
-          "unit": "instrument number setting the safeguard quota and surcharge rule",
-          "period": "in force for 2026 safeguard execution",
-          "source": "MOFCOM announcement 2025 No. 87, cited in notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-10-19"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-october-2026",
-          "articleNum": 72,
-          "value": "2025 年第 87 号",
-          "unit": "the safeguard announcement that sets the country quota and the surcharge rule",
-          "period": "in force for 2026",
-          "source": "MOFCOM Announcement 2025 No. 87, cited in notice 商救济进一函〔2026〕58号",
-          "retrieved": "2026-11-01"
-        }
-      ],
-      "articleNums": [
-        44,
-        72
-      ],
-      "articleSlugs": [
-        "china-brazil-beef-safeguard-55-percent-tariff-october-2026",
-        "china-brazil-beef-safeguard-55-percent-trigger-october-2026"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "mofcom-announcement-no-87-of-2025",
-      "source": "MOFCOM Announcement No. 87 of 2025",
-      "figures": [
-        {
-          "articleSlug": "china-brazil-beef-55-percent-tariff-trigger-october-2026",
-          "articleNum": 87,
-          "value": "2025 年第 87 号",
-          "unit": "MOFCOM announcement number setting the quota",
-          "period": "2025",
-          "source": "MOFCOM Announcement No. 87 of 2025",
-          "retrieved": "2026-11-08"
-        },
-        {
-          "articleSlug": "china-brazil-beef-safeguard-55-percent-trigger-2026",
-          "articleNum": 55,
-          "value": "2025 年第 87 号",
-          "unit": "instrument number setting the safeguard quota and surcharge rule",
-          "period": "in force for 2026 safeguard administration",
-          "source": "MOFCOM Announcement No. 87 of 2025",
-          "retrieved": "2026-10-29"
-        }
-      ],
-      "articleNums": [
-        55,
-        87
-      ],
-      "articleSlugs": [
-        "china-brazil-beef-55-percent-tariff-trigger-october-2026",
-        "china-brazil-beef-safeguard-55-percent-trigger-2026"
-      ],
-      "modelOutput": false
-    },
-    {
       "id": "national-bureau-of-statistics-of-china-industrial-enterprise",
       "source": "National Bureau of Statistics of China, industrial enterprise profits for January to August 2026",
       "figures": [
@@ -6614,37 +6320,6 @@
       ],
       "articleSlugs": [
         "china-industrial-profits-q4-supply-chain"
-      ],
-      "modelOutput": false
-    },
-    {
-      "id": "national-development-and-reform-commission-ndrc-price-adjust",
-      "source": "National Development and Reform Commission (NDRC) price adjustment announcement",
-      "figures": [
-        {
-          "articleSlug": "china-fuel-price-cut-november-12-2026-per-tonne",
-          "articleNum": 103,
-          "value": "645元",
-          "unit": "yuan per tonne (gasoline standard product)",
-          "period": "effective from 24:00 on November 12, 2026",
-          "source": "National Development and Reform Commission (NDRC) price adjustment announcement",
-          "retrieved": "2026-11-13"
-        },
-        {
-          "articleSlug": "china-fuel-price-cut-november-12-2026-per-tonne",
-          "articleNum": 103,
-          "value": "625元",
-          "unit": "yuan per tonne (diesel standard product)",
-          "period": "effective from 24:00 on November 12, 2026",
-          "source": "National Development and Reform Commission (NDRC) price adjustment announcement",
-          "retrieved": "2026-11-13"
-        }
-      ],
-      "articleNums": [
-        103
-      ],
-      "articleSlugs": [
-        "china-fuel-price-cut-november-12-2026-per-tonne"
       ],
       "modelOutput": false
     },

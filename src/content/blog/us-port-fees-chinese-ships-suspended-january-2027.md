@@ -83,6 +83,8 @@ Three consequences, and the third is the one that costs money.
 
 > Also read: [China's logistics plan targets 13.1 percent of GDP by 2030](/blog/china-logistics-cost-gdp-13-1-percent-2030/)
 
+> Also read: [Adora Flora City to run 50+ Guangzhou cruises in 2027: what](/blog/adora-flora-city-guangzhou-cruise-2027-voyages/)
+
 ## For you
 
 **If you are an importer booking ocean freight.** Ask for the port call date, not the departure date. A booking through [a freight index linked contract](/blog/container-freight-index-publisher-change-2026/) will not show you this boundary; the calendar will.
