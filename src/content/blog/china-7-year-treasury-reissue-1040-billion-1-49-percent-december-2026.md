@@ -94,7 +94,7 @@ For an importer negotiating payment terms with a Chinese supplier, the reissue i
 
 The practical step is to watch the secondary market yield of the 7-year tranche after the listing on 14 December 2026. If the yield stays near 1.49%, the reissue was absorbed without pushing borrowing costs up. If the yield rises, the reissue has tightened liquidity and suppliers will face slightly higher financing costs. The notice does not state which outcome will occur.
 
-For context on how China's borrowing costs relate to trade finance, see [China's 91-day discount treasury bill of December](/blog/china-91-day-discount-treasury-december-2026-yield/) and [China to auction 600 billion yuan of 91-day discount](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/). For the broader trade environment, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
+For context on how China's borrowing costs relate to trade finance, see China's 91-day discount treasury bill of December and [China to auction 600 billion yuan of 91-day discount](/blog/china-91-day-discount-treasury-600-billion-yuan-december-2026/). For the broader trade environment, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/).
 
 ## How confident
 
