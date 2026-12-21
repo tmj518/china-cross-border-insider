@@ -119,6 +119,28 @@ const scopeProblems = nestedScopeScan().length;
  * 623ffcf within a minute of the push. Running the cheap gates locally is the difference between finding that
  * on this machine and finding it in a notification. The slow ones (network, browser) stay in CI.
  */
+/*
+ * SYNTAX CHECK - every tool must at least load.
+ *
+ * 2026-12-21: a literal triple-backtick went into a prompt template in tools/cloud-executor.mjs. The file failed to
+ * parse, every writer attempt died before writing, and the day went WRITE-FAILED three attempts in a row. The
+ * content gates check articles; nothing checked whether the tools themselves load. This does, for every .mjs.
+ */
+{
+  const { readdirSync } = await import("node:fs");
+  const { join: j } = await import("node:path");
+  const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(j(dir, e.name)) : e.name.endsWith(".mjs") ? [j(dir, e.name)] : []);
+  const toolsDir = j(ROOT, "tools");
+  let bad = 0;
+  for (const f of walk(toolsDir)) {
+    try { execFileSync(process.execPath, ["--check", f], { stdio: "pipe", timeout: 20000 }); }
+    catch (e) { bad++; console.log("  ✗ syntax " + f.replace(ROOT + "\\", "") + " - " + String(e.stderr ?? e.message).split("\n")[0].slice(0, 100)); }
+  }
+  if (bad) { console.log("  " + bad + " tool(s) do not parse - fix before pushing"); process.exitCode = 1; }
+  else console.log("  ok   syntax " + "every tool parses");
+}
+
 const FAST_GATES = [
   ["tools/qa-check.mjs", "--all"],
   ["tools/link-check.mjs"],
