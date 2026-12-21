@@ -105,7 +105,7 @@ For importers with in-transit cargo, the safe assumption is that the controls ap
 
 The market data puts the scale of the exposure in context. Global shipments are expected to exceed 90,000 units in 2026, up from 46,000 in 2025. The first half of 2026 alone saw about 35,000 units shipped. If the controls slow the export pipeline, the effect on delivery times will be felt across the market, not just on individual orders.
 
-For related trade policy context, see [Section 301 exclusions extended to January 9, 2027: what importers must re-check](/blog/section-301-exclusions-extended-january-2027/) and [China-ASEAN FTA 3.0 takes effect 1 December](/blog/china-asean-fta-3-0-december-2026-legal-rules-alignment/). For the broader robotics supply chain, see [Shenzhen's robot 6S stores draw foreign buyers during APEC](/blog/shenzhen-longgang-ai-robot-6s-store-foreign-buyers-2026/).
+For related trade policy context, see [Section 301 exclusions extended to January 9, 2027: what importers must re-check](/blog/section-301-exclusions-extended-january-2027/) and China-ASEAN FTA 3.0 takes effect 1 December. For the broader robotics supply chain, see [Shenzhen's robot 6S stores draw foreign buyers during APEC](/blog/shenzhen-longgang-ai-robot-6s-store-foreign-buyers-2026/).
 
 ## How confident
 
