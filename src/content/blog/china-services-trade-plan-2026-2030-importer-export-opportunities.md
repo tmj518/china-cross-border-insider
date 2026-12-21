@@ -114,7 +114,7 @@ For an importer of goods, the services trade plan changes the logistics picture.
 
 The directional cost consequence is this: expect more service providers entering the Chinese market, more competition in knowledge-intensive services, and more demand for foreign services. The plan does not state a price change for any specific service. The figures show the market size and growth rate.
 
-For context on China's trade flows, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/) and [CIIE 2026 closes with $85.45 billion in intended deals](/blog/china-import-expo-85-billion-deals-2026/). For the regional trade framework, see [China-ASEAN FTA 3.0 takes effect 1 December](/blog/china-asean-fta-3-0-december-2026-legal-rules-alignment/).
+For context on China's trade flows, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/) and [CIIE 2026 closes with $85.45 billion in intended deals](/blog/china-import-expo-85-billion-deals-2026/). For the regional trade framework, see China-ASEAN FTA 3.0 takes effect 1 December.
 
 ## How confident
 
