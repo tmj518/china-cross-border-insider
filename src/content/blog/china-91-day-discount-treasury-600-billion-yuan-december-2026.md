@@ -105,7 +105,7 @@ For an importer holding yuan, the auction is also a benchmark. The 91-day discou
 
 The practical step for an importer is to check the financing calendar. If your trade credit renews in December, January or February, the auction's settlement on 3 December is a liquidity event that precedes your renewal. If your credit renews in March, the maturity of these bonds on 4 March is a liquidity release that precedes your renewal. The direction of the effect is the same: December through February is tighter, March is looser.
 
-For context on how China's financial and trade systems interact, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/) and [China's logistics plan targets 13.1 percent of GDP by 2030](/blog/china-logistics-cost-gdp-13-1-percent-2030/). For the broader trade policy environment, see [China-ASEAN FTA 3.0 takes effect 1 December](/blog/china-asean-fta-3-0-december-2026-legal-rules-alignment/).
+For context on how China's financial and trade systems interact, see [China's imports rose 23.6% in the first ten months of 2026](/blog/china-foreign-trade-first-ten-months-2026-import-growth/) and [China's logistics plan targets 13.1 percent of GDP by 2030](/blog/china-logistics-cost-gdp-13-1-percent-2030/). For the broader trade policy environment, see China-ASEAN FTA 3.0 takes effect 1 December.
 
 ## How confident
 
