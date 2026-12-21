@@ -177,7 +177,7 @@ The announcement was published on 9 October 2026 and the measure takes effect 30
 
 ### Is this the same as the European Union steel measures?
 
-It uses the same instrument in a different jurisdiction. The European Union runs anti-dumping and countervailing measures on Chinese steel under its own regulations, and the [per-tonne cost of those](/blog/eu-cbam-vs-steel-safeguard-duty-per-tonne-2026/) has to be modelled separately because the bases differ — the EU's carbon border adjustment sits alongside its safeguard, while this EAEU measure is a straightforward ad valorem duty on CIF. A seller shipping to both markets carries both, and neither offsets the other.
+It uses the same instrument in a different jurisdiction. The European Union runs anti-dumping and countervailing measures on Chinese steel under its own regulations, and the per-tonne cost of those has to be modelled separately because the bases differ — the EU's carbon border adjustment sits alongside its safeguard, while this EAEU measure is a straightforward ad valorem duty on CIF. A seller shipping to both markets carries both, and neither offsets the other.
 
 ### Why are the rates unchanged after twelve years?
 
