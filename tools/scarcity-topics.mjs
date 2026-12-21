@@ -83,7 +83,18 @@ for (const q of new Set([...demand.keys(), ...gap.keys()])) {
   const longTail = Math.min(words, 8);
   const rare = MODIFIER.test(q) ? 12 : 0;
   const headPenalty = words <= 3 ? -10 : 0;
-  const score = d * 2 + g + (/(china|import|export|customs)/.test(q) ? 3 : 0) + longTail + rare + headPenalty;
+  /*
+   * WHAT THE INDEX SHOWED.
+   *
+   * On 2026-12-21 the 49 indexed articles were classified: 30 of 48 carried a trade-remedy or cost question
+   * (anti-dumping, countervailing, safeguard, tariff quota, rebate, customs fee). The December articles Google
+   * ignored were policy digests - treasury auctions, accounting plans, metaverse standards. A page that tells a
+   * buyer what something costs is the kind this site can win; a page that summarises a plan is not.
+   */
+  const COMMERCIAL = /\b(anti-?dumping|countervailing|safeguard|tariff|duty|duties|quota|rebate|refund|customs fee|per tonne|per kg|surcharge|deposit|vat|export tax|import tax|landed cost)\b/;
+  const POLICY_DIGEST = /\b(five-year|15th|treasury|auction|metaverse|standard|guideline|opinion|strategy|accounting plan|disclosure|digital human|robot standard)\b/;
+  const intent = COMMERCIAL.test(q) ? 10 : POLICY_DIGEST.test(q) ? -8 : 0;
+  const score = d * 2 + g + intent + (/(china|import|export|customs)/.test(q) ? 3 : 0) + longTail + rare + headPenalty;
   scored.push({ query: q, slug, demand: d, impressions: g, score });
 }
 scored.sort((a, b) => b.score - a.score);
