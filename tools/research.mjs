@@ -735,6 +735,24 @@ behind, choose what they do support.
 `
   : "";
 
+/*
+ * WHAT PEOPLE ACTUALLY TYPE, BEFORE THE MODEL GUESSES.
+ *
+ * tools/scarcity-topics.mjs scores autocomplete demand against the cost question and writes
+ * data/scarcity-topics.json. Until 2026-12-21 nothing read that file: the scorer ran after the orchestrator and the
+ * researcher never looked at it. The 48 indexed articles were mostly trade-remedy and cost questions; the December
+ * ones Google ignored were policy digests. This puts the commercial candidates in front of the choice.
+ */
+const SCARCE = (() => {
+  try {
+    const p = join(ROOT, "data", "scarcity-topics.json");
+    if (!existsSync(p)) return "";
+    const j = JSON.parse(readFileSync(p, "utf8"));
+    const top = (j.topics ?? []).slice(0, 12).map((t) => "  - " + t.query).join("\n");
+    return top ? "\n\nSCARCE TOPICS - what people actually type, scored for cost intent.\nIf the archived documents support one of these, choose it; if none fits, ignore this list and choose the strongest cost subject from the documents.\n" + top + "\n" : "";
+  } catch { return ""; }
+})();
+
 const prompt = `You are choosing today's subject for Landed Math, an English site that turns official
 documents into per-unit cost consequences for importers.
 
@@ -851,7 +869,7 @@ for (let attempt = 1; attempt <= PROPOSAL_ATTEMPTS; attempt++) {
       "You select subjects for a trade-cost publication from documents supplied to you. You quote only " +
       "from those documents and you say so when they do not support an article. You never supply a " +
       "number that is not literally in a document you were given.",
-    messages: [{ role: "user", content: prompt + (TOPIC ? "\n\nDEMAND EVIDENCE FROM SEARCH CONSOLE\n\n" + TOPIC + "\n\nWrite about this. People have already typed it and this site has no page that answers it. The figures must still come from the documents above - if they do not carry a number for it, propose the closest subject the documents do support and say so." : "") + retryNote }],
+    messages: [{ role: "user", content: prompt + SCARCE + (TOPIC ? "\n\nDEMAND EVIDENCE FROM SEARCH CONSOLE\n\n" + TOPIC + "\n\nWrite about this. People have already typed it and this site has no page that answers it. The figures must still come from the documents above - if they do not carry a number for it, propose the closest subject the documents do support and say so." : "") + retryNote }],
     maxTokens: 8192,
   });
 
