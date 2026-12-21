@@ -566,7 +566,7 @@ Also required:
 - FIGURE VALUE FORMAT: every figure's value must be a number with a unit - digits, a percentage, a date
   or a currency amount (e.g. "99,512.5", "10%", "2027-01-01"). Never put a sentence, a document title or an
   attachment name in a value field. If the only wording you have is a phrase, quote it in the body instead.
-- CALCULATION BLOCK: the "How we calculated this" section carries the arithmetic in a fenced code block (```text),
+- CALCULATION BLOCK: the "How we calculated this" section carries the arithmetic in a fenced code block (a triple-backtick text block),
   with the numbers and the operations on separate lines. A section without the fenced block fails the gate.
 - A total you derive rather than read is an assumption. State the assumption in the same sentence, give the bound
   (what the figure is if the assumption fails), and never present the sum as the price.
