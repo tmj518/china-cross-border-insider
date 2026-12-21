@@ -204,4 +204,4 @@ For the paperwork and the cost in one place, see China's manufacturing PMI edges
 
 For the paperwork and the cost in one place, see China's top political advisor accompanies DPRK top leader on visit to Tianjin.
 
-For the paperwork and the cost in one place, see [World's largest FTP further fueling China's opening-up drive](/guide/world-s-largest-ftp-further-fueling-china-s-opening-up-drive/).
+For the paperwork and the cost in one place, see World's largest FTP further fueling China's opening-up drive.
