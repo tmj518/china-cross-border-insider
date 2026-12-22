@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -4707,6 +4707,46 @@
       ],
       "articleSlugs": [
         "china-container-suitability-check-frozen-food-export-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "shanghai-court",
+      "source": "Shanghai court",
+      "figures": [
+        {
+          "articleSlug": "china-cross-border-ecommerce-smuggling-crackdown-2026",
+          "articleNum": 540,
+          "value": "67 million yuan",
+          "unit": "evaded taxes",
+          "period": "2017 to March 2020",
+          "source": "Shanghai court",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "articleSlug": "china-cross-border-ecommerce-smuggling-crackdown-2026",
+          "articleNum": 540,
+          "value": "10 million yuan",
+          "unit": "fine imposed on one company",
+          "period": "August 2021",
+          "source": "Shanghai court",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "articleSlug": "china-cross-border-ecommerce-smuggling-crackdown-2026",
+          "articleNum": 540,
+          "value": "8 million yuan",
+          "unit": "fine imposed on another company",
+          "period": "August 2021",
+          "source": "Shanghai court",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "articleNums": [
+        540
+      ],
+      "articleSlugs": [
+        "china-cross-border-ecommerce-smuggling-crackdown-2026"
       ],
       "modelOutput": false
     },

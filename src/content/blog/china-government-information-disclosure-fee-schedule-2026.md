@@ -119,6 +119,8 @@ For related cost arithmetic on Chinese trade policy, see [China's imports rose 2
 
 **What would change my mind.** A second document from the General Office of the State Council stating a fee for applications beyond the 30th, or an explicit rule on whether per-item and per-page charges combine, would refine the arithmetic. A published example of a fee notice showing the delivery method and the exact start date of the 20-working-day period would complete the operational picture. Without those documents, the figures here rest on the single fee measures document.
 
+> Also read: [China's cross-border e-commerce smuggling crackdown: what](/blog/china-cross-border-ecommerce-smuggling-crackdown-2026/)
+
 ## For you
 
 - **Importers requesting customs rulings:** file each ruling request as a separate application and track the monthly count; the 11th request in a calendar month costs 100 yuan per item, so batch your research questions into fewer, larger requests.

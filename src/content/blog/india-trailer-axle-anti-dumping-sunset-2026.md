@@ -97,6 +97,8 @@ For readers tracking how other jurisdictions structure per-unit and per-value du
 
 **What would change my mind.** A published Indian customs notification setting out the operative assessment rules, or a clarification on in-transit cargo and the treatment of declarations made around 22 October 2026, would settle the open points. A second producer granted an individual rate below USD 0.31 per kilogram would change the sourcing arithmetic for buyers of that producer's axles.
 
+> Also read: [China's cross-border e-commerce smuggling crackdown: what](/blog/china-cross-border-ecommerce-smuggling-crackdown-2026/)
+
 ## For you
 
 - **Importers of non-Fuwa Chinese axles:** add USD 0.31 per kilogram to the landed cost of every shipment for five years from 22 October 2026, and put that figure against the cost of qualifying a new supplier before the next order.

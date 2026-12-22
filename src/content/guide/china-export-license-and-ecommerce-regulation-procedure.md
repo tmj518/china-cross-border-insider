@@ -76,6 +76,8 @@ For the same question approached from another angle, see [china services trade p
 
 For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
 
+For the same question approached from another angle, see [china cross border ecommerce smuggling crackdown](/blog/china-cross-border-ecommerce-smuggling-crackdown-2026/).
+
 ## What this means for a purchase order
 
 Before confirming an order with a Chinese seller, ask for the business licence and check that its scope covers the goods. Then ask which of the two regimes applies: goods leaving China, goods sold inside China, or both. A seller who answers only the first question has not answered the second, and the gap surfaces at the port or at the platform, not at the negotiation.
