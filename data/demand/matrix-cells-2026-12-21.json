@@ -34,7 +34,9 @@
       "directionMix": {
         "within-china": 37,
         "into-china": 1
-      }
+      },
+      "produced": "taken",
+      "producedAt": "2026-12-22"
     },
     {
       "moment": "arrive",
