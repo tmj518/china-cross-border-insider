@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T07:20:23.349Z",
+  "at": "2026-12-22T07:20:22.725Z",
   "days": 90,
   "gsc": true,
   "plan": [
@@ -276,45 +276,6 @@
       }
     },
     {
-      "slug": "world-s-largest-ftp-further-fueling-china-s-opening-up-drive",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "World's largest FTP further fueling China's opening-up drive",
-      "query": "World's largest FTP further fueling China's opening-up drive",
-      "status": "queued",
-      "evidence": "demand matrix: \"World's largest FTP further fueling China's opening-up drive\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "World's",
-        "largest",
-        "further",
-        "fueling",
-        "China's"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
       "slug": "china-unveils-standards-roadmap-for-humanoid-robot-industry",
       "topic": "residence",
       "audience": [
@@ -375,6 +336,45 @@
         "wearables",
         "China",
         "bolster"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "HK, Macao SARs chief executives pay duty visits to Beijing",
+      "query": "HK, Macao SARs chief executives pay duty visits to Beijing",
+      "status": "queued",
+      "evidence": "demand matrix: \"HK, Macao SARs chief executives pay duty visits to Beijing\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Macao",
+        "SARs",
+        "chief",
+        "executives",
+        "duty"
       ],
       "facts": [],
       "mustSay": [],
