@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-23T01:21:17.088Z",
+  "runId": "51217390605",
+  "route": "fallback",
+  "verdict": "PUBLISHED",
+  "article": "flourishing-smart-wearables-in-china-bolster-health-monitoring",
+  "seconds": 18,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0021
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [
+    "published /guide/flourishing-smart-wearables-in-china-bolster-health-monitoring/ from the queue"
+  ],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "2 candidate(s)"
+    },
+    {
+      "name": "grounding flourishing-smart-wearables-in-china-bolster-health-monitoring",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates flourishing-smart-wearables-in-china-bolster-health-monitoring",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build flourishing-smart-wearables-in-china-bolster-health-monitoring",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "adora-flora-city-guangzhou-cruise-2027-voyages, beidou-terminal-devices-china-2026-importer-tracking"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/flourishing-smart-wearables-in-china-bolster-health-monitoring/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}

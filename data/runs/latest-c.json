@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-21T07:20:45.022Z",
-  "runId": "50750307421",
-  "route": "c",
+  "at": "2026-12-23T01:21:17.088Z",
+  "runId": "51217390605",
+  "route": "fallback",
   "verdict": "PUBLISHED",
-  "article": "world-s-largest-ftp-further-fueling-china-s-opening-up-drive",
-  "seconds": 22,
+  "article": "flourishing-smart-wearables-in-china-bolster-health-monitoring",
+  "seconds": 18,
   "usage": {
     "calls": 2,
     "failed": 0,
@@ -14,7 +14,7 @@
     "volces"
   ],
   "reasons": [
-    "published /guide/world-s-largest-ftp-further-fueling-china-s-opening-up-drive/ from the queue"
+    "published /guide/flourishing-smart-wearables-in-china-bolster-health-monitoring/ from the queue"
   ],
   "steps": [
     {
@@ -25,20 +25,20 @@
     {
       "name": "queue",
       "ok": true,
-      "detail": "3 candidate(s)"
+      "detail": "2 candidate(s)"
     },
     {
-      "name": "grounding world-s-largest-ftp-further-fueling-china-s-opening-up-drive",
+      "name": "grounding flourishing-smart-wearables-in-china-bolster-health-monitoring",
       "ok": true,
       "detail": "procedural, no figures"
     },
     {
-      "name": "gates world-s-largest-ftp-further-fueling-china-s-opening-up-drive",
+      "name": "gates flourishing-smart-wearables-in-china-bolster-health-monitoring",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build world-s-largest-ftp-further-fueling-china-s-opening-up-drive",
+      "name": "build flourishing-smart-wearables-in-china-bolster-health-monitoring",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
@@ -50,7 +50,7 @@
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/world-s-largest-ftp-further-fueling-china-s-opening-up-drive/"
+      "detail": "/guide/flourishing-smart-wearables-in-china-bolster-health-monitoring/"
     }
   ],
   "researchLog": [
