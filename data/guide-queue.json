@@ -4860,7 +4860,46 @@
         "pageImpressions": 0,
         "pagePosition": null
       }
+    },
+    {
+      "slug": "ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
+      "query": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
+      "status": "queued",
+      "evidence": "demand matrix: \"AI for all: China's open-source models, smart solutions fuel development of developing countries\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "all:",
+        "China's",
+        "open-source",
+        "models,",
+        "smart"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
     }
   ],
-  "updatedAt": "2026-12-22T07:20:21.902Z"
+  "updatedAt": "2026-12-23T07:20:33.733Z"
 }

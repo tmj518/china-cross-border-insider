@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T07:20:22.725Z",
+  "at": "2026-12-23T07:20:34.491Z",
   "days": 90,
   "gsc": true,
   "plan": [
@@ -315,45 +315,6 @@
       }
     },
     {
-      "slug": "flourishing-smart-wearables-in-china-bolster-health-monitoring",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Flourishing smart wearables in China bolster health monitoring",
-      "query": "Flourishing smart wearables in China bolster health monitoring",
-      "status": "queued",
-      "evidence": "demand matrix: \"Flourishing smart wearables in China bolster health monitoring\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Flourishing",
-        "smart",
-        "wearables",
-        "China",
-        "bolster"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
       "slug": "hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
       "topic": "residence",
       "audience": [
@@ -375,6 +336,45 @@
         "chief",
         "executives",
         "duty"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
+      "query": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
+      "status": "queued",
+      "evidence": "demand matrix: \"AI for all: China's open-source models, smart solutions fuel development of developing countries\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "all:",
+        "China's",
+        "open-source",
+        "models,",
+        "smart"
       ],
       "facts": [],
       "mustSay": [],
