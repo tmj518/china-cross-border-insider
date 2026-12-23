@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T23:21:14.156Z",
+  "at": "2026-12-23T23:21:13.080Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "97 previous run(s), last 2026-12-21T23:21:25.345Z (PUBLISHED-DEGRADED)"
+      "detail": "98 previous run(s), last 2026-12-22T23:21:14.156Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "2 of 15 net-new this week"
+      "detail": "3 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,12 +28,12 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-cross-border-ecommerce-smuggling-crackdown-2026, 8 verified figure(s)"
+      "detail": "proposed shanghai-opc-ai-token-subsidy-2026, 4 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "4 sourced figure(s)"
     },
     {
       "name": "inbound precheck",
@@ -43,22 +43,22 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-cross-border-ecommerce-smuggling-crackdown-2026.md"
+      "detail": "draft at /data/drafts/shanghai-opc-ai-token-subsidy-2026.md"
     },
     {
       "name": "reviewer",
       "ok": true,
-      "detail": "APPROVED: L5 11 issue(s), 11 with a citation"
+      "detail": "APPROVED: L5 2 issue(s), 2 with a citation"
     },
     {
       "name": "reviewer",
       "ok": true,
-      "detail": "11 objection(s), advisory only - publishing"
+      "detail": "2 objection(s), advisory only - publishing"
     },
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/china-cross-border-ecommerce-smuggling-crackdown-2026.md"
+      "detail": "staged at src/content/blog/shanghai-opc-ai-token-subsidy-2026.md"
     },
     {
       "name": "registry",
@@ -78,75 +78,71 @@
   ],
   "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "reviewer: 11 objection(s), advisory - published anyway"
+    "reviewer: 2 objection(s), advisory - published anyway"
   ],
-  "article": "china-cross-border-ecommerce-smuggling-crackdown-2026",
+  "article": "shanghai-opc-ai-token-subsidy-2026",
   "commit": null,
   "usage": {
-    "calls": 9,
-    "failed": 2,
-    "usd": 0.0229,
-    "promptTokens": 98849,
-    "completionTokens": 12982
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0375,
+    "promptTokens": 101901,
+    "completionTokens": 9036
   },
   "route": "script",
   "categoryActivity": {
     "logistics": 1,
     "sourcing": 0,
-    "trade-policy": 0,
+    "trade-policy": 1,
     "supply-chain": 1,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    globaltimes-china-article    14002B  article archived",
-    "  ok    gov-en-article              16364B  article archived",
-    "  ok    gov-en-article              16321B  article archived",
-    "  ok    gov-en-article              16066B  article archived",
-    "  ok    immigration-article         20272B  article archived",
-    "  ok    immigration-article         20306B  article archived",
     "  ok    immigration-article         20199B  article archived",
-    "  ok    safe-article                36603B  article archived",
-    "  ok    safe-article                58842B  article archived",
-    "  ok    safe-article               100558B  article archived",
-    "  ok    mot-article                 27511B  article archived",
-    "  ok    mot-article                 31907B  article archived",
-    "  ok    mot-article                 36024B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-15",
+    "  ok    mot-article                 29480B  article archived",
+    "  ok    mot-article                 37934B  article archived",
+    "  ok    mot-article                 34372B  article archived",
+    "  ok    mofcom-briefing-article     16562B  article archived",
+    "  ok    ndrc-briefing-article        6685B  article archived",
+    "  ok    ndrc-briefing-article        8529B  article archived",
+    "  ok    ndrc-briefing-article        5842B  article archived",
+    "  ok    state-council-policy-article    34375B  article archived",
+    "  ok    state-council-policy-article    25268B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-23",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 1310 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 5022 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1316 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 5036 characters but no document structure, trying the next one",
-    "  stream      : SSE, 1304 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4985 characters but no document structure, trying the next one",
-    "  spent   : ~0.0077  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 974 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4091 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 913 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3678 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 939 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3757 characters but no document structure, trying the next one",
+    "  spent   : ~0.0220  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : china-cross-border-ecommerce-smuggling-crackdown-2026",
-    "  keyword : China cross-border e-commerce smuggling crackdown 2026",
+    "  slug    : shanghai-opc-ai-token-subsidy-2026",
+    "  keyword : Shanghai AI startup token subsidy 2026",
     "  duplicate check: score 0",
-    "  slug    : china-cross-border-ecommerce-smuggling-crackdown-2026",
-    "  keyword : China cross-border e-commerce smuggling crackdown 2026",
+    "  slug    : shanghai-opc-ai-token-subsidy-2026",
+    "  keyword : Shanghai AI startup token subsidy 2026",
     "  category: trade-policy",
-    "  figures : 8",
+    "  figures : 5",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0077",
+    "  spend this run: ~$0.0220",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
   "reviewAdvisory": [
-    "The draft itself states the report does not give the general-trade tax rate, so the 'percentage point or two' saving is an assumed baseline the supplied figures do not contain.",
-    "The tax advantage is never quantified in the figures, and the draft's own confidence section says the saving the companies sought is not stated, so the comparison to 'the tax saving' rests on an assumed rate.",
-    "The 34 million items figure appears in the prose and the confidence section but has no five-part figure record in the figures list, which carries only value, unit, period, source and retrieval date for the yuan amounts.",
-    "The defendant count and the 3-13 year range are numbers used in the prose, table and FAQ with no figure record in the figures list.",
-    "The 10-year-six-month sentence is a number used in the prose, table and FAQ with no figure record in the figures list.",
-    "The two-year suspended sentence is a number used in the prose, table and FAQ with no figure record in the figures list."
+    "The body carries three internal links whose targets are not among the pages this publication has published, so the link check cannot confirm they exist and are not drafts.",
+    "The third FAQ answer runs to roughly 95 words and the first two are within range, but the FAQ carries only three questions, the floor of the range, leaving no margin if any answer is trimmed."
   ],
-  "seconds": 333
+  "seconds": 106
 }

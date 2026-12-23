@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-22T23:21:14.156Z",
+  "lastRun": "2026-12-23T23:21:13.080Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-cross-border-ecommerce-smuggling-crackdown-2026",
-  "runs": 98,
-  "published": 75,
+  "lastArticle": "shanghai-opc-ai-token-subsidy-2026",
+  "runs": 99,
+  "published": 76,
   "lastUsage": {
-    "calls": 9,
-    "failed": 2,
-    "usd": 0.0229,
-    "promptTokens": 98849,
-    "completionTokens": 12982
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0375,
+    "promptTokens": 101901,
+    "completionTokens": 9036
   }
 }

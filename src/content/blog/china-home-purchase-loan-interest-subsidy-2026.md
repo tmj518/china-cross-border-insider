@@ -194,6 +194,8 @@ Funding split: central 90%, local 10% of every subsidy amount above.
 
 The 70% loan-to-value ratio is an assumption of this article. The 1%, 1,000,000 yuan, 120 square metre, 1,500,000 yuan, 90% and 10% figures come from Notice 财金〔2026〕95号.
 
+For the same question approached from another angle, see [shanghai opc ai token subsidy](/blog/shanghai-opc-ai-token-subsidy-2026/).
+
 ## The point
 
 The subsidy is small per home and narrow in scope, and that is the whole story for an importer. At most 10,000 yuan a year, on homes at or below 120 square metres and 1.5 million yuan, for a twelve-month window — it tips marginal buyers toward standard mid-market apartments and leaves the premium end untouched. Plan orders for the standard range into the window and just after it, hold premium lines flat, and do not let a supplier tell you the policy justifies a higher price. For the cost side of the same order, read [China's Factory-Gate Prices Turned Positive, and That Ends the Wait-for-Next-Year Trade](/blog/china-ppi-positive-factory-price-drift/) and [Factory Prices Rose 5.0%, Split 20 Points](/blog/china-producer-price-split-copper-ferrous-2026/), and confirm your supplier's status with [How to Tell a Factory From a Trading Company Before You Wire a Deposit](/blog/how-to-tell-a-factory-from-a-trading-company/) before you commit volume to the window.

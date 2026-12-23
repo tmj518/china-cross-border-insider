@@ -102,6 +102,8 @@ The cost is not in the tariff schedule. It is in the capital you have sunk into 
 
 **What would change my mind.** A published implementing regulation that defines the boundaries of river and lake management areas, or that provides a grandfathering clause for existing structures, would change the risk assessment. A local government notice that names specific logistics or industrial sites for restoration would give a concrete example of enforcement. A clarification that existing construction permits remain valid would reduce the urgency. None of those documents are in the material I have, so the assessment stands on the law's text alone.
 
+> Also read: [Shanghai AI startup token subsidy 2026: 5,000 yuan a month](/blog/shanghai-opc-ai-token-subsidy-2026/)
+
 ## For you
 
 - **Importers with existing warehouses or yards near rivers or lakes:** audit your land-use permits and construction approvals against the new chapter's prohibitions before 22 March 2027. If your site sits on reclaimed land, document its history and prepare for a possible restoration order.

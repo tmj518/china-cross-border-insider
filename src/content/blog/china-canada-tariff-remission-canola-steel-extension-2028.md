@@ -141,6 +141,8 @@ The fourth use is the beef figure. The 500 million Canadian dollars projected fo
 
 > Also read: Hainan's 30% value-added rule: how imported goods processed
 
+> Also read: [Shanghai AI startup token subsidy 2026: 5,000 yuan a month](/blog/shanghai-opc-ai-token-subsidy-2026/)
+
 ## For you
 
 - **Canadian importers of Chinese steel and aluminium:** rebuild the duty line in your landed-cost model to run the remission through 2028 and carry the full duty from 2029, so the cliff is visible in the model rather than discovered at renewal.
