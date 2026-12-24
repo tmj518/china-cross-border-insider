@@ -63,7 +63,7 @@ export const SITE_RULES = [
  * ("world-s-largest-ftp-further-fueling-china-s-opening-up-drive") and wrote a generic procedure under it. Promotional
  * verbs and superlatives are the tell.
  */
-export const NEWS_WIRE = /\b(xi|jinping|premier|foreign ministry|spokesperson|says|said|hails|hail|vivid|showcases|showcase|kicks off|opens|opening ceremony|held|attends|attended|marks|celebrates|amid|documentary|apec|summit|forum|expo|delegation|photo|video|special report|xinhua|willing to|holds lessons|injects impetus|fueling|driving|opening-up|world-s-largest|largest|further|boost|herald|unveil|underlin|highlight|spotlight|ramp up|step up|vow|pledge|champion|pushes|launches|unveils|signals|unlock|paves way)\b/i;
+export const NEWS_WIRE = /\b(xi|jinping|premier|foreign ministry|spokesperson|says|said|hails|hail|vivid|showcases|showcase|kicks off|opens|opening ceremony|held|attends|attended|marks|celebrates|amid|documentary|apec|summit|forum|expo|delegation|photo|video|special report|xinhua|willing to|holds lessons|injects impetus|fueling|driving|opening-up|world-s-largest|largest|further|boost|herald|unveil|underlin|highlight|spotlight|ramp up|step up|vow|pledge|champion|pushes|launches|unveils|signals|unlock|flourishing|bolster|boosting|surging|soaring|booming|spurs|spurred|fosters|unleash|championing|ramp|paves way)\b/i;
 
 export function isNewsTopic(...fields) {
   return NEWS_WIRE.test(fields.filter(Boolean).join(" "));
