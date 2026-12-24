@@ -206,4 +206,4 @@ For the paperwork and the cost in one place, see China's top political advisor a
 
 For the paperwork and the cost in one place, see World's largest FTP further fueling China's opening-up drive.
 
-For the paperwork and the cost in one place, see [Flourishing smart wearables in China bolster health monitoring](/guide/flourishing-smart-wearables-in-china-bolster-health-monitoring/).
+For the paperwork and the cost in one place, see Flourishing smart wearables in China bolster health monitoring.
