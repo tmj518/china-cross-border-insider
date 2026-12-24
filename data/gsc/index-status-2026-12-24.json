@@ -1,13 +1,19 @@
 {
-  "at": "2026-12-24T12:22:05.104Z",
+  "at": "2026-12-24T23:23:45.429Z",
   "site": "sc-domain:landedmath.com",
   "recentDays": 7,
-  "sampled": 5,
+  "sampled": 6,
   "counts": {
     "URL is unknown to Google": 3,
-    "Discovered - currently not indexed": 2
+    "Discovered - currently not indexed": 3
   },
   "rows": [
+    {
+      "url": "https://www.landedmath.com/blog/safe-current-account-fx-rules-february-2027/",
+      "state": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "lastCrawl": ""
+    },
     {
       "url": "https://www.landedmath.com/blog/shanghai-opc-ai-token-subsidy-2026/",
       "state": "URL is unknown to Google",
@@ -16,7 +22,7 @@
     },
     {
       "url": "https://www.landedmath.com/blog/china-cross-border-ecommerce-smuggling-crackdown-2026/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
@@ -28,13 +34,13 @@
     },
     {
       "url": "https://www.landedmath.com/blog/china-wind-turbine-blade-recycling-cost-2027/",
-      "state": "Discovered - currently not indexed",
+      "state": "URL is unknown to Google",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
     {
       "url": "https://www.landedmath.com/blog/hainan-ftp-30-percent-value-added-duty-free-2026/",
-      "state": "URL is unknown to Google",
+      "state": "Discovered - currently not indexed",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     }

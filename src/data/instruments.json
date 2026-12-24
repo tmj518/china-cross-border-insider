@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -3285,6 +3285,64 @@
       ],
       "articleSlugs": [
         "china-water-law-revision-river-lake-management-2027"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "state-administration-of-foreign-exchange-notice-2026-55",
+      "source": "State Administration of Foreign Exchange, Notice 汇发〔2026〕55号",
+      "figures": [
+        {
+          "articleSlug": "safe-current-account-fx-rules-february-2027",
+          "articleNum": 543,
+          "value": "2027 年 2 月 1 日",
+          "unit": "effective date of the notice",
+          "period": "from 1 February 2027",
+          "source": "State Administration of Foreign Exchange, Notice 汇发〔2026〕55号",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "articleSlug": "safe-current-account-fx-rules-february-2027",
+          "articleNum": 543,
+          "value": "50%",
+          "unit": "share of foreign-currency funding for leased assets that must come from foreign-currency debt before a domestic lessor can settle operating-lease rent in foreign currency",
+          "period": "from 1 February 2027",
+          "source": "State Administration of Foreign Exchange, Notice 汇发〔2026〕55号",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "articleSlug": "safe-current-account-fx-rules-february-2027",
+          "articleNum": 543,
+          "value": "9 个边境省区",
+          "unit": "border provinces and regions whose registered firms can net-settle trade receipts and payments with the same counterparty in the neighbouring country",
+          "period": "from 1 February 2027",
+          "source": "State Administration of Foreign Exchange, Notice 汇发〔2026〕55号",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "articleSlug": "safe-current-account-fx-rules-february-2027",
+          "articleNum": 543,
+          "value": "5 件",
+          "unit": "foreign-exchange regulatory documents whose partial clauses are deleted by the notice",
+          "period": "from 1 February 2027",
+          "source": "State Administration of Foreign Exchange, Notice 汇发〔2026〕55号",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "articleSlug": "safe-current-account-fx-rules-february-2027",
+          "articleNum": 543,
+          "value": "2026 年 12 月 19 日",
+          "unit": "date the notice was signed and issued",
+          "period": "issued 19 December 2026",
+          "source": "State Administration of Foreign Exchange, Notice 汇发〔2026〕55号",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "articleNums": [
+        543
+      ],
+      "articleSlugs": [
+        "safe-current-account-fx-rules-february-2027"
       ],
       "modelOutput": false
     },

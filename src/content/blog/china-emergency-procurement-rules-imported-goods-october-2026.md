@@ -183,6 +183,8 @@ From the instrument:
   minimum suppliers       2 or 1
 ```
 
+For the same question approached from another angle, see [safe current account fx rules february](/blog/safe-current-account-fx-rules-february-2027/).
+
 ## The point
 
 The change is about timing, not price. A supplier selling into Chinese government emergency procurement after 1 October 2026 gets a contract signed without the approval queue and collects 40% before shipping, and that is worth roughly 0.6% to 0.8% of contract value in the cost of money on the runs modelled here. The border is untouched: customs, duty and documents work exactly as they did before. Price the prepayment into the offer, plan for the 30% add-on, and keep the file for 15 years.

@@ -169,6 +169,8 @@ opinion-case ceiling = total notifications × 2 percent
 fewer than 14 cases < 667 notifications × 2 percent
 ```
 
+For the same question approached from another angle, see [safe current account fx rules february](/blog/safe-current-account-fx-rules-february-2027/).
+
 ## The point
 
 Before the rules apply on **17 January 2028**, the numbers point to a clear planning rule: expect most EU FDI notifications to close within **15 calendar days**, but reserve time and resources for the **12%** that enter in-depth review. Manufacturing transactions deserve particular attention because they represent **53%** of that higher-risk group.

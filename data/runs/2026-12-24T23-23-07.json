@@ -1,0 +1,163 @@
+{
+  "at": "2026-12-24T23:21:15.105Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "99 previous run(s), last 2026-12-23T23:21:13.080Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "4 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed safe-current-account-fx-rules-february-2027, 5 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "5 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/safe-current-account-fx-rules-february-2027.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): structural gates — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": true,
+      "detail": "draft at /data/drafts/safe-current-account-fx-rules-february-2027.md"
+    },
+    {
+      "name": "reviewer (revision 1)",
+      "ok": true,
+      "detail": "APPROVED: L5 2 issue(s), 2 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "2 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/safe-current-account-fx-rules-february-2027.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
+    }
+  ],
+  "verdict": "PUBLISHED-DEGRADED",
+  "reasons": [
+    "reviewer: 2 objection(s), advisory - published anyway"
+  ],
+  "article": "safe-current-account-fx-rules-february-2027",
+  "commit": null,
+  "usage": {
+    "calls": 16,
+    "failed": 8,
+    "usd": 0.0473,
+    "promptTokens": 112090,
+    "completionTokens": 15483
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 1,
+    "sourcing": 0,
+    "trade-policy": 2,
+    "supply-chain": 1,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  ok    safe-article                58842B  article archived",
+    "  ok    mot-article                 29480B  article archived",
+    "  ok    mot-article                 31649B  article archived",
+    "  ok    mot-article                 33357B  article archived",
+    "  ok    mofcom-briefing-article     16562B  article archived",
+    "  ok    ndrc-briefing-article        5721B  article archived",
+    "  ok    ndrc-briefing-article        6074B  article archived",
+    "  ok    ndrc-briefing-article        6685B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-15",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 1148 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3539 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 978 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2989 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1015 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3197 characters but no document structure, trying the next one",
+    "  spent   : ~0.0209  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : safe-current-account-fx-rules-february-2027",
+    "  keyword : China SAFE current account foreign exchange rules 2027",
+    "  duplicate check: score 0",
+    "  slug    : safe-current-account-fx-rules-february-2027",
+    "  keyword : China SAFE current account foreign exchange rules 2027",
+    "  category: trade-policy",
+    "  figures : 5",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0209",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "reviewAdvisory": [
+    "The build accepts only primary-source, cross-source, own-data or custom-calculation, and the directive's own note says information_gain is one of primary, cross-source, analysis; the declared value is not on the enumerated list the build accepts.",
+    "publishDate is 2026-12-24, so six months out is 2027-06-24 only if counted from the publish date; the draft's own publishDate makes this correct, but the directive's reviewBy rule requires six months from publish and the field is stated as 2027-06-24 against a 2026-12-24 publish date, which is six months and is therefore compliant — no issue."
+  ],
+  "seconds": 112
+}

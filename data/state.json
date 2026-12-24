@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-23T23:21:13.080Z",
+  "lastRun": "2026-12-24T23:21:15.105Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "shanghai-opc-ai-token-subsidy-2026",
-  "runs": 99,
-  "published": 76,
+  "lastArticle": "safe-current-account-fx-rules-february-2027",
+  "runs": 100,
+  "published": 77,
   "lastUsage": {
-    "calls": 13,
-    "failed": 6,
-    "usd": 0.0375,
-    "promptTokens": 101901,
-    "completionTokens": 9036
+    "calls": 16,
+    "failed": 8,
+    "usd": 0.0473,
+    "promptTokens": 112090,
+    "completionTokens": 15483
   }
 }
