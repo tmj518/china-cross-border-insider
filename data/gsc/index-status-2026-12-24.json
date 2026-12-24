@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-24T01:21:35.569Z",
+  "at": "2026-12-24T12:22:05.104Z",
   "site": "sc-domain:landedmath.com",
   "recentDays": 7,
   "sampled": 5,
   "counts": {
-    "URL is unknown to Google": 1,
-    "Discovered - currently not indexed": 4
+    "URL is unknown to Google": 3,
+    "Discovered - currently not indexed": 2
   },
   "rows": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "url": "https://www.landedmath.com/blog/china-cross-border-ecommerce-smuggling-crackdown-2026/",
-      "state": "Discovered - currently not indexed",
+      "state": "URL is unknown to Google",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     },
@@ -34,7 +34,7 @@
     },
     {
       "url": "https://www.landedmath.com/blog/hainan-ftp-30-percent-value-added-duty-free-2026/",
-      "state": "Discovered - currently not indexed",
+      "state": "URL is unknown to Google",
       "verdict": "NEUTRAL",
       "lastCrawl": ""
     }
