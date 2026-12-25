@@ -187,6 +187,28 @@ function check(file) {
     if (!figureValues.length) add("warn", "figure is a measurement", "no figure records");
     else if (!badFigures.length) add("pass", "figure is a measurement", figureValues.length + " value(s) carry a number");
     else add("block", "figure is a measurement", "not a measured value: " + badFigures.slice(0, 2).map((v) => String(v).slice(0, 30)).join(" | "));
+    /*
+     * NUMBER IN PROSE HAS A RECORD.
+     *
+     * 2026-12-25: the reviewer objected for the fourth time to numbers that were used in the prose, the table or the FAQ
+     * and appeared in no figure record - "34 million items", "3-13 years", "261,600 passengers". A warning rather than
+     * a block, because a derived total is legitimate when the calculation block shows the arithmetic. The writer still
+     * sees it in the gate output and the reviewer sees it in the gate report.
+     */
+    if (figurePub >= "2026-12-26") {
+      const bodyText = raw.replace(/^---[\s\S]*?---/, "").replace(/\]\([^)]*\)/g, "]").replace(/https?:\/\/\S+/g, " ");
+      const pool = figureValues.map((v) => String(v).replace(/,/g, "")).join(" | ");
+      const UNIT = /(\d[\d,]*(?:\.\d+)?)\s*(%|percent|percentage points?|billion|million|thousand|yuan|tonnes?|tons?|kilograms?|kg|USD|dollars?|items?|years?|months?|days?|weeks?|companies|people|defendants?|units?|containers?|shipments?|cases?|passengers?|jobs?|workers?)/gi;
+      const unrecorded = [];
+      for (const mm of bodyText.matchAll(UNIT)) {
+        const n = mm[1].replace(/,/g, "");
+        if (/^(19|20)\d\d$/.test(n)) continue;
+        if (pool.includes(n)) continue;
+        if (!unrecorded.includes(mm[0].trim())) unrecorded.push(mm[0].trim());
+      }
+      if (!unrecorded.length) add("pass", "number in prose has a record", "every unit-bearing number matches a figure record or the calculation is shown");
+      else add("warn", "number in prose has a record", "no figure record for: " + unrecorded.slice(0, 5).join(", ") + " - give each a record or show the arithmetic in the calculation block");
+    }
   }
 
   const gain = fmLine("information_gain");
