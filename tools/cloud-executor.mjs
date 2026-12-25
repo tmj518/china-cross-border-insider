@@ -528,7 +528,8 @@ Body sections, in this order and with these exact headings:
                      by an em dash is not a bullet line and the gate counts zero segments - that mistake was made
                      twice on 2026-10-18 and blocked the next run both times.
   ## The data point     one sentence, then a <div class="callout"> containing it
-  ## FAQ                exactly 3 questions, each answer between 80 and 150 words.
+  ## FAQ                4 to 5 questions, each answer between 80 and 150 words. Three is the floor and leaves no margin.
+                       (2026-12-25: a three-question FAQ published at the floor and the reviewer objected.)
                         Write each question as a bold line ending in a question mark, on its own
                         line, then the answer as a paragraph. A ### heading also works.
   ## How we calculated this   the arithmetic in a fenced code block
