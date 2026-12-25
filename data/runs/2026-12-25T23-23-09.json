@@ -1,0 +1,97 @@
+{
+  "at": "2026-12-25T23:21:13.169Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "100 previous run(s), last 2026-12-24T23:21:15.105Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "5 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed china-fuel-price-cut-december-2026, 2 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "2 sourced figure(s)"
+    }
+  ],
+  "verdict": "DUPLICATE-SUBJECT",
+  "reasons": [
+    "the draft's title is a near-duplicate of china-fuel-price-cut-november-12-2026-diesel-per-tonne; a second page on the same event splits the signals"
+  ],
+  "article": null,
+  "commit": null,
+  "usage": null,
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 1,
+    "sourcing": 0,
+    "trade-policy": 3,
+    "supply-chain": 1,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  ok    globaltimes-china-article    12415B  article archived",
+    "  ok    mot-article                 29691B  article archived",
+    "  ok    mot-article                 31878B  article archived",
+    "  ok    mot-article                 35440B  article archived",
+    "  ok    mofcom-briefing-article     16562B  article archived",
+    "  ok    ndrc-briefing-article        5997B  article archived",
+    "  ok    ndrc-briefing-article        5721B  article archived",
+    "  ok    ndrc-briefing-article        6074B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    state-council-policy-article    34375B  article archived",
+    "  ok    state-council-policy-article    25268B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-25",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  stream      : SSE, 420 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 1339 characters but no document structure, trying the next one",
+    "  stream      : SSE, 428 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 1384 characters but no document structure, trying the next one",
+    "  stream      : SSE, 424 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 1349 characters but no document structure, trying the next one",
+    "  spent   : ~0.0072  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : china-fuel-price-cut-december-2026",
+    "  keyword : China fuel price cut December 2026",
+    "  duplicate check: score 0",
+    "  slug    : china-fuel-price-cut-december-2026",
+    "  keyword : China fuel price cut December 2026",
+    "  category: trade-policy",
+    "  figures : 2",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0072",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ]
+}
