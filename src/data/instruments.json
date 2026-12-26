@@ -1514,6 +1514,82 @@
       "modelOutput": false
     },
     {
+      "id": "ministry-of-transport-of-the-people-s-republic-of",
+      "source": "Ministry of Transport of the People's Republic of China (中国交通新闻网)",
+      "figures": [
+        {
+          "articleSlug": "xiaomo-port-vehicle-export-capacity-2026",
+          "articleNum": 545,
+          "value": "10万辆",
+          "unit": "vehicles handled at Xiaomo International Logistics Port in 2026 to date",
+          "period": "2026 year to date, as of 2026-12-25",
+          "source": "Ministry of Transport of the People's Republic of China (中国交通新闻网)",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "articleSlug": "xiaomo-port-vehicle-export-capacity-2026",
+          "articleNum": 545,
+          "value": "5万辆",
+          "unit": "complete vehicles exported through Xiaomo port in 2026 to date",
+          "period": "2026 year to date, as of 2026-12-25",
+          "source": "Ministry of Transport of the People's Republic of China (中国交通新闻网)",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "articleSlug": "xiaomo-port-vehicle-export-capacity-2026",
+          "articleNum": 545,
+          "value": "28条",
+          "unit": "domestic and international shipping routes opened at Xiaomo port",
+          "period": "as of 2026-12-25",
+          "source": "Ministry of Transport of the People's Republic of China (中国交通新闻网)",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "articleSlug": "xiaomo-port-vehicle-export-capacity-2026",
+          "articleNum": 545,
+          "value": "30万辆",
+          "unit": "annual vehicle transport capacity of Xiaomo port phase one",
+          "period": "phase one design capacity, as of 2026-12-25",
+          "source": "Ministry of Transport of the People's Republic of China (中国交通新闻网)",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "articleSlug": "xiaomo-port-vehicle-export-capacity-2026",
+          "articleNum": 545,
+          "value": "100万辆",
+          "unit": "annual vehicle transport capacity of Xiaomo port after phase two opens",
+          "period": "after phase two is completed and operating",
+          "source": "Ministry of Transport of the People's Republic of China (中国交通新闻网)",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "articleSlug": "xiaomo-port-vehicle-export-capacity-2026",
+          "articleNum": 545,
+          "value": "9200车位",
+          "unit": "ro-ro car-carrier berths that phase two can accommodate simultaneously",
+          "period": "after phase two is completed and operating",
+          "source": "Ministry of Transport of the People's Republic of China (中国交通新闻网)",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "articleSlug": "xiaomo-port-vehicle-export-capacity-2026",
+          "articleNum": 545,
+          "value": "450万吨",
+          "unit": "design annual throughput of Xiaomo port phase one",
+          "period": "phase one design capacity, as of 2026-12-25",
+          "source": "Ministry of Transport of the People's Republic of China (中国交通新闻网)",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "articleNums": [
+        545
+      ],
+      "articleSlugs": [
+        "xiaomo-port-vehicle-export-capacity-2026"
+      ],
+      "modelOutput": false
+    },
+    {
       "id": "national-bureau-of-statistics-china-statistical-information",
       "source": "National Bureau of Statistics / China Statistical Information Service, market prices of important production materials",
       "figures": [

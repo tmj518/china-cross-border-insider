@@ -166,6 +166,8 @@ For the same question approached from another angle, see [pingtan free trade por
 
 For the same question approached from another angle, see [hainan ftp 30 percent value added duty free](/blog/hainan-ftp-30-percent-value-added-duty-free-2026/).
 
+For the same question approached from another angle, see [xiaomo port vehicle export capacity](/blog/xiaomo-port-vehicle-export-capacity-2026/).
+
 ## FAQ
 
 ### Is an export duty the same thing as removing an export tax rebate?

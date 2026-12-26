@@ -114,6 +114,8 @@ For context on how China is building out its logistics infrastructure, see [Chin
 
 **What would change my mind.** A document from Adora Cruises or the Nansha port operator stating the exact voyage schedule, load factors, or berth assignments would refine the scale estimate. A document stating port fees or provisioning contracts would turn the directional cost consequence into a priced one. A document from Guangzhou's 15th Five-Year Plan detailing the year-by-year passenger throughput trajectory would clarify how the 2027 schedule fits the 2030 target. Without those documents, the figures here rest on the single China Daily article.
 
+> Also read: [Xiaomo port Shenzhen vehicle export capacity](/blog/xiaomo-port-vehicle-export-capacity-2026/)
+
 ## For you
 
 - **Importers supplying ship stores or provisions to cruise operators:** treat the more than 50 Guangzhou voyages in 2027 as a recurring demand schedule; contact the Nansha port operator to confirm berthing windows and provisioning access before quoting delivery terms.

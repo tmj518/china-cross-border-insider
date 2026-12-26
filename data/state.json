@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-26T01:21:07.801Z",
+  "lastRun": "2026-12-26T23:21:05.977Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "china-fuel-price-cut-december-2026",
-  "runs": 101,
-  "published": 78,
+  "lastArticle": "xiaomo-port-vehicle-export-capacity-2026",
+  "runs": 102,
+  "published": 79,
   "lastUsage": {
-    "calls": 11,
-    "failed": 4,
-    "usd": 0.0235,
-    "promptTokens": 98844,
-    "completionTokens": 7073
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0397,
+    "promptTokens": 101844,
+    "completionTokens": 11093
   }
 }

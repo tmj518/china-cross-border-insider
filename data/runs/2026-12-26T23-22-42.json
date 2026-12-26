@@ -1,0 +1,150 @@
+{
+  "at": "2026-12-26T23:21:05.977Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "101 previous run(s), last 2026-12-26T01:21:07.801Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "6 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed xiaomo-port-vehicle-export-capacity-2026, 7 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "7 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/xiaomo-port-vehicle-export-capacity-2026.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "APPROVED: L5 4 issue(s), 4 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "4 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/xiaomo-port-vehicle-export-capacity-2026.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
+    }
+  ],
+  "verdict": "PUBLISHED-DEGRADED",
+  "reasons": [
+    "reviewer: 4 objection(s), advisory - published anyway"
+  ],
+  "article": "xiaomo-port-vehicle-export-capacity-2026",
+  "commit": null,
+  "usage": {
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0397,
+    "promptTokens": 101844,
+    "completionTokens": 11093
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 1,
+    "sourcing": 0,
+    "trade-policy": 4,
+    "supply-chain": 1,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  ok    mot-article                 35440B  article archived",
+    "  ok    mofcom-briefing-article     16562B  article archived",
+    "  ok    ndrc-briefing-article        5997B  article archived",
+    "  ok    ndrc-briefing-article        5721B  article archived",
+    "  ok    ndrc-briefing-article        6074B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    state-council-policy-article    34375B  article archived",
+    "  ok    state-council-policy-article    25268B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-26",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 1143 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3636 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1139 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3647 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1170 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3726 characters but no document structure, trying the next one",
+    "  spent   : ~0.0219  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : xiaomo-port-vehicle-export-capacity-2026",
+    "  keyword : Xiaomo port Shenzhen vehicle export capacity 2026",
+    "  duplicate check: score 0",
+    "  slug    : xiaomo-port-vehicle-export-capacity-2026",
+    "  keyword : Xiaomo port Shenzhen vehicle export capacity 2026",
+    "  category: logistics",
+    "  figures : 7",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0219",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "reviewAdvisory": [
+    "The build accepts only custom-calculation, cross-source, own-data or primary-source, and the directive's own note lists information_gain as one of primary, cross-source, analysis, so the declared value is not a value the build accepts.",
+    "The single-source disclosure appears only inside the confidence section, while the body presents the capacity and route figures as established fact without stating anywhere in the prose that one ministry report is the sole source.",
+    "The 18,400-space figure multiplies a stated vessel size by a stated berth count into a capacity number the report does not state, and the draft itself concedes the report gives no load factor, so the product is an assumption presented as a calculation.",
+    "The draft uses the hedging construction 'would move' in a conditional that asserts an outcome the figures do not support, and the same section elsewhere uses 'would overturn' and 'would change'."
+  ],
+  "seconds": 96
+}

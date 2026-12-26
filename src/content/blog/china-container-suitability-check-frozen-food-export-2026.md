@@ -220,6 +220,8 @@ For the same question approached from another angle, see [china services trade p
 
 For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
 
+For the same question approached from another angle, see [xiaomo port vehicle export capacity](/blog/xiaomo-port-vehicle-export-capacity-2026/).
+
 ## The point
 
 The rule is presented as a simplification and, on its own terms, it is one: an inspection step was replaced by a declaration. What it also did was attach an expiry date to a container and start that expiry before the goods are loaded. The fine is the visible number and the wrong one to plan around, because it is a cap that requires customs to find a breach. The number that recurs is the cost of a box that passed too early and waited, and it lands hardest on sellers who consolidate and who book ahead. The action it calls for is one question: what date did the container pass, and what date is the declaration filed.
