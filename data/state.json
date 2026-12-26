@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-24T23:21:15.105Z",
+  "lastRun": "2026-12-26T01:21:07.801Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "safe-current-account-fx-rules-february-2027",
-  "runs": 100,
-  "published": 77,
+  "lastArticle": "china-fuel-price-cut-december-2026",
+  "runs": 101,
+  "published": 78,
   "lastUsage": {
-    "calls": 16,
-    "failed": 8,
-    "usd": 0.0473,
-    "promptTokens": 112090,
-    "completionTokens": 15483
+    "calls": 11,
+    "failed": 4,
+    "usd": 0.0235,
+    "promptTokens": 98844,
+    "completionTokens": 7073
   }
 }

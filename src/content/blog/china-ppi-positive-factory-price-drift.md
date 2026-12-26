@@ -171,6 +171,8 @@ $10,000       = $100,000 x 2% (year-to-date average) x 100%
 
 Substitute your own category spend, and pull the category series rather than the composite — six industries subtracted 0.74 point from the August index, so the composite can point the opposite way to your line.
 
+For the same question approached from another angle, see [china fuel price cut december](/blog/china-fuel-price-cut-december-2026/).
+
 ## The point
 
 A direction is not a forecast, and it is the most consequential thing in a sourcing budget. The official series turned positive in August 2026, with a 3.8% year-on-year reading, a 2% year-to-date average, and a spread inside the headline wide enough that the category matters more than the composite. Much of the driver is imported rather than Chinese, which is why changing country of origin does not answer it. What it does answer is the assumption that deferring a purchase reliably makes it cheaper — an assumption that held for years and no longer matches the data.

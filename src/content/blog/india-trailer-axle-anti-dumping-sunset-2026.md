@@ -99,6 +99,8 @@ For readers tracking how other jurisdictions structure per-unit and per-value du
 
 > Also read: [China's cross-border e-commerce smuggling crackdown: what](/blog/china-cross-border-ecommerce-smuggling-crackdown-2026/)
 
+> Also read: [China fuel price cut December 2026: 275 yuan per tonne off](/blog/china-fuel-price-cut-december-2026/)
+
 ## For you
 
 - **Importers of non-Fuwa Chinese axles:** add USD 0.31 per kilogram to the landed cost of every shipment for five years from 22 October 2026, and put that figure against the cost of qualifying a new supplier before the next order.

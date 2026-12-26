@@ -159,6 +159,8 @@ per_unit_safeguard_cost = "not calculable from supplied figures"
 supported_decision = "scope, documentation, timing and contract planning"
 ```
 
+For the same question approached from another angle, see [china fuel price cut december](/blog/china-fuel-price-cut-december-2026/).
+
 ## The point
 
 The GOES announcement matters because it puts importers inside a provisional safeguard process now, but it does not let anyone price the border charge yet; the winning moves are classification, evidence, conditional contracts, and calendar control through the nine-to-eleven-month window.

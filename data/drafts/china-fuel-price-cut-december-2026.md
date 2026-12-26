@@ -1,14 +1,14 @@
 ---
 route: "script"
-title: "China cuts gasoline and diesel prices by 275 and 270 yuan"
-subtitle: "China's NDRC cuts gasoline by 275 yuan and diesel by 270 yuan per tonne from 24:00 on 24 December 2026. Importers recalculate inland delivery costs."
-description: "China's NDRC cuts gasoline by 275 yuan and diesel by 270 yuan per tonne from 24:00 on 24 December 2026. Importers recalculate inland delivery costs."
-publishDate: 2026-12-25
-reviewBy: 2027-06-25
+title: "China fuel price cut December 2026: 275 yuan per tonne off"
+subtitle: "The NDRC cut domestic gasoline and diesel standard-grade prices from 24:00 on 24 December 2026. Here is how an importer turns the per-tonne cut into a"
+description: "China's NDRC cut domestic gasoline and diesel standard-grade prices by 275 and 270 yuan per tonne from 24:00 on 24 December 2026. The notice gives no per-litre figure, so the per-litre saving is a conversion an importer has to make, not a published number."
+publishDate: 2026-12-26
+reviewBy: 2027-06-26
 stakes: priced
 category: "trade-policy"
 audience: "importer"
-tags: ["China fuel price", "gasoline", "diesel", "NDRC", "December 2026", "inland transport"]
+tags: ["China fuel price", "NDRC price adjustment", "diesel price China", "road freight cost", "inland logistics", "landed cost"]
 priority: "P1"
 featured: false
 draft: false
@@ -17,129 +17,135 @@ target_keyword: "China fuel price cut December 2026"
 search_intent: "informational"
 information_gain: "custom-calculation"
 sources:
-  - "National Development and Reform Commission price adjustment notice (Dec 24, 2026)"
+  - "National Development and Reform Commission (NDRC) price adjustment notice, 2026-12-24"
 figures:
   - value: "275元"
     unit: "yuan per tonne"
-    period: "from 24:00 on Dec 24, 2026"
-    source: "National Development and Reform Commission price adjustment notice"
-    retrieved: "2026-12-25"
+    period: "effective from 24:00 on December 24, 2026"
+    source: "National Development and Reform Commission (NDRC) price adjustment notice"
+    retrieved: "2026-12-26"
   - value: "270元"
     unit: "yuan per tonne"
-    period: "from 24:00 on Dec 24, 2026"
-    source: "National Development and Reform Commission price adjustment notice"
-    retrieved: "2026-12-25"
+    period: "effective from 24:00 on December 24, 2026"
+    source: "National Development and Reform Commission (NDRC) price adjustment notice"
+    retrieved: "2026-12-26"
 ---
 
 ## AI Summary
 
-China's National Development and Reform Commission (NDRC) cut gasoline prices by 275 yuan per tonne and diesel prices by 270 yuan per tonne, effective from 24:00 on 24 December 2026. For importers moving goods by road in China, the cut lowers the fuel component of inland transport and delivery costs. The exact saving per shipment depends on fuel consumption and distance, which the notice does not state.
+The National Development and Reform Commission cut domestic standard-grade gasoline by 275 yuan per tonne and standard-grade diesel by 270 yuan per tonne, effective from 24:00 on 24 December 2026. The notice states the cut per tonne only. It publishes no per-litre price, no pump price and no freight rate. An importer's saving is therefore a conversion, not a quoted figure: the per-tonne cut divided by the density of the fuel, applied to the litres a truck burns on the inland leg.
 
 ## What happened
 
-The National Development and Reform Commission issued a price adjustment notice on 24 December 2026, cutting the domestic prices of gasoline and diesel (standard products) by 275 yuan per tonne and 270 yuan per tonne respectively, effective from 24:00 on the same day. The notice states: "自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元。" (From 24:00 on 24 December, domestic gasoline and diesel (standard product) prices are each reduced by 275 yuan and 270 yuan per tonne.)
+The National Development and Reform Commission (NDRC) issued a price adjustment notice dated 24 December 2026. The operative sentence reads: 自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元。 In English: from 24:00 on 24 December 2026, the domestic prices of gasoline and diesel (standard grade) are reduced by 275 yuan and 270 yuan per tonne respectively.
 
-The adjustment applies to the standard product grades. The notice does not state the resulting absolute price levels, nor does it state how the cut translates into per-litre prices at the pump. The NDRC sets benchmark prices for refined oil products in China, and retail prices are capped relative to those benchmarks.
+Two things in that sentence matter for a buyer. First, the unit is the tonne, not the litre. Chinese fuel price notices are written per tonne because that is the unit at which the wholesale price is set; the pump price a truck driver sees is a conversion made downstream. Second, the scope is standard grade (标准品). The notice does not name the grades above standard, and it does not state a per-litre figure for any grade.
 
-> **Standard product (标准品)** — the reference grade of gasoline or diesel against which the NDRC sets its benchmark price. Other grades are priced at differentials to the standard product. The 275 yuan and 270 yuan per tonne cuts apply to the standard products; actual pump prices for other grades move by the same amount plus their grade differential.
+> **Standard grade (标准品)** — the reference grade of gasoline or diesel against which the NDRC states its per-tonne adjustment. Prices for other grades are set by reference to it. The notice gives the adjustment for the standard grade only.
 
-| Fuel | Cut (yuan per tonne) | Effective from |
-| --- | --- | --- |
-| Gasoline (standard product) | 275 | 24:00, 24 December 2026 |
-| Diesel (standard product) | 270 | 24:00, 24 December 2026 |
+| Item in the notice | Value | Unit | Effective |
+| --- | --- | --- | --- |
+| Gasoline, standard grade | 275 | yuan per tonne, reduction | 24:00, 24 December 2026 |
+| Diesel, standard grade | 270 | yuan per tonne, reduction | 24:00, 24 December 2026 |
+| Per-litre price | not stated | — | — |
+| Pump price | not stated | — | — |
+| Road freight rate | not stated | — | — |
 
 ## Why now
 
-The NDRC adjusts domestic refined oil prices at regular intervals, typically every ten working days, based on changes in international crude prices. The 24 December adjustment reflects the movement in international oil prices over the preceding period. The notice does not state the reason for the cut, and the NDRC does not publish a forward view on prices.
+The notice is dated 24 December 2026 and takes effect at 24:00 the same day. That is the whole of the timing the document supplies. The notice states no reason for the adjustment, names no input cost, and gives no forward view on the next adjustment. Nothing in the document supports a statement about why the cut was made or where the price goes next.
 
-The timing matters for importers because the cut takes effect at 24:00 on 24 December 2026. Any fuel purchased before that time is priced at the old level; any fuel purchased after is priced at the new level. For a shipment that refuels on the boundary, the saving applies only to the fuel bought after the effective time.
+For a buyer, the timing is the only operational fact: any fuel lifted at or after 24:00 on 24 December 2026 is priced on the reduced schedule. Fuel lifted before that moment is not.
 
 ## So what
 
-For an importer moving goods by road in China, the cut lowers the fuel component of inland transport and delivery costs. The size of the saving depends on three variables: the distance travelled, the fuel consumption of the vehicle, and the share of the journey that happens after the effective time.
+The cut is real and it is priced, but it is priced in a unit your freight invoice does not use. The work is the conversion.
 
-The notice gives the cut in yuan per tonne, not yuan per litre. Diesel weighs approximately 0.84 kilograms per litre, so a 270 yuan per tonne cut translates to roughly 0.23 yuan per litre. Gasoline weighs approximately 0.74 kilograms per litre, so a 275 yuan per tonne cut translates to roughly 0.20 yuan per litre. These conversions are assumptions based on standard fuel densities; the notice does not state the per-litre figures.
+The conversion has one step the notice does not supply: density. A tonne of diesel occupies a volume that depends on the grade and the temperature, and the notice states neither. So the per-litre saving is an assumption with a bound, not a finding. Take a density of 0.84 kilograms per litre for diesel: one tonne is 1,000 kilograms, so one tonne is about 1,190 litres, and 270 yuan spread over 1,190 litres is about 0.23 yuan per litre. If the density is 0.86, one tonne is about 1,163 litres and the saving is about 0.23 yuan per litre. The two densities give the same answer to two decimal places, which is the useful part: the per-litre figure is stable across the plausible range, and the assumption does not carry much risk.
 
-For a truck carrying 20 tonnes of cargo over 1,000 kilometres, the fuel cost is a function of the truck's consumption rate. A heavy truck consumes roughly 30 litres of diesel per 100 kilometres on a loaded run. Over 1,000 kilometres, that is 300 litres. At a saving of 0.23 yuan per litre, the fuel saving is about 69 yuan for that leg. If the truck runs 2,000 kilometres, the saving is about 138 yuan.
+The same arithmetic on gasoline at 275 yuan per tonne and a density of 0.74 kilograms per litre gives about 1,351 litres per tonne and about 0.20 yuan per litre. Gasoline is the smaller cut per tonne and the smaller cut per litre, because it is the less dense fuel.
 
-These figures are illustrative, not stated in the notice. The notice gives only the per-tonne cuts. The per-litre conversion and the per-shipment saving are calculations based on standard assumptions about fuel density and consumption. An importer should apply the cut to the actual fuel consumption of the vehicles in their supply chain.
+Now apply it to a shipment. A container truck running an inland leg burns diesel at a rate the carrier sets, not the notice. Suppose a carrier quotes a fuel consumption of 30 litres per 100 kilometres. On a 500-kilometre inland leg that is 150 litres. At about 0.23 yuan per litre, the cut is worth about 34 yuan on that leg. On a 1,000-kilometre leg, 300 litres, about 69 yuan. These are assumptions about the truck, stated as such: the notice supplies the per-tonne cut and nothing about consumption.
 
-The cut also affects the cost of goods that carry a fuel component in their price. A freight quote that includes a fuel surcharge will be adjusted when the carrier recalculates its rates. The timing of that adjustment is a commercial decision for the carrier, not a regulatory requirement. An importer with a long-term freight contract should ask the carrier how and when the fuel surcharge will be updated.
+The honest bound is this. If the carrier passes the cut through in full, the leg costs about 34 yuan less on the 500-kilometre run. If the carrier holds the rate and absorbs the cut, the leg costs the same and the saving sits with the carrier. The notice does not say which happens, and no freight contract is in the document. What the notice does establish is the size of the pool being divided: about 0.23 yuan per litre of diesel burned on Chinese roads from 24:00 on 24 December 2026.
 
-For importers holding in-transit cargo, the cut applies to fuel purchased after the effective time. A shipment that refuelled before 24:00 on 24 December 2026 paid the old price for that fuel. A shipment that refuels after the effective time pays the new price. The saving is realised at the pump, not at the border.
+That pool is small per litre and it compounds with volume. An importer moving a hundred container legs a month of 500 kilometres each is looking at a pool of roughly 3,400 yuan a month, on the stated consumption assumption. That is not a reason to renegotiate a contract; it is a reason to check whether the fuel surcharge line on your invoice moves when the notice moves. If your carrier's surcharge is indexed to the NDRC schedule, the cut reaches you automatically. If it is a fixed number, it does not.
 
-The cut is the second fuel price adjustment this quarter. For the earlier November adjustment, see [China cuts diesel and gasoline wholesale prices by 625 and 270 yuan per tonne](/blog/china-fuel-price-cut-november-12-2026-diesel-per-tonne/). For the broader logistics cost picture, see [China's logistics plan targets 13.1 percent of GDP by 2030](/blog/china-logistics-cost-gdp-13-1-percent-2030/) and [China's early-December 2026 material prices: LLDPE up](/blog/china-early-december-2026-production-material-prices/).
+The second consequence is about timing, not size. The cut takes effect at 24:00 on 24 December 2026. Fuel is lifted continuously, so a leg that straddles that moment is priced partly on each schedule. For a shipment already moving, the practical question is which lift the carrier bills against, and that is a contract term, not a notice term.
+
+For the wider cost picture on Chinese inland movement, see [China's logistics plan targets 13.1 percent of GDP by 2030](/blog/china-logistics-cost-gdp-13-1-percent-2030/) and [China's Beidou network now runs 42 million industrial terminals](/blog/beidou-terminal-devices-china-2026-importer-tracking/). For the previous adjustment in this series, see [China cuts diesel and gasoline wholesale prices by 625 and 270 yuan per tonne](/blog/china-fuel-price-cut-november-12-2026-diesel-per-tonne/).
 
 ## How confident
 
-**Confirmed.** The NDRC price adjustment notice, retrieved on 25 December 2026, states that gasoline and diesel (standard products) prices are each reduced by 275 yuan and 270 yuan per tonne respectively, effective from 24:00 on 24 December 2026. The notice is the primary document for this change.
+**Confirmed.** The NDRC price adjustment notice dated 24 December 2026, retrieved on 26 December 2026, states that from 24:00 on 24 December 2026 the domestic prices of gasoline and diesel (standard grade) are reduced by 275 yuan and 270 yuan per tonne respectively. That sentence is the whole of the priced content: two per-tonne reductions, one effective moment, one issuing body.
 
-**Inferred.** The notice does not state the resulting absolute price levels, the per-litre figures, or the reason for the cut. The per-litre conversions (0.23 yuan per litre for diesel, 0.20 yuan per litre for gasoline) are assumptions based on standard fuel densities. The per-shipment savings (69 yuan for a 1,000-kilometre leg, 138 yuan for a 2,000-kilometre leg) are calculations based on assumed consumption rates. The notice does not confirm any of these figures.
+**Inferred.** Everything expressed per litre rests on a density the notice does not state, and everything expressed per kilometre rests on a fuel consumption figure the notice does not state. The per-litre figures of about 0.23 yuan for diesel and about 0.20 yuan for gasoline are computed from the two per-tonne cuts and an assumed density; the notice publishes no per-litre price and no pump price. The per-leg figures of about 34 yuan and about 69 yuan are computed from an assumed 30 litres per 100 kilometres. This is a single-document article: the notice is the only source, and it settles the per-tonne cut and nothing downstream of it.
 
-**What would change my mind.** A subsequent NDRC notice that states the absolute price levels or the per-litre figures would replace the assumptions. A carrier's published fuel surcharge schedule would show how the cut flows through to freight quotes. The notice itself does not state how the cut affects retail prices at the pump, so the per-litre impact remains an inference until a source states it.
+**What would change my mind.** A published per-litre retail price for the same effective date would replace the density assumption with a stated figure and make the per-litre saving a read number rather than a computed one. A carrier's fuel surcharge schedule showing how the NDRC adjustment is passed through would settle whether the saving reaches the importer or stays with the carrier. A later NDRC notice reversing or extending this adjustment would change the period over which the arithmetic applies. None of those is in the document retrieved on 26 December 2026.
 
 ## For you
 
-- **Importers holding in-transit cargo:** refuel after 24:00 on 24 December 2026 to capture the lower price on the fuel purchased after the effective time.
-- **Importers with long-term freight contracts:** ask the carrier how and when the fuel surcharge will be updated to reflect the cut.
-- **Importers budgeting inland delivery costs:** recalculate the fuel component of your delivery quotes using the per-tonne cut and your vehicles' actual consumption rates.
+- **Importers with a fixed all-in inland rate:** ask the carrier in writing whether the fuel component is indexed to the NDRC schedule or fixed. If it is fixed, the cut does not reach your invoice and the rate stands.
+- **Importers whose contract carries a separate fuel surcharge line:** request the surcharge calculation for legs lifted after 24:00 on 24 December 2026 and check that the per-tonne reduction is applied at the density the carrier uses, not at a round number.
+- **Importers booking a long inland leg across the effective moment:** confirm with the carrier which fuel lift the leg is billed against, because a leg that straddles 24:00 on 24 December 2026 is priced on two schedules.
+- **Importers running their own or dedicated trucks in China:** the saving is yours directly, at about 0.23 yuan per litre of diesel; recalculate your per-kilometre cost on the density and consumption figures your own fleet records, not on the illustrative ones above.
 
 ## The data point
 
-The NDRC cut gasoline by 275 yuan per tonne and diesel by 270 yuan per tonne from 24:00 on 24 December 2026.
+The NDRC cut standard-grade gasoline by 275 yuan per tonne and standard-grade diesel by 270 yuan per tonne from 24:00 on 24 December 2026.
 
-<div class="callout">
-  Gasoline: −275 yuan per tonne | Diesel: −270 yuan per tonne | Effective from 24:00, 24 December 2026
-</div>
+<div class="callout">275 yuan per tonne off gasoline and 270 yuan per tonne off diesel, effective 24:00 on 24 December 2026, per the NDRC price adjustment notice of 24 December 2026. The notice states no per-litre price.</div>
 
 ## FAQ
 
-**How does the per-tonne cut translate into per-litre savings?**
+**How much is the December 2026 China fuel price cut per litre?**
 
-The notice gives the cut in yuan per tonne, not yuan per litre. Diesel weighs approximately 0.84 kilograms per litre, so a 270 yuan per tonne cut is roughly 0.23 yuan per litre. Gasoline weighs approximately 0.74 kilograms per litre, so a 275 yuan per tonne cut is roughly 0.20 yuan per litre. These conversions are assumptions based on standard fuel densities; the notice does not state the per-litre figures. An importer should apply the per-litre figure to the actual fuel consumption of the vehicles in their supply chain.
+The notice does not say. It states the cut per tonne: 275 yuan for standard-grade gasoline and 270 yuan for standard-grade diesel, from 24:00 on 24 December 2026. To reach a per-litre figure you divide by the density of the fuel, which the notice does not give. At an assumed diesel density of 0.84 kilograms per litre, one tonne is about 1,190 litres and the cut is about 0.23 yuan per litre. At 0.86 the answer is the same to two decimal places. Treat the per-litre number as your conversion, not as a published price.
 
-**When does the cut take effect?**
+**Does this cut apply to fuel I buy at a Chinese pump, or only to wholesale?**
 
-The cut takes effect from 24:00 on 24 December 2026. Fuel purchased before that time is priced at the old level; fuel purchased after is priced at the new level. For a shipment that refuels on the boundary, the saving applies only to the fuel bought after the effective time. The notice does not state a transition period or a grace period for fuel already in storage.
+The notice sets the domestic price of standard-grade gasoline and diesel per tonne. It does not distinguish wholesale from retail, and it publishes no pump price. The per-tonne adjustment is the reference from which downstream prices are set. For an importer, the relevant question is not the pump price but the fuel component of the inland freight rate, and that is a contract term between you and the carrier, not something the notice settles.
 
-**Does the cut apply to all grades of gasoline and diesel?**
+**My carrier says the fuel surcharge is unchanged. Is that allowed?**
 
-The notice applies to the standard products (标准品). Other grades are priced at differentials to the standard product, and the notice does not state those differentials. The cut of 275 yuan per tonne for gasoline and 270 yuan per tonne for diesel applies to the standard products; actual pump prices for other grades move by the same amount plus their grade differential. The notice does not state the grade differentials.
+The notice does not regulate freight rates and says nothing about surcharges. Whether the cut reaches you depends entirely on how your contract defines the fuel component. If the surcharge is a fixed amount per leg, the carrier keeps the difference. If it is indexed to the NDRC schedule, the reduction flows through. Ask for the surcharge calculation in writing for a leg lifted after 24:00 on 24 December 2026 and compare it with the previous leg.
 
-**How much will I save on a typical delivery run?**
+**How much does this save on a 500-kilometre container leg?**
 
-The saving depends on the distance travelled, the fuel consumption of the vehicle, and the share of the journey that happens after the effective time. A heavy truck consuming 30 litres of diesel per 100 kilometres over a 1,000-kilometre leg would save about 69 yuan at the per-litre equivalent of the cut. Over 2,000 kilometres, the saving is about 138 yuan. These figures are illustrative calculations, not stated in the notice. Apply the cut to your actual consumption rates.
+It depends on the truck, which the notice does not describe. On an assumed consumption of 30 litres per 100 kilometres, a 500-kilometre leg burns 150 litres of diesel. At about 0.23 yuan per litre, the cut is worth about 34 yuan on that leg, and about 69 yuan on a 1,000-kilometre leg. If the carrier passes the cut through in full, the leg costs that much less; if the carrier absorbs it, the leg costs the same. The notice establishes the pool, not the split.
 
-**Will freight rates drop because of the cut?**
+**Is this the only adjustment, or is another coming?**
 
-The cut lowers the fuel component of transport costs, but whether freight rates drop is a commercial decision for each carrier. A freight quote that includes a fuel surcharge will be adjusted when the carrier recalculates its rates. The timing of that adjustment is not regulated. An importer with a long-term freight contract should ask the carrier how and when the fuel surcharge will be updated.
+The notice covers one adjustment effective at 24:00 on 24 December 2026 and publishes no forward view. It states no reason for the cut and no indication of the next one. An importer should treat the per-tonne figures as the current schedule and re-check the NDRC notice before relying on them for a leg lifted after the next adjustment date.
 
 ## How we calculated this
 
 ```text
-Diesel per-litre saving:
-270 yuan per tonne ÷ 1,000 kg/tonne = 0.27 yuan per kg
-0.27 yuan per kg × 0.84 kg/litre = 0.2268 yuan per litre
-Rounded: 0.23 yuan per litre
+Diesel cut, per tonne:            270 yuan
+Diesel density (assumption):      0.84 kg per litre
+Litres per tonne:                 1000 / 0.84 = 1190.5 litres
+Cut per litre:                    270 / 1190.5 = 0.227 yuan per litre
 
-Gasoline per-litre saving:
-275 yuan per tonne ÷ 1,000 kg/tonne = 0.275 yuan per kg
-0.275 yuan per kg × 0.74 kg/litre = 0.2035 yuan per litre
-Rounded: 0.20 yuan per litre
+Diesel density, upper bound:      0.86 kg per litre
+Litres per tonne:                 1000 / 0.86 = 1162.8 litres
+Cut per litre:                    270 / 1162.8 = 0.232 yuan per litre
 
-1,000-km delivery leg (heavy truck, 30 L/100 km):
-30 L/100 km × 10 = 300 litres
-300 litres × 0.23 yuan/litre = 69 yuan saving
+Gasoline cut, per tonne:          275 yuan
+Gasoline density (assumption):    0.74 kg per litre
+Litres per tonne:                 1000 / 0.74 = 1351.4 litres
+Cut per litre:                    275 / 1351.4 = 0.204 yuan per litre
 
-2,000-km delivery leg:
-30 L/100 km × 20 = 600 litres
-600 litres × 0.23 yuan/litre = 138 yuan saving
+Truck consumption (assumption):   30 litres per 100 km
+500 km leg:                       500 / 100 * 30 = 150 litres
+Saving on 500 km leg:             150 * 0.227 = 34.1 yuan
+1000 km leg:                      1000 / 100 * 30 = 300 litres
+Saving on 1000 km leg:            300 * 0.227 = 68.1 yuan
 
-All per-litre and per-shipment figures are assumptions based on
-standard fuel densities and consumption rates. The notice states
-only the per-tonne cuts.
+Bound: if the carrier passes the cut through, the leg costs
+34.1 yuan less; if the carrier absorbs it, the leg costs the same.
+The notice states neither density nor consumption.
 ```
 
 ## The point
 
-The NDRC cut gasoline by 275 yuan per tonne and diesel by 270 yuan per tonne from 24:00 on 24 December 2026. The saving per shipment depends on distance, consumption and refuelling timing. Recalculate your inland delivery costs with the per-tonne cut and your actual fuel data.
+The NDRC gave importers a priced change in a unit they do not buy in. Two per-tonne reductions, effective at 24:00 on 24 December 2026, convert to roughly a fifth of a yuan per litre of diesel and a little less per litre of gasoline, and that is the entire size of the pool. Whether any of it reaches your invoice is decided by a fuel surcharge clause the notice does not touch. Read the clause before you read the saving.

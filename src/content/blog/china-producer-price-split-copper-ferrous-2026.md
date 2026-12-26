@@ -239,6 +239,8 @@ REQUEST RATIO
   2.0% requested / 1.230% copper-heavy = 1.6x
 ```
 
+For the same question approached from another angle, see [china fuel price cut december](/blog/china-fuel-price-cut-december-2026/).
+
 ## The point
 
 A 5.0 per cent headline is not a price you can argue with, and a single unit price is not a document you can audit. The split is where the money is: non-ferrous inputs up 20.0 per cent, ferrous down 0.4 per cent, energy up 3.7 per cent in a month. Work out the copper in one unit, convert it, and you arrive at a number in yuan that either explains the increase or does not. Suppliers who have a reason will give you the line. The ones who do not will keep quoting the average — and the average is the one figure in this release that belongs to nobody's product.

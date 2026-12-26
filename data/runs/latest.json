@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T23:21:13.169Z",
+  "at": "2026-12-26T01:21:07.801Z",
   "providers": [
     "volces",
     "deepseek"
@@ -34,15 +34,61 @@
       "name": "directive figures",
       "ok": true,
       "detail": "2 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-fuel-price-cut-december-2026.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "APPROVED: L5 4 issue(s), 4 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "4 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/china-fuel-price-cut-december-2026.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
     }
   ],
-  "verdict": "DUPLICATE-SUBJECT",
+  "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "the draft's title is a near-duplicate of china-fuel-price-cut-november-12-2026-diesel-per-tonne; a second page on the same event splits the signals"
+    "reviewer: 4 objection(s), advisory - published anyway"
   ],
-  "article": null,
+  "article": "china-fuel-price-cut-december-2026",
   "commit": null,
-  "usage": null,
+  "usage": {
+    "calls": 11,
+    "failed": 4,
+    "usd": 0.0235,
+    "promptTokens": 98844,
+    "completionTokens": 7073
+  },
   "route": "script",
   "categoryActivity": {
     "logistics": 1,
@@ -70,12 +116,12 @@
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 420 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 1339 characters but no document structure, trying the next one",
-    "  stream      : SSE, 428 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 1384 characters but no document structure, trying the next one",
-    "  stream      : SSE, 424 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 1349 characters but no document structure, trying the next one",
+    "  stream      : SSE, 439 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 1427 characters but no document structure, trying the next one",
+    "  stream      : SSE, 425 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 1371 characters but no document structure, trying the next one",
+    "  stream      : SSE, 445 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 1428 characters but no document structure, trying the next one",
     "  spent   : ~0.0072  (ceiling 0.40)",
     "  model   : volces/ep-20251220173606-gzxdg",
     "  feasible: true",
@@ -93,5 +139,12 @@
     "  wrote /data/directive.json",
     "  spend this run: ~$0.0072",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
-  ]
+  ],
+  "reviewAdvisory": [
+    "The draft itself states this publication already covered the November 2026 adjustment, and the December notice is the same recurring NDRC price-adjustment event, so this is a second article on an event already covered.",
+    "The 3,400 yuan monthly pool is built on an assumed 30 litres per 100 kilometres and an assumed 0.84 density, neither of which is in the supplied figures, and the draft presents it as a pool figure rather than as an illustration.",
+    "The stability claim rests on two densities the writer chose, not on any figure in the notice, so the draft asserts a bound the supplied evidence does not contain.",
+    "The draft cites a notice dated 24 December 2026 while the supplied research set contains NDRC pages dated 24 and 25 December 2026, so the named document and its date are not established by the evidence given."
+  ],
+  "seconds": 273
 }
