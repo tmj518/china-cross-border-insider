@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-26T23:21:05.977Z",
+  "at": "2026-12-27T23:21:11.307Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,12 +13,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "101 previous run(s), last 2026-12-26T01:21:07.801Z (PUBLISHED-DEGRADED)"
+      "detail": "102 previous run(s), last 2026-12-26T23:21:05.977Z (PUBLISHED-DEGRADED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "6 of 15 net-new this week"
+      "detail": "7 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,70 +28,24 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed xiaomo-port-vehicle-export-capacity-2026, 7 verified figure(s)"
+      "detail": "proposed china-fuel-price-cut-december-24-2026, 5 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
-    },
-    {
-      "name": "inbound precheck",
-      "ok": true,
-      "detail": "every internal link resolves"
-    },
-    {
-      "name": "writer",
-      "ok": true,
-      "detail": "draft at /data/drafts/xiaomo-port-vehicle-export-capacity-2026.md"
-    },
-    {
-      "name": "reviewer",
-      "ok": true,
-      "detail": "APPROVED: L5 4 issue(s), 4 with a citation"
-    },
-    {
-      "name": "reviewer",
-      "ok": true,
-      "detail": "4 objection(s), advisory only - publishing"
-    },
-    {
-      "name": "publish",
-      "ok": true,
-      "detail": "staged at src/content/blog/xiaomo-port-vehicle-export-capacity-2026.md"
-    },
-    {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
-    },
-    {
-      "name": "state written",
-      "ok": true,
-      "detail": "verdict PUBLISHED-DEGRADED"
+      "detail": "5 sourced figure(s)"
     }
   ],
-  "verdict": "PUBLISHED-DEGRADED",
+  "verdict": "DUPLICATE-SUBJECT",
   "reasons": [
-    "reviewer: 4 objection(s), advisory - published anyway"
+    "the draft's title is a near-duplicate of china-fuel-price-cut-november-12-2026-diesel-per-tonne; a second page on the same event splits the signals"
   ],
-  "article": "xiaomo-port-vehicle-export-capacity-2026",
+  "article": null,
   "commit": null,
-  "usage": {
-    "calls": 13,
-    "failed": 6,
-    "usd": 0.0397,
-    "promptTokens": 101844,
-    "completionTokens": 11093
-  },
+  "usage": null,
   "route": "script",
   "categoryActivity": {
-    "logistics": 1,
+    "logistics": 2,
     "sourcing": 0,
     "trade-policy": 4,
     "supply-chain": 1,
@@ -99,52 +53,45 @@
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    mot-article                 35440B  article archived",
-    "  ok    mofcom-briefing-article     16562B  article archived",
-    "  ok    ndrc-briefing-article        5997B  article archived",
-    "  ok    ndrc-briefing-article        5721B  article archived",
-    "  ok    ndrc-briefing-article        6074B  article archived",
-    "  ok    sta-news-article           106658B  article archived",
-    "  ok    sta-news-article           106658B  article archived",
-    "  ok    sta-news-article           106658B  article archived",
-    "  ok    state-council-policy-article    34375B  article archived",
-    "  ok    state-council-policy-article    25268B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-26",
-    "  articles : 24 followed from the listings",
-    "  ledger: 36 published subject(s) to avoid repeating",
-    "  proposing a subject from 8 archived document(s)...",
-    "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 1143 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3636 characters but no document structure, trying the next one",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3064 characters but no document structure, trying the next one",
     "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1139 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3647 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1170 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3726 characters but no document structure, trying the next one",
-    "  spent   : ~0.0219  (ceiling 0.40)",
+    "  stream      : SSE, 911 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3023 characters but no document structure, trying the next one",
+    "  spent   : ~0.0245  (ceiling 0.40)",
     "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : xiaomo-port-vehicle-export-capacity-2026",
-    "  keyword : Xiaomo port Shenzhen vehicle export capacity 2026",
+    "  slug already published: china-fuel-price-cut-december-2026 - retrying with another subject",
+    "  slug    : china-fuel-price-cut-december-2026",
+    "  keyword : China fuel price cut December 2026 gasoline diesel yuan per tonne",
+    "  duplicate check: score 99 against china-fuel-price-cut-december-2026",
+    "      the slug china-fuel-price-cut-december-2026 is already in src/content/blog",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1023 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3250 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 921 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3080 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 910 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3052 characters but no document structure, trying the next one",
+    "  spent   : ~0.0490  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : china-fuel-price-cut-december-24-2026",
+    "  keyword : China fuel price cut December 2026 yuan per tonne",
     "  duplicate check: score 0",
-    "  slug    : xiaomo-port-vehicle-export-capacity-2026",
-    "  keyword : Xiaomo port Shenzhen vehicle export capacity 2026",
+    "  slug    : china-fuel-price-cut-december-24-2026",
+    "  keyword : China fuel price cut December 2026 yuan per tonne",
     "  category: logistics",
-    "  figures : 7",
+    "  figures : 5",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0219",
+    "  spend this run: ~$0.0490",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
-  ],
-  "reviewAdvisory": [
-    "The build accepts only custom-calculation, cross-source, own-data or primary-source, and the directive's own note lists information_gain as one of primary, cross-source, analysis, so the declared value is not a value the build accepts.",
-    "The single-source disclosure appears only inside the confidence section, while the body presents the capacity and route figures as established fact without stating anywhere in the prose that one ministry report is the sole source.",
-    "The 18,400-space figure multiplies a stated vessel size by a stated berth count into a capacity number the report does not state, and the draft itself concedes the report gives no load factor, so the product is an assumption presented as a calculation.",
-    "The draft uses the hedging construction 'would move' in a conditional that asserts an outcome the figures do not support, and the same section elsewhere uses 'would overturn' and 'would change'."
-  ],
-  "seconds": 96
+  ]
 }

@@ -1,0 +1,97 @@
+{
+  "at": "2026-12-27T23:21:11.307Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "102 previous run(s), last 2026-12-26T23:21:05.977Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "7 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed china-fuel-price-cut-december-24-2026, 5 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "5 sourced figure(s)"
+    }
+  ],
+  "verdict": "DUPLICATE-SUBJECT",
+  "reasons": [
+    "the draft's title is a near-duplicate of china-fuel-price-cut-november-12-2026-diesel-per-tonne; a second page on the same event splits the signals"
+  ],
+  "article": null,
+  "commit": null,
+  "usage": null,
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 2,
+    "sourcing": 0,
+    "trade-policy": 4,
+    "supply-chain": 1,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3064 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 911 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3023 characters but no document structure, trying the next one",
+    "  spent   : ~0.0245  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug already published: china-fuel-price-cut-december-2026 - retrying with another subject",
+    "  slug    : china-fuel-price-cut-december-2026",
+    "  keyword : China fuel price cut December 2026 gasoline diesel yuan per tonne",
+    "  duplicate check: score 99 against china-fuel-price-cut-december-2026",
+    "      the slug china-fuel-price-cut-december-2026 is already in src/content/blog",
+    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
+    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1023 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3250 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 921 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3080 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 910 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3052 characters but no document structure, trying the next one",
+    "  spent   : ~0.0490  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : china-fuel-price-cut-december-24-2026",
+    "  keyword : China fuel price cut December 2026 yuan per tonne",
+    "  duplicate check: score 0",
+    "  slug    : china-fuel-price-cut-december-24-2026",
+    "  keyword : China fuel price cut December 2026 yuan per tonne",
+    "  category: logistics",
+    "  figures : 5",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0490",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ]
+}

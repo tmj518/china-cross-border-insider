@@ -118,6 +118,8 @@ The suspension is two months, published at 91 FR 72608 on 10 November 2026, endi
 
 **Where is the primary document?** Federal Register document 2026-22867, 91 FR 72608, published 10 November 2026.
 
+For the same question approached from another angle, see [xiaomo port vehicle export capacity](/blog/xiaomo-port-vehicle-export-capacity-2026/).
+
 ## Related reading
 
 The product side of the same deadline is in [Section 301 exclusions extended to January 2027](/blog/section-301-exclusions-extended-january-2027/), and the arithmetic of turning a duty into a per-unit cost is worked through in [EU CBAM cost per tonne for Chinese steel and aluminium](/blog/eu-cbam-cost-per-tonne-chinese-steel-aluminium-2026/).
