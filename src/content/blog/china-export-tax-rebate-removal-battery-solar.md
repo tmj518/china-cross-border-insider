@@ -185,6 +185,8 @@ For the same question approached from another angle, see [china services trade p
 
 For the same question approached from another angle, see [china export controls legged robots december](/blog/china-export-controls-legged-robots-december-2026/).
 
+For the same question approached from another angle, see [xiaomo port vehicle export capacity](/blog/xiaomo-port-vehicle-export-capacity-2026/).
+
 ## The point
 
 This is a domestic Chinese tax decision whose cost lands on an importer's invoice, which is precisely why it escapes notice. The first three points went by quietly in April. The remaining six arrive on 1 January 2027, and unlike most price movements this one is published, dated, and known to both sides of the table. That makes the next few weeks the cheapest window you will get to fix the number, because a supplier pricing a committed order today is making a different decision from one pricing a spot enquiry in January.

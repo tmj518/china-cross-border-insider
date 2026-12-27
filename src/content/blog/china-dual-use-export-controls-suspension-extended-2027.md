@@ -126,6 +126,8 @@ explainer: it describes what changed, who it affects and what to do, and it
 states no amount and no percentage anywhere in the body.
 ```
 
+For the same question approached from another angle, see [xiaomo port vehicle export capacity](/blog/xiaomo-port-vehicle-export-capacity-2026/).
+
 ## The point
 
 The suspension of export controls on five dual-use materials destined for the United States now runs to 27 January 2027. Importers get two more months of unchanged trade, and the planning question is what happens after that date. The notice does not answer it.

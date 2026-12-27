@@ -170,6 +170,8 @@ Natural rubber: 1,036.7 yuan/tonne × 20 tonnes = 20,734 yuan
 
 These totals are assumptions that supplier quotes move with circulation prices. The NBS report does not state that relationship. If a supplier quote does not move with the circulation price, the cost consequence is different.
 
+For the same question approached from another angle, see [china fuel price cut december](/blog/china-fuel-price-cut-december-2026/).
+
 ## The point
 
 The NBS circulation prices for 1-10 December 2026 give importers a fresh, citable reference for year-end purchasing. LLDPE is up 7.7%, sulfuric acid is down 9.1%, and copper is up 3.0%. Use the rises to check whether supplier quotes have moved, use the fall to negotiate acid prices down, and wait for the next release before treating any of these as a trend.

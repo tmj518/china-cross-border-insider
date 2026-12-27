@@ -170,6 +170,8 @@ All implied baselines are assumptions derived from the stated percentage changes
 the source does not publish the late-November absolute values.
 ```
 
+For the same question approached from another angle, see [china fuel price cut december](/blog/china-fuel-price-cut-december-2026/).
+
 ## The point
 
 The early-December survey gives an importer a fresh baseline for seven materials they buy. Copper, LLDPE, polypropylene and natural rubber all rose; aluminium, pulp and corrugated paper fell. Quote against the new numbers, not the late-November ones, and confirm the delivery basis with your supplier before signing.
