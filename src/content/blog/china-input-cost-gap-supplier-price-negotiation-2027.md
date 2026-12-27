@@ -217,6 +217,8 @@ added cost = annual spend x index move x passthrough share x (months / 12)
 
 Substitute your own annual spend on the category, your order quantity, and the passthrough you negotiate. The 4.3-point gap is the difference between the two published year-on-year readings for August 2026: 5.8% paid for inputs, 3.8% received for output.
 
+For the same question approached from another angle, see [china fuel price cut december](/blog/china-fuel-price-cut-december-2026/).
+
 ## The point
 
 A price increase from a Chinese supplier is a claim about cost, and China publishes its cost data monthly with more detail than any other manufacturing base. The August 2026 release says inputs cost 5.8% more and output sold for 3.8% more, which means the supplier absorbed the difference for at least a month and probably longer. That is the context a buyer should negotiate inside: not whether costs rose, but which line rose, and which share of it lands on the next invoice.

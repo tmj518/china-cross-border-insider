@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-27T01:20:57.379Z",
+  "at": "2026-12-27T12:21:14.826Z",
   "sources": {
     "demand": "suggest-2026-10-27.json",
-    "gap": "2026-12-26.json"
+    "gap": "2026-12-27.json"
   },
   "note": "Scarcity = demand signal x arithmetic capability. A topic scores high when people type it and the answer needs a number from a document.",
   "topics": [
