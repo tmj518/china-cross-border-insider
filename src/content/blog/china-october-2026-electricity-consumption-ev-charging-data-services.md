@@ -166,6 +166,8 @@ For the same question approached from another angle, see china consumption tax i
 
 For the same question approached from another angle, see [china consumption tax retail import](/blog/china-consumption-tax-retail-import-2027/).
 
+For the same question approached from another angle, see [china consumption tax collection shift](/blog/china-consumption-tax-collection-shift-2027/).
+
 ## The point
 
 China's charging network consumed 18.6 billion kilowatt-hours in October, up 59.4 percent, and its data centers consumed 9.9 billion, up 34.7 percent. For importers of the equipment behind those numbers, the direction is clear: demand is growing, and the time to secure supply is before the order books fill.

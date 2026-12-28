@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-26T23:21:05.977Z",
+  "lastRun": "2026-12-28T01:21:01.437Z",
   "lastVerdict": "PUBLISHED-DEGRADED",
-  "lastArticle": "xiaomo-port-vehicle-export-capacity-2026",
-  "runs": 102,
-  "published": 79,
+  "lastArticle": "china-consumption-tax-collection-shift-2027",
+  "runs": 103,
+  "published": 80,
   "lastUsage": {
     "calls": 13,
     "failed": 6,
-    "usd": 0.0397,
-    "promptTokens": 101844,
-    "completionTokens": 11093
+    "usd": 0.0396,
+    "promptTokens": 111310,
+    "completionTokens": 8641
   }
 }

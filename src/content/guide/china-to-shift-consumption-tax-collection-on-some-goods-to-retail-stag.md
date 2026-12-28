@@ -59,6 +59,8 @@ Finally, monitor official announcements from the State Taxation Administration o
 
 For the same subject from another angle, see [china emergency procurement rules imported goods october 2026](/blog/china-emergency-procurement-rules-imported-goods-october-2026/) and [china october 2026 electricity consumption ev charging data services](/blog/china-october-2026-electricity-consumption-ev-charging-data-services/).
 
+For the same question approached from another angle, see [china consumption tax collection shift](/blog/china-consumption-tax-collection-shift-2027/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-12-18; confirm the current rule with the authority named in each source above before you rely on a deadline.

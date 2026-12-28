@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T23:21:11.307Z",
+  "at": "2026-12-28T01:21:01.437Z",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "7 of 15 net-new this week"
+      "detail": "1 of 15 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -28,70 +28,122 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-fuel-price-cut-december-24-2026, 5 verified figure(s)"
+      "detail": "proposed china-consumption-tax-collection-shift-2027, 0 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "0 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-consumption-tax-collection-shift-2027.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "APPROVED: L5 3 issue(s), 3 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "3 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/china-consumption-tax-collection-shift-2027.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
     }
   ],
-  "verdict": "DUPLICATE-SUBJECT",
+  "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "the draft's title is a near-duplicate of china-fuel-price-cut-november-12-2026-diesel-per-tonne; a second page on the same event splits the signals"
+    "reviewer: 3 objection(s), advisory - published anyway"
   ],
-  "article": null,
+  "article": "china-consumption-tax-collection-shift-2027",
   "commit": null,
-  "usage": null,
+  "usage": {
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0396,
+    "promptTokens": 111310,
+    "completionTokens": 8641
+  },
   "route": "script",
   "categoryActivity": {
-    "logistics": 2,
+    "logistics": 1,
     "sourcing": 0,
-    "trade-policy": 4,
-    "supply-chain": 1,
+    "trade-policy": 0,
+    "supply-chain": 0,
     "platforms": 0
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3064 characters but no document structure, trying the next one",
+    "  ok    ndrc-briefing-article        5721B  article archived",
+    "  ok    ndrc-briefing-article        6074B  article archived",
+    "  ok    state-council-policy-article    34375B  article archived",
+    "  ok    state-council-policy-article    25268B  article archived",
+    "  ok    state-council-policy-article    20312B  article archived",
+    "  ok    ndrc-article                26288B  article archived",
+    "  ok    ndrc-article                16268B  article archived",
+    "  ok    ndrc-article                 5997B  article archived",
+    "  ok    moe-en-article              20270B  article archived",
+    "  ok    moe-en-article              19107B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-27",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 266 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 1124 characters but no document structure, trying the next one",
     "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 911 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3023 characters but no document structure, trying the next one",
-    "  spent   : ~0.0245  (ceiling 0.40)",
+    "  stream      : SSE, 225 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 885 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 258 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 1071 characters but no document structure, trying the next one",
+    "  spent   : ~0.0227  (ceiling 0.40)",
     "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug already published: china-fuel-price-cut-december-2026 - retrying with another subject",
-    "  slug    : china-fuel-price-cut-december-2026",
-    "  keyword : China fuel price cut December 2026 gasoline diesel yuan per tonne",
-    "  duplicate check: score 99 against china-fuel-price-cut-december-2026",
-    "      the slug china-fuel-price-cut-december-2026 is already in src/content/blog",
-    "  REJECTED as a duplicate - trying another subject rather than ending the day.",
-    "  proposing a subject from 8 archived document(s) (attempt 2 of 6)...",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1023 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3250 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 921 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3080 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 910 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3052 characters but no document structure, trying the next one",
-    "  spent   : ~0.0490  (ceiling 0.40)",
-    "  model   : deepseek/deepseek-chat",
-    "  feasible: true",
-    "  slug    : china-fuel-price-cut-december-24-2026",
-    "  keyword : China fuel price cut December 2026 yuan per tonne",
+    "  slug    : china-consumption-tax-collection-shift-2027",
+    "  keyword : China consumption tax collection shift 2027 passenger cars motorcycles yachts",
     "  duplicate check: score 0",
-    "  slug    : china-fuel-price-cut-december-24-2026",
-    "  keyword : China fuel price cut December 2026 yuan per tonne",
-    "  category: logistics",
-    "  figures : 5",
+    "  slug    : china-consumption-tax-collection-shift-2027",
+    "  keyword : China consumption tax collection shift 2027 passenger cars motorcycles yachts",
+    "  category: trade-policy",
+    "  figures : 0",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0490",
+    "  spend this run: ~$0.0227",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
-  ]
+  ],
+  "reviewAdvisory": [
+    "The internal link points to a page whose title describes the same consumption tax shift on cars and yachts, which reads as a second article on an event this publication has already covered.",
+    "The source gives no reason for the timing, yet the draft asserts an expectation about when implementing detail will appear, which is an unsupported forecast about the measure's rollout.",
+    "The source states only that collection moves toward where goods are consumed; the draft invents a registration, filing and payment process and an authority change that the document does not contain."
+  ],
+  "seconds": 97
 }
