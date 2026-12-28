@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T01:24:56.553Z",
+  "at": "2026-12-28T23:24:42.762Z",
   "date": "2026-12-28",
   "persona": "importer",
   "moment": "arrive",
@@ -115,19 +115,19 @@
       ]
     },
     {
-      "query": "china trade fair",
+      "query": "china trade fair 2027",
       "engines": [
-        "google",
-        "bing"
+        "google"
       ],
       "seeds": [
         "china trade fair"
       ]
     },
     {
-      "query": "china trade fair 2027",
+      "query": "china trade fair",
       "engines": [
-        "google"
+        "google",
+        "bing"
       ],
       "seeds": [
         "china trade fair"

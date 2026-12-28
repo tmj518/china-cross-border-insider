@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T01:28:03.249Z",
+  "at": "2026-12-28T23:27:49.139Z",
   "date": "2026-12-28",
   "instrument": "Google and Bing public autocomplete. Returns phrasings, not volume; read it as a scope map, not a ranking.",
   "qualityRules": [
@@ -2890,7 +2890,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china trade fair",
+      "text": "china trade fair 2027",
       "moment": "arrive",
       "persona": "importer",
       "kind": "informational",
@@ -2901,7 +2901,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china trade fair 2027",
+      "text": "china trade fair",
       "moment": "arrive",
       "persona": "importer",
       "kind": "informational",
@@ -22272,17 +22272,6 @@
       "chinaAnchored": true
     },
     {
-      "text": "china export controls ai",
-      "moment": "policy",
-      "persona": "importer",
-      "kind": "informational",
-      "computable": false,
-      "seed": "china export controls",
-      "source": "google",
-      "direction": "within-china",
-      "chinaAnchored": true
-    },
-    {
       "text": "china export controls rare earth",
       "moment": "policy",
       "persona": "importer",
@@ -22294,7 +22283,7 @@
       "chinaAnchored": true
     },
     {
-      "text": "china export controls critical minerals",
+      "text": "china export controls ai",
       "moment": "policy",
       "persona": "importer",
       "kind": "informational",
@@ -22306,6 +22295,17 @@
     },
     {
       "text": "china export controls robotics",
+      "moment": "policy",
+      "persona": "importer",
+      "kind": "informational",
+      "computable": false,
+      "seed": "china export controls",
+      "source": "google",
+      "direction": "within-china",
+      "chinaAnchored": true
+    },
+    {
+      "text": "china export controls on critical minerals",
       "moment": "policy",
       "persona": "importer",
       "kind": "informational",
