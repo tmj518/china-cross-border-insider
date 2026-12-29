@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T01:21:05.421Z",
+  "at": "2026-12-29T23:21:10.278Z",
   "providers": [
     "volces",
     "deepseek"
@@ -28,21 +28,67 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-fuel-price-cut-december-24-2026-per-tonne, 5 verified figure(s)"
+      "detail": "proposed china-2027-trade-in-policy-scope-subsidy-standards, 0 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "0 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-2027-trade-in-policy-scope-subsidy-standards.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "APPROVED: L5 3 issue(s), 3 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "3 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/china-2027-trade-in-policy-scope-subsidy-standards.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
     }
   ],
-  "verdict": "DUPLICATE-SUBJECT",
+  "verdict": "PUBLISHED-DEGRADED",
   "reasons": [
-    "the draft's title is a near-duplicate of china-fuel-price-cut-november-12-2026-diesel-per-tonne; a second page on the same event splits the signals"
+    "reviewer: 3 objection(s), advisory - published anyway"
   ],
-  "article": null,
+  "article": "china-2027-trade-in-policy-scope-subsidy-standards",
   "commit": null,
-  "usage": null,
+  "usage": {
+    "calls": 13,
+    "failed": 6,
+    "usd": 0.0325,
+    "promptTokens": 96425,
+    "completionTokens": 5848
+  },
   "route": "script",
   "categoryActivity": {
     "logistics": 1,
@@ -63,35 +109,41 @@
     "  ok    ndrc-article                 5997B  article archived",
     "  ok    moe-en-article              20270B  article archived",
     "  ok    moe-en-article              19107B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-15",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-29",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
     "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 920 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3026 characters but no document structure, trying the next one",
+    "  stream      : SSE, 234 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 955 characters but no document structure, trying the next one",
     "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 897 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 2883 characters but no document structure, trying the next one",
+    "  stream      : SSE, 226 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 904 characters but no document structure, trying the next one",
     "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 889 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 2869 characters but no document structure, trying the next one",
-    "  spent   : ~0.0227  (ceiling 0.40)",
+    "  stream      : SSE, 227 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 888 characters but no document structure, trying the next one",
+    "  spent   : ~0.0174  (ceiling 0.40)",
     "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : china-fuel-price-cut-december-24-2026-per-tonne",
-    "  keyword : China fuel price cut December 2026 yuan per tonne",
+    "  slug    : china-2027-trade-in-policy-scope-subsidy-standards",
+    "  keyword : China 2027 consumer goods trade-in policy subsidy standards",
     "  duplicate check: score 0",
-    "  slug    : china-fuel-price-cut-december-24-2026-per-tonne",
-    "  keyword : China fuel price cut December 2026 yuan per tonne",
-    "  category: logistics",
-    "  figures : 5",
+    "  slug    : china-2027-trade-in-policy-scope-subsidy-standards",
+    "  keyword : China 2027 consumer goods trade-in policy subsidy standards",
+    "  category: trade-policy",
+    "  figures : 0",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0227",
+    "  spend this run: ~$0.0174",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
-  ]
+  ],
+  "reviewAdvisory": [
+    "The review date is exactly six months from the publish date, which satisfies the rule; however the front matter title and subtitle are truncated mid-sentence, so the article as supplied cannot be published unattended.",
+    "The title ends on the conjunction 'but' and the subtitle ends mid-clause at 'the consumer', so the published headline and standfirst are incomplete.",
+    "The build accepts custom-calculation, cross-source, own-data or primary-source; 'cross-source' is valid, but the article rests on a single Xinhua report, so the declared gain overstates the sourcing."
+  ],
+  "seconds": 70
 }

@@ -147,6 +147,8 @@ The fourth use is the beef figure. The 500 million Canadian dollars projected fo
 
 > Also read: [China shifts consumption tax collection on cars](/blog/china-consumption-tax-collection-shift-2027/)
 
+> Also read: [China's 2027 trade-in notice keeps equipment support but](/blog/china-2027-trade-in-policy-scope-subsidy-standards/)
+
 ## For you
 
 - **Canadian importers of Chinese steel and aluminium:** rebuild the duty line in your landed-cost model to run the remission through 2028 and carry the full duty from 2029, so the cliff is visible in the model rather than discovered at renewal.

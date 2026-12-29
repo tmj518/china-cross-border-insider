@@ -143,6 +143,8 @@ Worked case, monthly model bill of 20,000 yuan:
   [assumes the bill is eligible token usage and the monthly ceiling is available]
 ```
 
+For the same question approached from another angle, see [china  trade in policy scope subsidy standards](/blog/china-2027-trade-in-policy-scope-subsidy-standards/).
+
 ## The point
 
 Shanghai has put a number on the running cost of a one-person AI business and agreed to pay part of it automatically: 5,000 yuan a month, 50,000 yuan a company, delivered as tokens are consumed. That is a real discount on a model bill and a small one against the cost of building a company. The reporting gives the payment terms and stops there, leaving the registration route for a foreign founder, the payment schedule and the community qualification unstated. A founder should price the subsidy against their own monthly token spend, treat the ten-month reading of the company ceiling as an assumption, and settle the company formation question with the commission before the discount enters a budget.

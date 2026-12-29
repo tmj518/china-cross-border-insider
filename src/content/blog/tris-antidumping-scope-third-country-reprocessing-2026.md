@@ -115,6 +115,8 @@ A six-month period of investigation (1 October 2025 to 31 March 2026), a four-pa
 
 **Where is the primary document?** Federal Register 91 FR 76232, published 25 November 2026, case A-570-230.
 
+For the same question approached from another angle, see [china  trade in policy scope subsidy standards](/blog/china-2027-trade-in-policy-scope-subsidy-standards/).
+
 ## Related reading
 
 The companion ruling on routing steel through Southeast Asia is in [two steel circumvention rulings from the same week](/blog/steel-circumvention-vietnam-caught-indonesia-not-2026/), and the duty arithmetic is worked through in [Section 301 exclusions extended to January 2027](/blog/section-301-exclusions-extended-january-2027/).
