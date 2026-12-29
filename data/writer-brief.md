@@ -1,28 +1,28 @@
 # Writer brief (generated)
 
-Source: index-audit-2026-12-21.json - URL Inspection of 109 published pages. Do not edit by hand.
+Source: index-audit-2026-12-28.json - URL Inspection of 116 published pages. Do not edit by hand.
 
 ## What Google did with this site
 
-- Indexed: 48 of 109
-- Indexed pages average 2101 words and 7 figure records
-- Unindexed pages average 1896 words and 7 figure records
+- Indexed: 49 of 116
+- Indexed pages average 2099 words and 7 figure records
+- Unindexed pages average 1940 words and 6 figure records
 - The newest page Google has indexed is dated 2026-11-05; anything after that is uncrawled, not rejected.
 
 ## Which sections Google took
 
 - (none): 6/12 indexed
-- trade-policy: 27/57 indexed
-- logistics: 6/13 indexed
+- sourcing: 5/11 indexed
+- trade-policy: 27/62 indexed
+- logistics: 6/14 indexed
 - platforms: 2/5 indexed
-- sourcing: 4/11 indexed
-- supply-chain: 3/11 indexed
+- supply-chain: 3/12 indexed
 
 ## THE RECIPE GOOGLE TOOK
 
-- Indexed titles average 75 characters; unindexed average 59. Write a descriptive title, not a short one.
-- 90% of indexed pages carry a comparison or cost table; only 85% of unindexed pages do. Every article gets at least one table.
-- Indexed pages average 2101 words and 7 figure records. Meet both.
+- Indexed titles average 74 characters; unindexed average 58. Write a descriptive title, not a short one.
+- 90% of indexed pages carry a comparison or cost table; only 87% of unindexed pages do. Every article gets at least one table.
+- Indexed pages average 2099 words and 7 figure records. Meet both.
 
 ## THE NOVEMBER ROUTE (what was getting indexed)
 

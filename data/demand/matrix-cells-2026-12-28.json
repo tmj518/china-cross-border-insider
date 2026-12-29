@@ -564,7 +564,9 @@
       "why": "",
       "directionMix": {
         "within-china": 53
-      }
+      },
+      "produced": "taken",
+      "producedAt": "2026-12-29"
     }
   ],
   "intents": [
