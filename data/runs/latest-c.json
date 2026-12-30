@@ -1,20 +1,21 @@
 {
-  "at": "2026-12-23T01:21:17.088Z",
-  "runId": "51217390605",
+  "at": "2026-12-30T01:22:51.677Z",
+  "runId": "52653674153",
   "route": "fallback",
   "verdict": "PUBLISHED",
-  "article": "flourishing-smart-wearables-in-china-bolster-health-monitoring",
-  "seconds": 18,
+  "article": "ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+  "seconds": 66,
   "usage": {
-    "calls": 2,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0021
+    "usd": 0.0026
   },
   "providers": [
     "volces"
   ],
   "reasons": [
-    "published /guide/flourishing-smart-wearables-in-china-bolster-health-monitoring/ from the queue"
+    "hk-macao-sars-chief-executives-pay-duty-visits-to-beijing: the model returned no JSON object",
+    "published /guide/ai-for-all-china-s-open-source-models-smart-solutions-fuel-development/ from the queue"
   ],
   "steps": [
     {
@@ -28,29 +29,39 @@
       "detail": "2 candidate(s)"
     },
     {
-      "name": "grounding flourishing-smart-wearables-in-china-bolster-health-monitoring",
+      "name": "grounding hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
       "ok": true,
       "detail": "procedural, no figures"
     },
     {
-      "name": "gates flourishing-smart-wearables-in-china-bolster-health-monitoring",
+      "name": "skipped hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
+      "ok": false,
+      "detail": "the model returned no JSON object"
+    },
+    {
+      "name": "grounding ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build flourishing-smart-wearables-in-china-bolster-health-monitoring",
+      "name": "build ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
     {
       "name": "inbound links",
       "ok": true,
-      "detail": "adora-flora-city-guangzhou-cruise-2027-voyages, beidou-terminal-devices-china-2026-importer-tracking"
+      "detail": "china-fuel-price-cut-december-2026, china-fuel-price-cut-november-12-2026-diesel-per-tonne"
     },
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/flourishing-smart-wearables-in-china-bolster-health-monitoring/"
+      "detail": "/guide/ai-for-all-china-s-open-source-models-smart-solutions-fuel-development/"
     }
   ],
   "researchLog": [

@@ -1,0 +1,70 @@
+{
+  "at": "2026-12-30T01:22:51.677Z",
+  "runId": "52653674153",
+  "route": "fallback",
+  "verdict": "PUBLISHED",
+  "article": "ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+  "seconds": 66,
+  "usage": {
+    "calls": 4,
+    "failed": 0,
+    "usd": 0.0026
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [
+    "hk-macao-sars-chief-executives-pay-duty-visits-to-beijing: the model returned no JSON object",
+    "published /guide/ai-for-all-china-s-open-source-models-smart-solutions-fuel-development/ from the queue"
+  ],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "2 candidate(s)"
+    },
+    {
+      "name": "grounding hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "skipped hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
+      "ok": false,
+      "detail": "the model returned no JSON object"
+    },
+    {
+      "name": "grounding ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "china-fuel-price-cut-december-2026, china-fuel-price-cut-november-12-2026-diesel-per-tonne"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/ai-for-all-china-s-open-source-models-smart-solutions-fuel-development/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}

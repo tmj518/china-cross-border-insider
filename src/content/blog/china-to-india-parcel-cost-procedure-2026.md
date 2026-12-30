@@ -3,7 +3,7 @@ figureFloorExempt: true
 title: "What a Parcel From China to India Actually Costs"
 description: "No official page publishes a per-parcel rate from China to India."
 publishDate: "2026-10-29"
-reviewBy: 2026-12-29
+reviewBy: 2027-06-28
 stakes: directional
 category: "logistics"
 audience: "both"

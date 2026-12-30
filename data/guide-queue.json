@@ -4870,7 +4870,7 @@
       "unit": "one application",
       "title": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
       "query": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"AI for all: China's open-source models, smart solutions fuel development of developing countries\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4898,7 +4898,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-12-30"
     }
   ],
   "updatedAt": "2026-12-23T07:20:33.733Z"
