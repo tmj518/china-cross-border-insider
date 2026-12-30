@@ -58,6 +58,9 @@ Bring the licence notes, the test results, the hardware comparison, and the name
 Compare the total cost of the open-source route with the alternative you would otherwise use. Include staff time for setup and maintenance, hardware, and review of outputs. Open-source models remove a licence fee but not the labour. If the labour is not available, the saving is not real.
 Write down the conditions under which you would stop. For example, stop if the licence changes, if the maintainer stops responding, or if the error rate on your task exceeds what a reviewer can absorb. Having the stop condition written before you start makes the decision easier later.
 
+
+For the same subject from another angle, see [brazil beef import additional 55 percent tariff october 2026](/blog/brazil-beef-import-additional-55-percent-tariff-october-2026/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-12-30; confirm the current rule with the authority named in each source above before you rely on a deadline.

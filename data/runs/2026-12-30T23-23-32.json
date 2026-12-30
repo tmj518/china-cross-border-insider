@@ -1,0 +1,205 @@
+{
+  "at": "2026-12-30T23:21:17.894Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "104 previous run(s), last 2026-12-29T23:21:10.278Z (PUBLISHED-DEGRADED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "3 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed china-2027-tariff-schedule-fuel-cell-lenses-temporary-rates, 6 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "6 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-2027-tariff-schedule-fuel-cell-lenses-temporary-rates.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 42 least-; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-2027-tariff-schedule-fuel-cell-lenses-temporary-rates.md"
+    },
+    {
+      "name": "reviewer (revision 1)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 42 least-; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-2027-tariff-schedule-fuel-cell-lenses-temporary-rates.md"
+    },
+    {
+      "name": "reviewer (revision 2)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: 42 least-; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict REJECTED"
+    }
+  ],
+  "verdict": "REJECTED",
+  "reasons": [
+    "L1: 1 gate failure(s): structural gates — dist rebuilt with the draft staged",
+    "L5: not run - an earlier layer failed",
+    "no attempt improved on the first (scores 201 -> 201 -> 201), so the objections are probably not mechanical"
+  ],
+  "article": null,
+  "commit": null,
+  "usage": {
+    "calls": 10,
+    "failed": 4,
+    "usd": 0.0317,
+    "promptTokens": 94064,
+    "completionTokens": 14662
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 1,
+    "sourcing": 0,
+    "trade-policy": 2,
+    "supply-chain": 0,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  ok    ndrc-briefing-article        5721B  article archived",
+    "  ok    ndrc-briefing-article        6074B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    state-council-policy-article    34375B  article archived",
+    "  ok    state-council-policy-article    25268B  article archived",
+    "  ok    state-council-policy-article    20312B  article archived",
+    "  ok    ndrc-article                26288B  article archived",
+    "  ok    ndrc-article                16268B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-30",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 1216 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 4874 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1211 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 4916 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 1205 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 4863 characters but no document structure, trying the next one",
+    "  spent   : ~0.0191  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
+    "  feasible: true",
+    "  slug    : china-2027-tariff-schedule-fuel-cell-lenses-temporary-rates",
+    "  keyword : China 2027 import tariff temporary rates fuel cell gas diffusion layer intraocular lens",
+    "  duplicate check: score 0",
+    "  slug    : china-2027-tariff-schedule-fuel-cell-lenses-temporary-rates",
+    "  keyword : China 2027 import tariff temporary rates fuel cell gas diffusion layer intraocular lens",
+    "  category: trade-policy",
+    "  figures : 6",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0191",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 42 least-"
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 42 least-"
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "figure is a measurement                not a measured value: 42 least-"
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "verdict": "REJECTED",
+    "layers": {
+      "L1": {
+        "pass": false,
+        "detail": "strict check as a published file: figure is a measurement                not a measured value: 42 least-"
+      },
+      "advisory": {
+        "pass": true,
+        "detail": "csp, structured data and the reviewer found nothing"
+      },
+      "L5": {
+        "pass": false,
+        "detail": "not run - an earlier layer failed"
+      }
+    }
+  },
+  "seconds": 135
+}
