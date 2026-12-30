@@ -1,27 +1,27 @@
 {
-  "at": "2026-12-23T07:21:01.868Z",
+  "at": "2026-12-30T07:20:54.678Z",
   "streaks": {
-    "fallback": {
-      "verdict": "PUBLISHED",
-      "count": 3,
-      "at": "2026-12-23T01:21:17.088Z"
-    },
     "c": {
       "verdict": "PUBLISHED",
       "count": 5,
       "at": "2026-12-21T07:20:45.022Z"
     },
+    "fallback": {
+      "verdict": "PUBLISHED",
+      "count": 3,
+      "at": "2026-12-30T01:22:51.677Z"
+    },
     "script": {
       "verdict": "PUBLISHED-DEGRADED",
       "count": 1,
-      "at": "2026-12-22T23:21:14.156Z"
+      "at": "2026-12-29T23:21:10.278Z"
     }
   },
   "lastRun": {
-    "at": "2026-12-23T01:21:17.088Z",
+    "at": "2026-12-30T01:22:51.677Z",
     "route": "fallback",
     "verdict": "PUBLISHED",
-    "article": "flourishing-smart-wearables-in-china-bolster-health-monitoring"
+    "article": "ai-for-all-china-s-open-source-models-smart-solutions-fuel-development"
   },
   "metrics": {
     "files": 1,
@@ -42,8 +42,8 @@
     ]
   },
   "warnings": [
-    "fallback has ended PUBLISHED 3 runs in a row.",
     "c has ended PUBLISHED 5 runs in a row.",
+    "fallback has ended PUBLISHED 3 runs in a row.",
     "The last run had 212 failures no fallback recovered ({\"no provider key present\":205,\"HTTP 401\":6,\"network timeout\":1}). Recovered failures are a fact about the route; unrecovered ones are a fault in the run."
   ]
 }

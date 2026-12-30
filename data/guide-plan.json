@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T07:20:34.491Z",
+  "at": "2026-12-30T07:20:26.795Z",
   "days": 90,
   "gsc": true,
   "plan": [
@@ -354,27 +354,27 @@
       }
     },
     {
-      "slug": "ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+      "slug": "malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
       "topic": "residence",
       "audience": [
         "relocating"
       ],
       "unit": "one application",
-      "title": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
-      "query": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
+      "title": "Malawi-China cooperation advances infrastructure, health and trade in 2026",
+      "query": "Malawi-China cooperation advances infrastructure, health and trade in 2026",
       "status": "queued",
-      "evidence": "demand matrix: \"AI for all: China's open-source models, smart solutions fuel development of developing countries\" (news)",
+      "evidence": "demand matrix: \"Malawi-China cooperation advances infrastructure, health and trade in 2026\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
         "https://english.www.gov.cn/",
         "https://www.gov.cn/zhengce/zuixin/"
       ],
       "fetchKeywords": [
-        "all:",
-        "China's",
-        "open-source",
-        "models,",
-        "smart"
+        "Malawi-China",
+        "cooperation",
+        "advances",
+        "infrastructure,",
+        "health"
       ],
       "facts": [],
       "mustSay": [],

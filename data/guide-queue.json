@@ -4900,7 +4900,46 @@
         "pagePosition": null
       },
       "doneAt": "2026-12-30"
+    },
+    {
+      "slug": "malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Malawi-China cooperation advances infrastructure, health and trade in 2026",
+      "query": "Malawi-China cooperation advances infrastructure, health and trade in 2026",
+      "status": "queued",
+      "evidence": "demand matrix: \"Malawi-China cooperation advances infrastructure, health and trade in 2026\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Malawi-China",
+        "cooperation",
+        "advances",
+        "infrastructure,",
+        "health"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
     }
   ],
-  "updatedAt": "2026-12-23T07:20:33.733Z"
+  "updatedAt": "2026-12-30T07:20:26.134Z"
 }
