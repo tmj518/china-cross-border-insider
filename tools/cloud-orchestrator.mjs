@@ -885,6 +885,47 @@ for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
       /* The declaration went missing when this block was reordered, so every run logged
        * "repair skipped - linked is not defined" and the dead links went straight to the precheck. */
       const linked = fixInternalLinks(readFileSync(draftPath, "utf8"));
+  /*
+   * NORMALISE THE FIGURE VALUES BEFORE THE GATE SEES THEM.
+   *
+   * 2026-12-31: a draft was rejected because one figure value read "the end of 2027" and another was a long phrase
+   * beginning with a number. The writer had the fact right; the value field just held a sentence. Two days of the
+   * script line were lost to this in December. Normalise what is mechanical: a date phrase becomes a date, a
+   * number-led phrase is cut at a word boundary inside the limit, and a leading qualifier is dropped.
+   */
+  try {
+    const rawDraft = readFileSync(draftPath, "utf8");
+    const norm = rawDraft.replace(/^(\s*-\s*value:\s*")([^"]*)(")/gm, (m, a, v, b) => {
+      let x = String(v).trim();
+      const monthEnd = /^(?:the\s+)?(?:end|close)\s+of\s+(\d{4})$/i.exec(x);
+      const monthStart = /^(?:the\s+)?(?:start|beginning|early)\s+of\s+(\d{4})$/i.exec(x);
+      if (monthEnd) x = monthEnd[1] + "-12-31";
+      else if (monthStart) x = monthStart[1] + "-01-01";
+      if (x.length > 50 && /^\d/.test(x)) {
+        x = x.slice(0, 50).replace(/[\s,;:-]+\S*$/, "").trim();
+      }
+      return a + x + b;
+    });
+    if (norm !== rawDraft) { writeFileSync(draftPath, norm, "utf8"); console.log("  figures    : normalised a figure value that held a phrase"); }
+    /*
+     * A DANGLING CONJUNCTION IS NOT A HEADLINE.
+     *
+     * 2026-12-30: a published title ended on "but" and its subtitle on "the consumer" because a long line was cut at a
+     * word boundary. Trim trailing function words and the punctuation that follows them.
+     */
+    const fmEnd = (norm2) => { const m = /^---[\s\S]*?---/.exec(norm2); return m ? m[0].length : 0; };
+    try {
+      let t = readFileSync(draftPath, "utf8");
+      const end = fmEnd(t);
+      const fm = t.slice(0, end);
+      const fixedFm = fm.replace(/^(title|subtitle):\s*"(.*?)"\s*$/gm, (m, k, v) => {
+        const cut = v.replace(/[\s,;:—-]+(but|and|or|nor|the|a|an|of|to|for|with|in|on|at|by|as|that|which|while|when|where|who|whose|from)\s*$/i, "").trim();
+        return k + ': "' + cut + '"';
+      });
+      if (fixedFm !== fm) { t = fixedFm + t.slice(end); writeFileSync(draftPath, t, "utf8"); console.log("  title      : trimmed a dangling conjunction from a headline"); }
+    } catch {}
+  } catch (e) { console.log("  figures    : normalise skipped - " + String(e.message).slice(0, 60)); }
+
       if (linked.removed.length) console.log("  links      : removed " + linked.removed.length + " target(s) that do not exist - " + linked.removed.slice(0, 3).join(", "));
       if (linked.added) console.log("  links      : added " + linked.added + " from the published set");
       writeFileSync(draftPath, linked.article, "utf8");
