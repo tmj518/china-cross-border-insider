@@ -174,4 +174,4 @@ For the same question approached from another angle, see [china 91 day discount 
 
 The cut is real and it is per tonne, which means it lands on the fuel line inside every inland leg and every indexed factory surcharge. The importer who restates quotes against the November 12 ceiling captures it. The importer who leaves the old quote in place pays the old number and hands the difference to the carrier or the factory. Ask for the consumption ratio, apply 625 to diesel and 645 to gasoline, and put the restatement date in writing.
 
-For the paperwork and the cost in one place, see [AI for all: China's open-source models, smart solutions fuel development of developing countries](/guide/ai-for-all-china-s-open-source-models-smart-solutions-fuel-development/).
+For the paperwork and the cost in one place, see AI for all: China's open-source models, smart solutions fuel development of developing countries.
