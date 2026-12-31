@@ -1,21 +1,20 @@
 {
-  "at": "2026-12-30T01:22:51.677Z",
-  "runId": "52653674153",
+  "at": "2026-12-31T12:21:46.163Z",
+  "runId": "52963594350",
   "route": "fallback",
   "verdict": "PUBLISHED",
-  "article": "ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
-  "seconds": 66,
+  "article": "malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
+  "seconds": 22,
   "usage": {
-    "calls": 4,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0026
+    "usd": 0.0025
   },
   "providers": [
     "volces"
   ],
   "reasons": [
-    "hk-macao-sars-chief-executives-pay-duty-visits-to-beijing: the model returned no JSON object",
-    "published /guide/ai-for-all-china-s-open-source-models-smart-solutions-fuel-development/ from the queue"
+    "published /guide/malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2/ from the queue"
   ],
   "steps": [
     {
@@ -26,42 +25,32 @@
     {
       "name": "queue",
       "ok": true,
-      "detail": "2 candidate(s)"
+      "detail": "8 candidate(s)"
     },
     {
-      "name": "grounding hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
+      "name": "grounding malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
       "ok": true,
       "detail": "procedural, no figures"
     },
     {
-      "name": "skipped hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
-      "ok": false,
-      "detail": "the model returned no JSON object"
-    },
-    {
-      "name": "grounding ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
-      "ok": true,
-      "detail": "procedural, no figures"
-    },
-    {
-      "name": "gates ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+      "name": "gates malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
+      "name": "build malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
     {
       "name": "inbound links",
       "ok": true,
-      "detail": "china-fuel-price-cut-december-2026, china-fuel-price-cut-november-12-2026-diesel-per-tonne"
+      "detail": "china-91-day-discount-treasury-600-billion-yuan-december-2026, china-apec-20-million-usd-practical-cooperation-fund"
     },
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/ai-for-all-china-s-open-source-models-smart-solutions-fuel-development/"
+      "detail": "/guide/malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2/"
     }
   ],
   "researchLog": [

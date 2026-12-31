@@ -4157,7 +4157,7 @@
       "unit": "one application",
       "title": "Malawi-China cooperation advances infrastructure, health and trade in 2026",
       "query": "Malawi-China cooperation advances infrastructure, health and trade in 2026",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"Malawi-China cooperation advances infrastructure, health and trade in 2026\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4185,7 +4185,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2026-12-31"
     },
     {
       "slug": "convert-foreign-driving-licence",
