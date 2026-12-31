@@ -128,39 +128,6 @@
       "doneAt": "2026-10-23"
     },
     {
-      "slug": "convert-foreign-driving-licence",
-      "topic": "driving",
-      "audience": [
-        "employee",
-        "relocating"
-      ],
-      "unit": "one conversion",
-      "title": "Converting a Foreign Driving Licence in China",
-      "query": "convert foreign driving license china",
-      "status": "done",
-      "sources": [
-        "https://gab.122.gov.cn/",
-        "https://www.gov.cn/"
-      ],
-      "fetchKeywords": [
-        "驾驶证",
-        "驾照",
-        "机动车",
-        "driving licence"
-      ],
-      "facts": [],
-      "mustSay": [
-        "A foreign licence is converted, not exchanged automatically: there is an application and usually a test.",
-        "The applicant needs a valid residence status of a minimum duration.",
-        "The theory test is the common requirement; the road test depends on the issuing country.",
-        "The foreign licence must be valid and translated."
-      ],
-      "avoid": [
-        "Do not state a fee or a test length unless the fact sheet contains it."
-      ],
-      "doneAt": "2026-10-23"
-    },
-    {
       "slug": "relocation-cost-per-cubic-metre",
       "topic": "relocation",
       "audience": [
@@ -885,55 +852,6 @@
         "pagePosition": null
       },
       "doneAt": "2026-10-27"
-    },
-    {
-      "slug": "china-driving-licence-renewal",
-      "topic": "driving",
-      "audience": [
-        "employee",
-        "relocating"
-      ],
-      "unit": "one renewal",
-      "title": "Renewing a Chinese Driving Licence",
-      "query": "china driving license renewal",
-      "status": "done",
-      "source": "demand",
-      "demandBreadth": 1,
-      "sources": [
-        "https://gab.122.gov.cn/",
-        "https://www.gov.cn/",
-        "https://www.nia.gov.cn/n741445/n741624/index.html"
-      ],
-      "fetchKeywords": [
-        "驾驶证",
-        "换证",
-        "体检",
-        "driving licence"
-      ],
-      "facts": [],
-      "mustSay": [
-        "A Chinese licence has an expiry date, and renewal is a separate procedure from conversion.",
-        "The medical check is part of the renewal, not a separate optional step.",
-        "The renewal window opens before expiry, and a licence that has lapsed is handled differently.",
-        "A foreign licence is not a substitute once the Chinese one has been issued."
-      ],
-      "avoid": [
-        "Do not state a fee, a validity period or a window in days unless the fact sheet contains it."
-      ],
-      "priorityScore": 2.5,
-      "priorityWhy": {
-        "basis": "harvested",
-        "base": 2.5,
-        "demandImpressions": 0,
-        "demandBreadth": 1,
-        "demandQuery": "",
-        "intent": 1,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "numbersPage": "https://www.nia.gov.cn/n741445/n741624/index.html",
-      "doneAt": "2026-10-30"
     },
     {
       "slug": "foreigner-buy-property-china",
@@ -2879,46 +2797,6 @@
       "doneAt": "2026-11-12"
     },
     {
-      "slug": "china-s-foreign-trade-growth-picks-up-pace-on-stellar-imports-booming-",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China's foreign trade growth picks up pace on stellar imports, booming AI demand",
-      "query": "China's foreign trade growth picks up pace on stellar imports, booming AI demand",
-      "status": "done",
-      "evidence": "demand matrix: \"China's foreign trade growth picks up pace on stellar imports, booming AI demand\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China's",
-        "foreign",
-        "trade",
-        "growth",
-        "picks"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-11-12"
-    },
-    {
       "slug": "former-deserted-chinese-mining-sites-star-again-via-lights-camera-acti",
       "topic": "residence",
       "audience": [
@@ -3431,46 +3309,6 @@
       "doneAt": "2026-11-21"
     },
     {
-      "slug": "china-africa-health-ties-bolster-local-capabilities",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China-Africa health ties bolster local capabilities",
-      "query": "China-Africa health ties bolster local capabilities",
-      "status": "done",
-      "evidence": "demand matrix: \"China-Africa health ties bolster local capabilities\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China-Africa",
-        "health",
-        "ties",
-        "bolster",
-        "local"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-11-22"
-    },
-    {
       "slug": "china-urges-u-s-to-revoke-proposed-telecom-restrictions-commerce-minis",
       "topic": "residence",
       "audience": [
@@ -3671,46 +3509,6 @@
       "doneAt": "2026-11-26"
     },
     {
-      "slug": "china-unveils-roadmap-for-next-generation-communication-networks",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China unveils roadmap for next-generation communication networks",
-      "query": "China unveils roadmap for next-generation communication networks",
-      "status": "done",
-      "evidence": "demand matrix: \"China unveils roadmap for next-generation communication networks\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China",
-        "unveils",
-        "roadmap",
-        "next-generation",
-        "communication"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-11-27"
-    },
-    {
       "slug": "china-urges-japan-to-accelerate-destruction-of-abandoned-chemical-weap",
       "topic": "residence",
       "audience": [
@@ -3751,46 +3549,6 @@
       "doneAt": "2026-11-28"
     },
     {
-      "slug": "china-launches-shenzhou-24-spaceship-opening-tiangong-space-station-to",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China launches Shenzhou-24 spaceship, opening Tiangong space station to first foreign astronaut",
-      "query": "China launches Shenzhou-24 spaceship, opening Tiangong space station to first foreign astronaut",
-      "status": "done",
-      "evidence": "demand matrix: \"China launches Shenzhou-24 spaceship, opening Tiangong space station to first foreign astronaut\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China",
-        "launches",
-        "Shenzhou-24",
-        "spaceship,",
-        "opening"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-11-28"
-    },
-    {
       "slug": "china-s-nanjing-port-sees-surge-in-vehicle-exports",
       "topic": "residence",
       "audience": [
@@ -3812,86 +3570,6 @@
         "Port",
         "sees",
         "surge"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-11-29"
-    },
-    {
-      "slug": "china-s-high-standard-opening-up-creates-new-opportunities-for-global-",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China's high-standard opening up creates new opportunities for global cooperation",
-      "query": "China's high-standard opening up creates new opportunities for global cooperation",
-      "status": "done",
-      "evidence": "demand matrix: \"China's high-standard opening up creates new opportunities for global cooperation\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China's",
-        "high-standard",
-        "opening",
-        "creates",
-        "opportunities"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-11-29"
-    },
-    {
-      "slug": "new-growth-drivers-fuel-china-s-industrial-profit-gains",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "New growth drivers fuel China's industrial profit gains",
-      "query": "New growth drivers fuel China's industrial profit gains",
-      "status": "done",
-      "evidence": "demand matrix: \"New growth drivers fuel China's industrial profit gains\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "growth",
-        "drivers",
-        "fuel",
-        "China's",
-        "industrial"
       ],
       "facts": [],
       "mustSay": [],
@@ -4231,200 +3909,6 @@
       "doneAt": "2026-12-02"
     },
     {
-      "slug": "xi-urges-advancing-rule-of-law-to-a-higher-level-in-china",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Xi urges advancing rule of law to a higher level in China",
-      "query": "Xi urges advancing rule of law to a higher level in China",
-      "status": "queued",
-      "evidence": "demand matrix: \"Xi urges advancing rule of law to a higher level in China\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "urges",
-        "advancing",
-        "rule",
-        "higher",
-        "level"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "xi-focus-preserving-revitalizing-china-s-intangible-cultural-heritage",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Xi Focus: Preserving, revitalizing China's intangible cultural heritage",
-      "query": "Xi Focus: Preserving, revitalizing China's intangible cultural heritage",
-      "status": "queued",
-      "evidence": "demand matrix: \"Xi Focus: Preserving, revitalizing China's intangible cultural heritage\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Focus:",
-        "Preserving,",
-        "revitalizing",
-        "China's",
-        "intangible"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "xi-replies-to-friends-of-understanding-china",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Xi replies to Friends of Understanding China",
-      "query": "Xi replies to Friends of Understanding China",
-      "status": "queued",
-      "evidence": "demand matrix: \"Xi replies to Friends of Understanding China\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "replies",
-        "Friends",
-        "Understanding",
-        "China"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "xi-peng-liyuan-have-tea-chat-with-kim-and-his-wife",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Xi, Peng Liyuan have tea chat with Kim and his wife",
-      "query": "Xi, Peng Liyuan have tea chat with Kim and his wife",
-      "status": "queued",
-      "evidence": "demand matrix: \"Xi, Peng Liyuan have tea chat with Kim and his wife\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Peng",
-        "Liyuan",
-        "have",
-        "chat",
-        "with"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "china-remains-committed-to-integrating-with-world-economy-for-shared-d",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China remains committed to integrating with world economy for shared development: premier",
-      "query": "China remains committed to integrating with world economy for shared development: premier",
-      "status": "queued",
-      "evidence": "demand matrix: \"China remains committed to integrating with world economy for shared development: premier\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China",
-        "remains",
-        "committed",
-        "integrating",
-        "with"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
       "slug": "china-s-top-political-advisor-accompanies-dprk-top-leader-on-visit-to-",
       "topic": "residence",
       "audience": [
@@ -4665,243 +4149,6 @@
       "doneAt": "2026-12-18"
     },
     {
-      "slug": "china-to-ensure-safety-health-of-panda-cubs-born-in-rok-spokesperson",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China to ensure safety, health of panda cubs born in ROK: spokesperson",
-      "query": "China to ensure safety, health of panda cubs born in ROK: spokesperson",
-      "status": "queued",
-      "evidence": "demand matrix: \"China to ensure safety, health of panda cubs born in ROK: spokesperson\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China",
-        "ensure",
-        "safety,",
-        "health",
-        "panda"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "world-s-largest-ftp-further-fueling-china-s-opening-up-drive",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "World's largest FTP further fueling China's opening-up drive",
-      "query": "World's largest FTP further fueling China's opening-up drive",
-      "status": "done",
-      "evidence": "demand matrix: \"World's largest FTP further fueling China's opening-up drive\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "World's",
-        "largest",
-        "further",
-        "fueling",
-        "China's"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-12-21"
-    },
-    {
-      "slug": "china-unveils-standards-roadmap-for-humanoid-robot-industry",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China unveils standards roadmap for humanoid robot industry",
-      "query": "China unveils standards roadmap for humanoid robot industry",
-      "status": "queued",
-      "evidence": "demand matrix: \"China unveils standards roadmap for humanoid robot industry\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China",
-        "unveils",
-        "standards",
-        "roadmap",
-        "humanoid"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "flourishing-smart-wearables-in-china-bolster-health-monitoring",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Flourishing smart wearables in China bolster health monitoring",
-      "query": "Flourishing smart wearables in China bolster health monitoring",
-      "status": "done",
-      "evidence": "demand matrix: \"Flourishing smart wearables in China bolster health monitoring\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Flourishing",
-        "smart",
-        "wearables",
-        "China",
-        "bolster"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-12-23"
-    },
-    {
-      "slug": "hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "HK, Macao SARs chief executives pay duty visits to Beijing",
-      "query": "HK, Macao SARs chief executives pay duty visits to Beijing",
-      "status": "queued",
-      "evidence": "demand matrix: \"HK, Macao SARs chief executives pay duty visits to Beijing\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Macao",
-        "SARs",
-        "chief",
-        "executives",
-        "duty"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "ai-for-all-china-s-open-source-models-smart-solutions-fuel-development",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
-      "query": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
-      "status": "done",
-      "evidence": "demand matrix: \"AI for all: China's open-source models, smart solutions fuel development of developing countries\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "all:",
-        "China's",
-        "open-source",
-        "models,",
-        "smart"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      },
-      "doneAt": "2026-12-30"
-    },
-    {
       "slug": "malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
       "topic": "residence",
       "audience": [
@@ -4939,6 +4186,26 @@
         "pageImpressions": 0,
         "pagePosition": null
       }
+    },
+    {
+      "slug": "convert-foreign-driving-licence",
+      "topic": "transit",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one licence",
+      "title": "Convert a Foreign Driving Licence in China: Steps and Documents",
+      "query": "convert foreign driving licence china"
+    },
+    {
+      "slug": "china-driving-licence-renewal",
+      "topic": "transit",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one renewal",
+      "title": "China Driving Licence Renewal for Foreigners: What to Bring",
+      "query": "china driving licence renewal foreigners"
     }
   ],
   "updatedAt": "2026-12-30T07:20:26.134Z"
