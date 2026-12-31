@@ -121,7 +121,14 @@ console.log("  every figure against them, which is why it is the fallback and no
 try {
   const out = execFileSync(process.execPath, [join(ROOT, "tools", "c-line-orchestrator.mjs")], {
     /* Mark the run so the C line never mistakes a fallback article for its own. */
-    env: { ...process.env, ROUTE: "fallback" },
+    /*
+     * THE FALLBACK IS THE DAY'S SAFETY NET, SO IT MUST NOT KEEP C'S CALENDAR.
+     *
+     * 2026-12-31 (Thursday): the script line was rejected twice, the fallback ran the guide line, and the guide line
+     * refused because it only publishes on Monday, Wednesday and Friday. The day ended empty. On a non-C day the
+     * fallback is the only thing left that can publish, so it lifts the day guard for this one run.
+     */
+    env: { ...process.env, ROUTE: "fallback", C_LINE_ANY_DAY: "1" },
     encoding: "utf8",
     timeout: 1800000,
     maxBuffer: 64 * 1024 * 1024,
