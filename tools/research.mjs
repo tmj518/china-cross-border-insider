@@ -281,8 +281,22 @@ function duplicateScore(proposal, ledger) {
     const proposalMeasure = MEASURE.test(String(proposal.keyword ?? "") + " " + String(proposal.slug ?? ""));
     const rowMeasure = MEASURE.test(String(row.keyword ?? "") + " " + String(row.slug ?? ""));
     const productDup = sharedProduct.length >= 2 && proposalMeasure && rowMeasure ? sharedProduct.length * 4 : 0;
-    const strong2 = strong || productDup > 0;   /* restored 2026-11-09: an edit removed it and the run died at this line */
-    const score = strong2 ? productDup + sharedVals.length * 3 + sameMeasure * 2 + sharedOrg.length : 0;
+    /*
+     * TITLE DUP: the same story proposed under a different figure set.
+     *
+     * 2026-12-31: the researcher proposed the fuel-price cut again, the writer wrote it, and the publish-time title
+     * guard refused it - so the day was lost after a full write and a full review. A proposal whose title shares most
+     * of its words with a published title is rejected here, before the writer is called.
+     */
+    const TSTOP = new Set(["china", "chinese", "2026", "2027", "2028", "the", "and", "from", "with", "for", "that", "percent"]);
+    const TT = (x) => new Set(String(x ?? "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 3 && !TSTOP.has(w)));
+    const pT = TT(proposal.title ?? proposal.keyword ?? "");
+    const rT = TT(row.title ?? row.keyword ?? row.slug ?? "");
+    const sharedT = [...pT].filter((w) => rT.has(w));
+    const titleDup = pT.size > 0 && rT.size > 0 && sharedT.length >= 4 && sharedT.length / Math.min(pT.size, rT.size) >= 0.6;
+    const strong2 = strong || productDup > 0 || titleDup;   /* restored 2026-11-09: an edit removed it and the run died at this line */
+    if (titleDup) best = { score: 30, against: row.slug, why: [`near-identical title: ${sharedT.slice(0, 5).join(", ")}`] };
+    const score = (strong2 ? productDup + sharedVals.length * 3 + sameMeasure * 2 + sharedOrg.length : 0) + (titleDup ? 30 : 0);
     if (score > best.score) {
       best = {
         score,
