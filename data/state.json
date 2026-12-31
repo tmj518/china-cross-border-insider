@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-30T23:21:17.894Z",
+  "lastRun": "2026-12-31T01:21:06.198Z",
   "lastVerdict": "REJECTED",
   "lastArticle": "china-2027-trade-in-policy-scope-subsidy-standards",
-  "runs": 105,
+  "runs": 106,
   "published": 81,
   "lastUsage": {
-    "calls": 10,
-    "failed": 4,
-    "usd": 0.0317,
-    "promptTokens": 94064,
-    "completionTokens": 14662
+    "calls": 14,
+    "failed": 8,
+    "usd": 0.0421,
+    "promptTokens": 95077,
+    "completionTokens": 14970
   }
 }
