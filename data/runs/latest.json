@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T01:21:06.198Z",
+  "at": "2026-12-31T23:21:10.873Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,7 +13,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "105 previous run(s), last 2026-12-30T23:21:17.894Z (REJECTED)"
+      "detail": "106 previous run(s), last 2026-12-31T01:21:06.198Z (REJECTED)"
     },
     {
       "name": "weekly ceiling",
@@ -28,79 +28,21 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-2027-trade-in-first-batch-49-billion-equipment-40-billion-consumer, 5 verified figure(s)"
+      "detail": "proposed china-fuel-price-cut-december-24-2026-per-tonne, 2 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
-    },
-    {
-      "name": "inbound precheck",
-      "ok": true,
-      "detail": "every internal link resolves"
-    },
-    {
-      "name": "writer",
-      "ok": true,
-      "detail": "draft at /data/drafts/china-2027-trade-in-first-batch-49-billion-equipment-40-billion-consumer.md"
-    },
-    {
-      "name": "reviewer",
-      "ok": false,
-      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: the end o; L5 not run - an earlier layer failed"
-    },
-    {
-      "name": "inbound precheck",
-      "ok": true,
-      "detail": "every internal link resolves"
-    },
-    {
-      "name": "writer (revision 1)",
-      "ok": true,
-      "detail": "draft at /data/drafts/china-2027-trade-in-first-batch-49-billion-equipment-40-billion-consumer.md"
-    },
-    {
-      "name": "reviewer (revision 1)",
-      "ok": false,
-      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: the end o; L5 not run - an earlier layer failed"
-    },
-    {
-      "name": "inbound precheck",
-      "ok": true,
-      "detail": "every internal link resolves"
-    },
-    {
-      "name": "writer (revision 2)",
-      "ok": true,
-      "detail": "draft at /data/drafts/china-2027-trade-in-first-batch-49-billion-equipment-40-billion-consumer.md"
-    },
-    {
-      "name": "reviewer (revision 2)",
-      "ok": false,
-      "detail": "REJECTED: L1 strict check as a published file: figure is a measurement                not a measured value: the end o; L5 not run - an earlier layer failed"
-    },
-    {
-      "name": "state written",
-      "ok": true,
-      "detail": "verdict REJECTED"
+      "detail": "2 sourced figure(s)"
     }
   ],
-  "verdict": "REJECTED",
+  "verdict": "DUPLICATE-SUBJECT",
   "reasons": [
-    "L1: 1 gate failure(s): structural gates — dist rebuilt with the draft staged",
-    "L5: not run - an earlier layer failed",
-    "no attempt improved on the first (scores 201 -> 201 -> 201), so the objections are probably not mechanical"
+    "the draft's title is a near-duplicate of china-fuel-price-cut-november-12-2026-diesel-per-tonne; a second page on the same event splits the signals"
   ],
   "article": null,
   "commit": null,
-  "usage": {
-    "calls": 14,
-    "failed": 8,
-    "usd": 0.0421,
-    "promptTokens": 95077,
-    "completionTokens": 14970
-  },
+  "usage": null,
   "route": "script",
   "categoryActivity": {
     "logistics": 1,
@@ -111,95 +53,45 @@
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  skip  sta-news-article                0B  not usable",
+    "  ok    china-daily-article         59258B  article archived",
+    "  ok    ndrc-briefing-article        5997B  article archived",
+    "  ok    ndrc-briefing-article        5721B  article archived",
+    "  ok    ndrc-briefing-article        6074B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
     "  ok    state-council-policy-article    34375B  article archived",
     "  ok    state-council-policy-article    25268B  article archived",
     "  ok    state-council-policy-article    20312B  article archived",
     "  ok    ndrc-article                26288B  article archived",
     "  ok    ndrc-article                16268B  article archived",
     "  ok    ndrc-article                 5997B  article archived",
-    "  ok    moe-en-article              20270B  article archived",
-    "  ok    moe-en-article              19107B  article archived",
-    "  ok    moe-en-article              21188B  article archived",
     "  fresh     : 0 article(s) dated today, newest 2026-12-30",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 944 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 3842 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 973 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 4013 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 1049 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 4407 characters but no document structure, trying the next one",
-    "  spent   : ~0.0188  (ceiling 0.40)",
-    "  model   : deepseek/deepseek-chat",
+    "  stream      : SSE, 446 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 1412 characters but no document structure, trying the next one",
+    "  stream      : SSE, 432 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 1377 characters but no document structure, trying the next one",
+    "  stream      : SSE, 433 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 1366 characters but no document structure, trying the next one",
+    "  spent   : ~0.0064  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
     "  feasible: true",
-    "  slug    : china-2027-trade-in-first-batch-49-billion-equipment-40-billion-consumer",
-    "  keyword : China 2027 trade-in subsidy equipment upgrade consumer goods first batch funding",
+    "  slug    : china-fuel-price-cut-december-24-2026-per-tonne",
+    "  keyword : China fuel price cut December 2026 per tonne",
     "  duplicate check: score 0",
-    "  slug    : china-2027-trade-in-first-batch-49-billion-equipment-40-billion-consumer",
-    "  keyword : China 2027 trade-in subsidy equipment upgrade consumer goods first batch funding",
+    "  slug    : china-fuel-price-cut-december-24-2026-per-tonne",
+    "  keyword : China fuel price cut December 2026 per tonne",
     "  category: trade-policy",
-    "  figures : 5",
+    "  figures : 2",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0188",
+    "  spend this run: ~$0.0064",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
-  ],
-  "attempts": [
-    {
-      "attempt": 1,
-      "score": 201,
-      "verdict": "REJECTED",
-      "issues": [
-        {
-          "fix": "figure is a measurement                not a measured value: the end o"
-        }
-      ]
-    },
-    {
-      "attempt": 2,
-      "score": 201,
-      "verdict": "REJECTED",
-      "issues": [
-        {
-          "fix": "figure is a measurement                not a measured value: the end o"
-        }
-      ]
-    },
-    {
-      "attempt": 3,
-      "score": 201,
-      "verdict": "REJECTED",
-      "issues": [
-        {
-          "fix": "figure is a measurement                not a measured value: the end o"
-        }
-      ]
-    }
-  ],
-  "qa": {
-    "verdict": "REJECTED",
-    "layers": {
-      "L1": {
-        "pass": false,
-        "detail": "strict check as a published file: figure is a measurement                not a measured value: the end o"
-      },
-      "advisory": {
-        "pass": true,
-        "detail": "csp, structured data and the reviewer found nothing"
-      },
-      "L5": {
-        "pass": false,
-        "detail": "not run - an earlier layer failed"
-      }
-    }
-  },
-  "seconds": 115
+  ]
 }

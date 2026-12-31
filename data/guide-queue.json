@@ -4208,7 +4208,9 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "status": "done",
+      "doneAt": "2027-01-01"
     },
     {
       "slug": "china-driving-licence-renewal",

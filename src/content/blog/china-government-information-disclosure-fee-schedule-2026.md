@@ -181,3 +181,5 @@ Scenario 4: an 11th request in a month that also returns 150 pages
 ## The point
 
 China's government information disclosure fee schedule prices transparency at 100 yuan per application item beyond the 10th request in a month, and 10 to 40 yuan per page beyond the 30th page of a single request. The 20-working-day payment deadline is the operational trap that voids a request if missed. For an importer, the arithmetic is simple: budget the fees before you file, and pay the notice before the clock runs out.
+
+For the paperwork and the cost in one place, see [Convert a Foreign Driving Licence in China: Steps and Documents](/guide/convert-foreign-driving-licence/).

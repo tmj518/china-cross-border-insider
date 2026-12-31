@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-31T12:21:46.163Z",
-  "runId": "52963594350",
+  "at": "2026-12-31T23:23:18.748Z",
+  "runId": "53054626412",
   "route": "fallback",
   "verdict": "PUBLISHED",
-  "article": "malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
-  "seconds": 22,
+  "article": "convert-foreign-driving-licence",
+  "seconds": 24,
   "usage": {
-    "calls": 2,
+    "calls": 1,
     "failed": 0,
-    "usd": 0.0025
+    "usd": 0.0004999999999999987
   },
   "providers": [
     "volces"
   ],
   "reasons": [
-    "published /guide/malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2/ from the queue"
+    "published /guide/convert-foreign-driving-licence/ from the queue"
   ],
   "steps": [
     {
@@ -25,32 +25,32 @@
     {
       "name": "queue",
       "ok": true,
-      "detail": "8 candidate(s)"
+      "detail": "7 candidate(s)"
     },
     {
-      "name": "grounding malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
+      "name": "grounding convert-foreign-driving-licence",
       "ok": true,
       "detail": "procedural, no figures"
     },
     {
-      "name": "gates malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
+      "name": "gates convert-foreign-driving-licence",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
+      "name": "build convert-foreign-driving-licence",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
     {
       "name": "inbound links",
       "ok": true,
-      "detail": "china-91-day-discount-treasury-600-billion-yuan-december-2026, china-apec-20-million-usd-practical-cooperation-fund"
+      "detail": "china-foreign-trade-first-ten-months-2026-import-growth, china-government-information-disclosure-fee-schedule-2026"
     },
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2/"
+      "detail": "/guide/convert-foreign-driving-licence/"
     }
   ],
   "researchLog": [
