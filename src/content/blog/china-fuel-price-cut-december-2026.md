@@ -150,4 +150,4 @@ The notice states neither density nor consumption.
 
 The NDRC gave importers a priced change in a unit they do not buy in. Two per-tonne reductions, effective at 24:00 on 24 December 2026, convert to roughly a fifth of a yuan per litre of diesel and a little less per litre of gasoline, and that is the entire size of the pool. Whether any of it reaches your invoice is decided by a fuel surcharge clause the notice does not touch. Read the clause before you read the saving.
 
-For the paperwork and the cost in one place, see [AI for all: China's open-source models, smart solutions fuel development of developing countries](/guide/ai-for-all-china-s-open-source-models-smart-solutions-fuel-development/).
+For the paperwork and the cost in one place, see AI for all: China's open-source models, smart solutions fuel development of developing countries.
