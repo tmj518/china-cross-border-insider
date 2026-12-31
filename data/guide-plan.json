@@ -1,8 +1,47 @@
 {
-  "at": "2026-12-30T07:20:26.795Z",
+  "at": "2026-12-31T07:20:30.454Z",
   "days": 90,
   "gsc": true,
   "plan": [
+    {
+      "slug": "from-boosting-domestic-demand-to-further-opening-up-what-china-s-econo",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "From boosting domestic demand to further opening up, what China's economic priorities signal for 2027",
+      "query": "From boosting domestic demand to further opening up, what China's economic priorities signal for 2027",
+      "status": "queued",
+      "evidence": "demand matrix: \"From boosting domestic demand to further opening up, what China's economic priorities signal for 2027\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "From",
+        "boosting",
+        "domestic",
+        "demand",
+        "further"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 3,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 1,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
     {
       "slug": "fire-at-apartment-building-in-north-china-s-shanxi-leaves-14-dead",
       "topic": "residence",
@@ -43,317 +82,6 @@
       }
     },
     {
-      "slug": "xi-urges-advancing-rule-of-law-to-a-higher-level-in-china",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Xi urges advancing rule of law to a higher level in China",
-      "query": "Xi urges advancing rule of law to a higher level in China",
-      "status": "queued",
-      "evidence": "demand matrix: \"Xi urges advancing rule of law to a higher level in China\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "urges",
-        "advancing",
-        "rule",
-        "higher",
-        "level"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "xi-focus-preserving-revitalizing-china-s-intangible-cultural-heritage",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Xi Focus: Preserving, revitalizing China's intangible cultural heritage",
-      "query": "Xi Focus: Preserving, revitalizing China's intangible cultural heritage",
-      "status": "queued",
-      "evidence": "demand matrix: \"Xi Focus: Preserving, revitalizing China's intangible cultural heritage\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Focus:",
-        "Preserving,",
-        "revitalizing",
-        "China's",
-        "intangible"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "xi-replies-to-friends-of-understanding-china",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Xi replies to Friends of Understanding China",
-      "query": "Xi replies to Friends of Understanding China",
-      "status": "queued",
-      "evidence": "demand matrix: \"Xi replies to Friends of Understanding China\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "replies",
-        "Friends",
-        "Understanding",
-        "China"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "xi-peng-liyuan-have-tea-chat-with-kim-and-his-wife",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Xi, Peng Liyuan have tea chat with Kim and his wife",
-      "query": "Xi, Peng Liyuan have tea chat with Kim and his wife",
-      "status": "queued",
-      "evidence": "demand matrix: \"Xi, Peng Liyuan have tea chat with Kim and his wife\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Peng",
-        "Liyuan",
-        "have",
-        "chat",
-        "with"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "china-remains-committed-to-integrating-with-world-economy-for-shared-d",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China remains committed to integrating with world economy for shared development: premier",
-      "query": "China remains committed to integrating with world economy for shared development: premier",
-      "status": "queued",
-      "evidence": "demand matrix: \"China remains committed to integrating with world economy for shared development: premier\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China",
-        "remains",
-        "committed",
-        "integrating",
-        "with"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "china-to-ensure-safety-health-of-panda-cubs-born-in-rok-spokesperson",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China to ensure safety, health of panda cubs born in ROK: spokesperson",
-      "query": "China to ensure safety, health of panda cubs born in ROK: spokesperson",
-      "status": "queued",
-      "evidence": "demand matrix: \"China to ensure safety, health of panda cubs born in ROK: spokesperson\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China",
-        "ensure",
-        "safety,",
-        "health",
-        "panda"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "china-unveils-standards-roadmap-for-humanoid-robot-industry",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "China unveils standards roadmap for humanoid robot industry",
-      "query": "China unveils standards roadmap for humanoid robot industry",
-      "status": "queued",
-      "evidence": "demand matrix: \"China unveils standards roadmap for humanoid robot industry\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "China",
-        "unveils",
-        "standards",
-        "roadmap",
-        "humanoid"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "hk-macao-sars-chief-executives-pay-duty-visits-to-beijing",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "HK, Macao SARs chief executives pay duty visits to Beijing",
-      "query": "HK, Macao SARs chief executives pay duty visits to Beijing",
-      "status": "queued",
-      "evidence": "demand matrix: \"HK, Macao SARs chief executives pay duty visits to Beijing\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Macao",
-        "SARs",
-        "chief",
-        "executives",
-        "duty"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
       "slug": "malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
       "topic": "residence",
       "audience": [
@@ -375,6 +103,245 @@
         "advances",
         "infrastructure,",
         "health"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "convert-foreign-driving-licence",
+      "topic": "transit",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one licence",
+      "title": "Convert a Foreign Driving Licence in China: Steps and Documents",
+      "query": "convert foreign driving licence china",
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 1.8,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 1,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "china-driving-licence-renewal",
+      "topic": "transit",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one renewal",
+      "title": "China Driving Licence Renewal for Foreigners: What to Bring",
+      "query": "china driving licence renewal foreigners",
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 1.8,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 1,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China increasing health spending to reduce financial burden on citizens",
+      "query": "China increasing health spending to reduce financial burden on citizens",
+      "status": "queued",
+      "evidence": "demand matrix: \"China increasing health spending to reduce financial burden on citizens\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China",
+        "increasing",
+        "health",
+        "spending",
+        "reduce"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "china-s-manufacturing-pmi-edges-up-as-production-expands-new-growth-dr",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China's manufacturing PMI edges up as production expands, new growth drivers gain ground",
+      "query": "China's manufacturing PMI edges up as production expands, new growth drivers gain ground",
+      "status": "queued",
+      "evidence": "demand matrix: \"China's manufacturing PMI edges up as production expands, new growth drivers gain ground\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China's",
+        "manufacturing",
+        "edges",
+        "production",
+        "expands,"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "china-extends-tariff-suspension-on-certain-canadian-imports-through-20",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China extends tariff suspension on certain Canadian imports through 2028",
+      "query": "China extends tariff suspension on certain Canadian imports through 2028",
+      "status": "queued",
+      "evidence": "demand matrix: \"China extends tariff suspension on certain Canadian imports through 2028\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China",
+        "extends",
+        "tariff",
+        "suspension",
+        "certain"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "china-ramps-up-token-factories-to-power-ai-driven-economy",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "China ramps up token factories to power AI-driven economy",
+      "query": "China ramps up token factories to power AI-driven economy",
+      "status": "queued",
+      "evidence": "demand matrix: \"China ramps up token factories to power AI-driven economy\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "China",
+        "ramps",
+        "token",
+        "factories",
+        "power"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "tesla-s-shanghai-gigafactory-sees-annual-output-top-1-million-for-firs",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Tesla's Shanghai Gigafactory sees annual output top 1 million for first time",
+      "query": "Tesla's Shanghai Gigafactory sees annual output top 1 million for first time",
+      "status": "queued",
+      "evidence": "demand matrix: \"Tesla's Shanghai Gigafactory sees annual output top 1 million for first time\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Tesla's",
+        "Shanghai",
+        "Gigafactory",
+        "sees",
+        "annual"
       ],
       "facts": [],
       "mustSay": [],
