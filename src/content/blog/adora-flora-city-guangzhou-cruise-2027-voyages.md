@@ -169,3 +169,5 @@ For the paperwork and the cost in one place, see World's largest FTP further fue
 For the paperwork and the cost in one place, see Flourishing smart wearables in China bolster health monitoring.
 
 For the paperwork and the cost in one place, see [China Driving Licence Renewal for Foreigners: What to Bring](/guide/china-driving-licence-renewal/).
+
+For the paperwork and the cost in one place, see [China increasing health spending to reduce financial burden on citizens](/guide/china-increasing-health-spending-to-reduce-financial-burden-on-citizen/).

@@ -1,20 +1,20 @@
 {
-  "at": "2027-01-01T01:22:54.329Z",
-  "runId": "53068367373",
-  "route": "fallback",
+  "at": "2027-01-01T07:20:51.433Z",
+  "runId": "53106102794",
+  "route": "c",
   "verdict": "PUBLISHED",
-  "article": "china-driving-licence-renewal",
-  "seconds": 14,
+  "article": "china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
+  "seconds": 22,
   "usage": {
-    "calls": 1,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0022999999999999965
+    "usd": 0.0022
   },
   "providers": [
     "volces"
   ],
   "reasons": [
-    "published /guide/china-driving-licence-renewal/ from the queue"
+    "published /guide/china-increasing-health-spending-to-reduce-financial-burden-on-citizen/ from the queue"
   ],
   "steps": [
     {
@@ -25,32 +25,32 @@
     {
       "name": "queue",
       "ok": true,
-      "detail": "6 candidate(s)"
+      "detail": "7 candidate(s)"
     },
     {
-      "name": "grounding china-driving-licence-renewal",
+      "name": "grounding china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
       "ok": true,
       "detail": "procedural, no figures"
     },
     {
-      "name": "gates china-driving-licence-renewal",
+      "name": "gates china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build china-driving-licence-renewal",
+      "name": "build china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
     {
       "name": "inbound links",
       "ok": true,
-      "detail": "adora-flora-city-guangzhou-cruise-2027-voyages, china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026"
+      "detail": "china-accounting-15th-five-year-plan-2026, adora-flora-city-guangzhou-cruise-2027-voyages"
     },
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/china-driving-licence-renewal/"
+      "detail": "/guide/china-increasing-health-spending-to-reduce-financial-burden-on-citizen/"
     }
   ],
   "researchLog": [

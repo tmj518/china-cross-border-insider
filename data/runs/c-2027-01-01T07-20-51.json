@@ -1,0 +1,59 @@
+{
+  "at": "2027-01-01T07:20:51.433Z",
+  "runId": "53106102794",
+  "route": "c",
+  "verdict": "PUBLISHED",
+  "article": "china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
+  "seconds": 22,
+  "usage": {
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0022
+  },
+  "providers": [
+    "volces"
+  ],
+  "reasons": [
+    "published /guide/china-increasing-health-spending-to-reduce-financial-burden-on-citizen/ from the queue"
+  ],
+  "steps": [
+    {
+      "name": "credentials",
+      "ok": true,
+      "detail": "46 key chars, model ep-20251220173606-gzxdg"
+    },
+    {
+      "name": "queue",
+      "ok": true,
+      "detail": "7 candidate(s)"
+    },
+    {
+      "name": "grounding china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
+      "ok": true,
+      "detail": "procedural, no figures"
+    },
+    {
+      "name": "gates china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
+      "ok": true,
+      "detail": "structure ok, procedural (no figures)"
+    },
+    {
+      "name": "build china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
+      "ok": true,
+      "detail": "site builds with the guide in place"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "china-accounting-15th-five-year-plan-2026, adora-flora-city-guangzhou-cruise-2027-voyages"
+    },
+    {
+      "name": "published",
+      "ok": true,
+      "detail": "/guide/china-increasing-health-spending-to-reduce-financial-burden-on-citizen/"
+    }
+  ],
+  "researchLog": [
+    "model : volces/ep-20251220173606-gzxdg"
+  ]
+}

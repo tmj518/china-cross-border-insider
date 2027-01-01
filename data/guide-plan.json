@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T07:20:30.454Z",
+  "at": "2027-01-01T07:20:29.572Z",
   "days": 90,
   "gsc": true,
   "plan": [
@@ -76,89 +76,6 @@
         "demandBreadth": 0,
         "demandQuery": "",
         "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2",
-      "topic": "residence",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one application",
-      "title": "Malawi-China cooperation advances infrastructure, health and trade in 2026",
-      "query": "Malawi-China cooperation advances infrastructure, health and trade in 2026",
-      "status": "queued",
-      "evidence": "demand matrix: \"Malawi-China cooperation advances infrastructure, health and trade in 2026\" (news)",
-      "sources": [
-        "https://www.nia.gov.cn/n741440/n741567/index.html",
-        "https://english.www.gov.cn/",
-        "https://www.gov.cn/zhengce/zuixin/"
-      ],
-      "fetchKeywords": [
-        "Malawi-China",
-        "cooperation",
-        "advances",
-        "infrastructure,",
-        "health"
-      ],
-      "facts": [],
-      "mustSay": [],
-      "avoid": [],
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 3,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 0.6,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "convert-foreign-driving-licence",
-      "topic": "transit",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one licence",
-      "title": "Convert a Foreign Driving Licence in China: Steps and Documents",
-      "query": "convert foreign driving licence china",
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 1.8,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 1,
-        "gap": 1,
-        "pageImpressions": 0,
-        "pagePosition": null
-      }
-    },
-    {
-      "slug": "china-driving-licence-renewal",
-      "topic": "transit",
-      "audience": [
-        "relocating"
-      ],
-      "unit": "one renewal",
-      "title": "China Driving Licence Renewal for Foreigners: What to Bring",
-      "query": "china driving licence renewal foreigners",
-      "priorityScore": 1.8,
-      "priorityWhy": {
-        "basis": "prior",
-        "base": 1.8,
-        "demandImpressions": 0,
-        "demandBreadth": 0,
-        "demandQuery": "",
-        "intent": 1,
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
@@ -342,6 +259,123 @@
         "Gigafactory",
         "sees",
         "annual"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "more-couples-say-i-do-on-new-year-s-day-as-china-s-sweet-economy-gains",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "More couples say \"I do\" on New Year's Day as China's \"sweet economy\" gains momentum",
+      "query": "More couples say \"I do\" on New Year's Day as China's \"sweet economy\" gains momentum",
+      "status": "queued",
+      "evidence": "demand matrix: \"More couples say \"I do\" on New Year's Day as China's \"sweet economy\" gains momentum\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "More",
+        "couples",
+        "Year's",
+        "China's",
+        "\"sweet"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "xinhua-pictures-of-the-year-2026-china-news",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Xinhua Pictures of the Year 2026: China News",
+      "query": "Xinhua Pictures of the Year 2026: China News",
+      "status": "queued",
+      "evidence": "demand matrix: \"Xinhua Pictures of the Year 2026: China News\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Xinhua",
+        "Pictures",
+        "Year",
+        "2026:",
+        "China"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "hope-in-african-orchards-flavor-in-chinese-baskets-the-journey-of-keny",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Hope in African orchards, flavor in Chinese baskets: the journey of Kenyan avocados",
+      "query": "Hope in African orchards, flavor in Chinese baskets: the journey of Kenyan avocados",
+      "status": "queued",
+      "evidence": "demand matrix: \"Hope in African orchards, flavor in Chinese baskets: the journey of Kenyan avocados\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Hope",
+        "African",
+        "orchards,",
+        "flavor",
+        "Chinese"
       ],
       "facts": [],
       "mustSay": [],

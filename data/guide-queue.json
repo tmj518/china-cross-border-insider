@@ -4245,7 +4245,7 @@
       "unit": "one application",
       "title": "China increasing health spending to reduce financial burden on citizens",
       "query": "China increasing health spending to reduce financial burden on citizens",
-      "status": "queued",
+      "status": "done",
       "evidence": "demand matrix: \"China increasing health spending to reduce financial burden on citizens\" (news)",
       "sources": [
         "https://www.nia.gov.cn/n741440/n741567/index.html",
@@ -4273,7 +4273,8 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "doneAt": "2027-01-01"
     },
     {
       "slug": "china-s-manufacturing-pmi-edges-up-as-production-expands-new-growth-dr",
@@ -4469,7 +4470,124 @@
         "pageImpressions": 0,
         "pagePosition": null
       }
+    },
+    {
+      "slug": "more-couples-say-i-do-on-new-year-s-day-as-china-s-sweet-economy-gains",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "More couples say \"I do\" on New Year's Day as China's \"sweet economy\" gains momentum",
+      "query": "More couples say \"I do\" on New Year's Day as China's \"sweet economy\" gains momentum",
+      "status": "queued",
+      "evidence": "demand matrix: \"More couples say \"I do\" on New Year's Day as China's \"sweet economy\" gains momentum\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "More",
+        "couples",
+        "Year's",
+        "China's",
+        "\"sweet"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "xinhua-pictures-of-the-year-2026-china-news",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Xinhua Pictures of the Year 2026: China News",
+      "query": "Xinhua Pictures of the Year 2026: China News",
+      "status": "queued",
+      "evidence": "demand matrix: \"Xinhua Pictures of the Year 2026: China News\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Xinhua",
+        "Pictures",
+        "Year",
+        "2026:",
+        "China"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
+    },
+    {
+      "slug": "hope-in-african-orchards-flavor-in-chinese-baskets-the-journey-of-keny",
+      "topic": "residence",
+      "audience": [
+        "relocating"
+      ],
+      "unit": "one application",
+      "title": "Hope in African orchards, flavor in Chinese baskets: the journey of Kenyan avocados",
+      "query": "Hope in African orchards, flavor in Chinese baskets: the journey of Kenyan avocados",
+      "status": "queued",
+      "evidence": "demand matrix: \"Hope in African orchards, flavor in Chinese baskets: the journey of Kenyan avocados\" (news)",
+      "sources": [
+        "https://www.nia.gov.cn/n741440/n741567/index.html",
+        "https://english.www.gov.cn/",
+        "https://www.gov.cn/zhengce/zuixin/"
+      ],
+      "fetchKeywords": [
+        "Hope",
+        "African",
+        "orchards,",
+        "flavor",
+        "Chinese"
+      ],
+      "facts": [],
+      "mustSay": [],
+      "avoid": [],
+      "priorityScore": 1.8,
+      "priorityWhy": {
+        "basis": "prior",
+        "base": 3,
+        "demandImpressions": 0,
+        "demandBreadth": 0,
+        "demandQuery": "",
+        "intent": 0.6,
+        "gap": 1,
+        "pageImpressions": 0,
+        "pagePosition": null
+      }
     }
   ],
-  "updatedAt": "2026-12-31T07:20:29.907Z"
+  "updatedAt": "2027-01-01T07:20:28.400Z"
 }
