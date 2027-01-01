@@ -171,3 +171,5 @@ For the paperwork and the cost in one place, see Flu cases rise across China as 
 For the paperwork and the cost in one place, see China's basic medical insurance enrollment rises for second consecutive year.
 
 For the paperwork and the cost in one place, see China's basic medical insurance covers 1.331 billion people.
+
+For the paperwork and the cost in one place, see [China Driving Licence Renewal for Foreigners: What to Bring](/guide/china-driving-licence-renewal/).

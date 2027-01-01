@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T23:21:10.873Z",
+  "at": "2027-01-01T01:20:59.235Z",
   "providers": [
     "volces",
     "deepseek"
@@ -28,21 +28,79 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-fuel-price-cut-december-24-2026-per-tonne, 2 verified figure(s)"
+      "detail": "proposed china-consumption-tax-retail-stage-five-categories-2027, 3 verified figure(s)"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "2 sourced figure(s)"
+      "detail": "3 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-five-categories-2027.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: no hedging words                       fairly; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-five-categories-2027.md"
+    },
+    {
+      "name": "reviewer (revision 1)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: no hedging words                       fairly; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-five-categories-2027.md"
+    },
+    {
+      "name": "reviewer (revision 2)",
+      "ok": false,
+      "detail": "REJECTED: L1 strict check as a published file: no hedging words                       fairly; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict REJECTED"
     }
   ],
-  "verdict": "DUPLICATE-SUBJECT",
+  "verdict": "REJECTED",
   "reasons": [
-    "the draft's title is a near-duplicate of china-fuel-price-cut-november-12-2026-diesel-per-tonne; a second page on the same event splits the signals"
+    "L1: 1 gate failure(s): structural gates — dist rebuilt with the draft staged",
+    "L5: not run - an earlier layer failed",
+    "no attempt improved on the first (scores 201 -> 201 -> 201), so the objections are probably not mechanical"
   ],
   "article": null,
   "commit": null,
-  "usage": null,
+  "usage": {
+    "calls": 14,
+    "failed": 8,
+    "usd": 0.0391,
+    "promptTokens": 96743,
+    "completionTokens": 11784
+  },
   "route": "script",
   "categoryActivity": {
     "logistics": 1,
@@ -53,45 +111,95 @@
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  ok    china-daily-article         59258B  article archived",
-    "  ok    ndrc-briefing-article        5997B  article archived",
-    "  ok    ndrc-briefing-article        5721B  article archived",
-    "  ok    ndrc-briefing-article        6074B  article archived",
-    "  ok    sta-news-article           106658B  article archived",
-    "  ok    sta-news-article           106658B  article archived",
-    "  ok    sta-news-article           106658B  article archived",
+    "  skip  sta-news-article                0B  not usable",
+    "  skip  sta-news-article                0B  not usable",
     "  ok    state-council-policy-article    34375B  article archived",
     "  ok    state-council-policy-article    25268B  article archived",
     "  ok    state-council-policy-article    20312B  article archived",
     "  ok    ndrc-article                26288B  article archived",
     "  ok    ndrc-article                16268B  article archived",
     "  ok    ndrc-article                 5997B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-30",
+    "  ok    moe-en-article              20270B  article archived",
+    "  ok    moe-en-article              19107B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2026-12-31",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
-    "  stream      : SSE, 446 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 1412 characters but no document structure, trying the next one",
-    "  stream      : SSE, 432 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 1377 characters but no document structure, trying the next one",
-    "  stream      : SSE, 433 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 1366 characters but no document structure, trying the next one",
-    "  spent   : ~0.0064  (ceiling 0.40)",
-    "  model   : volces/ep-20251220173606-gzxdg",
+    "  provider   : volces timed out - parked for the rest of this run",
+    "  stream      : SSE, 381 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 1520 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 821 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 3165 characters but no document structure, trying the next one",
+    "  provider   : volces is parked after a timeout - going straight to deepseek",
+    "  stream      : SSE, 783 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3039 characters but no document structure, trying the next one",
+    "  spent   : ~0.0188  (ceiling 0.40)",
+    "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : china-fuel-price-cut-december-24-2026-per-tonne",
-    "  keyword : China fuel price cut December 2026 per tonne",
+    "  slug    : china-consumption-tax-retail-stage-five-categories-2027",
+    "  keyword : China consumption tax retail stage 2027 importer",
     "  duplicate check: score 0",
-    "  slug    : china-fuel-price-cut-december-24-2026-per-tonne",
-    "  keyword : China fuel price cut December 2026 per tonne",
+    "  slug    : china-consumption-tax-retail-stage-five-categories-2027",
+    "  keyword : China consumption tax retail stage 2027 importer",
     "  category: trade-policy",
-    "  figures : 2",
+    "  figures : 4",
     "  evidence check:",
     "    external figures : 0",
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0064",
+    "  spend this run: ~$0.0188",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
-  ]
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "no hedging words                       fairly"
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "no hedging words                       fairly"
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "score": 201,
+      "verdict": "REJECTED",
+      "issues": [
+        {
+          "fix": "no hedging words                       fairly"
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "verdict": "REJECTED",
+    "layers": {
+      "L1": {
+        "pass": false,
+        "detail": "strict check as a published file: no hedging words                       fairly"
+      },
+      "advisory": {
+        "pass": true,
+        "detail": "csp, structured data and the reviewer found nothing"
+      },
+      "L5": {
+        "pass": false,
+        "detail": "not run - an earlier layer failed"
+      }
+    }
+  },
+  "seconds": 101
 }

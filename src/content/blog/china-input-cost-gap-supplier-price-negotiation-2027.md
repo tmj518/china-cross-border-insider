@@ -3,7 +3,7 @@ title: "Your Supplier's Input Costs Rose 5.8%. Your 2027 Invoice Should Not."
 subtitle: "China's August 2026 price data shows what factories paid for inputs rising faster than what they charged for output, and that 4.3-point gap is the buyer's room"
 description: "In August 2026 China's purchasing price index rose 5.8% year on year against 3.8% at the factory gate, a 4.3-point gap. On a 500,000-dollar sourcing budget that is 21,500 dollars, and it decides who absorbs a supplier price increase."
 publishDate: 2026-10-07
-reviewBy: 2026-12-31
+reviewBy: 2027-06-30
 stakes: priced
 category: "supply-chain"
 audience: "both"

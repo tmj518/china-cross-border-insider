@@ -1,20 +1,20 @@
 {
-  "at": "2026-12-31T23:23:18.748Z",
-  "runId": "53054626412",
+  "at": "2027-01-01T01:22:54.329Z",
+  "runId": "53068367373",
   "route": "fallback",
   "verdict": "PUBLISHED",
-  "article": "convert-foreign-driving-licence",
-  "seconds": 24,
+  "article": "china-driving-licence-renewal",
+  "seconds": 14,
   "usage": {
     "calls": 1,
     "failed": 0,
-    "usd": 0.0004999999999999987
+    "usd": 0.0022999999999999965
   },
   "providers": [
     "volces"
   ],
   "reasons": [
-    "published /guide/convert-foreign-driving-licence/ from the queue"
+    "published /guide/china-driving-licence-renewal/ from the queue"
   ],
   "steps": [
     {
@@ -25,32 +25,32 @@
     {
       "name": "queue",
       "ok": true,
-      "detail": "7 candidate(s)"
+      "detail": "6 candidate(s)"
     },
     {
-      "name": "grounding convert-foreign-driving-licence",
+      "name": "grounding china-driving-licence-renewal",
       "ok": true,
       "detail": "procedural, no figures"
     },
     {
-      "name": "gates convert-foreign-driving-licence",
+      "name": "gates china-driving-licence-renewal",
       "ok": true,
       "detail": "structure ok, procedural (no figures)"
     },
     {
-      "name": "build convert-foreign-driving-licence",
+      "name": "build china-driving-licence-renewal",
       "ok": true,
       "detail": "site builds with the guide in place"
     },
     {
       "name": "inbound links",
       "ok": true,
-      "detail": "china-foreign-trade-first-ten-months-2026-import-growth, china-government-information-disclosure-fee-schedule-2026"
+      "detail": "adora-flora-city-guangzhou-cruise-2027-voyages, china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026"
     },
     {
       "name": "published",
       "ok": true,
-      "detail": "/guide/convert-foreign-driving-licence/"
+      "detail": "/guide/china-driving-licence-renewal/"
     }
   ],
   "researchLog": [

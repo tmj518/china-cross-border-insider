@@ -167,3 +167,5 @@ The announced 2027 schedule of more than 50 Guangzhou voyages and nearly 20 Hong
 For the paperwork and the cost in one place, see World's largest FTP further fueling China's opening-up drive.
 
 For the paperwork and the cost in one place, see Flourishing smart wearables in China bolster health monitoring.
+
+For the paperwork and the cost in one place, see [China Driving Licence Renewal for Foreigners: What to Bring](/guide/china-driving-licence-renewal/).

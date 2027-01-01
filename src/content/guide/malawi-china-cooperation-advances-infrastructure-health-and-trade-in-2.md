@@ -63,6 +63,9 @@ Keep a single record: what you asked, who you asked, when they replied, and what
 Re-check anything that was described as coming soon before you commit to it. A project described as nearly complete can stay in that state for a long time, and your plans should not be the thing that waits for it.
 None of this is legal, tax or immigration advice. Where a decision turns on your status, your tax position or your right to work, take it to someone qualified to advise on it, and give them your record so they can see what you have already established.
 
+
+For the same subject from another angle, see [brazil beef import additional 55 percent tariff october 2026](/blog/brazil-beef-import-additional-55-percent-tariff-october-2026/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-12-31; confirm the current rule with the authority named in each source above before you rely on a deadline.

@@ -63,6 +63,9 @@ Another pitfall is using an unauthorized translation. The VMO will reject transl
 Do not wait until your visa is about to expire to start the conversion. The process can take time, and if your visa expires during the application, your application will be rejected. Start the process as soon as you have a stable residence permit.
 Finally, be aware that the rules can change without notice. Check the VMO's website or call them before you go. Also, if you move to a different city, you may need to transfer your licence to the new city's VMO, which involves a separate procedure.
 
+
+For the same subject from another angle, see [china rare earth export controls licence regime](/blog/china-rare-earth-export-controls-licence-regime/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2027-01-01; confirm the current rule with the authority named in each source above before you rely on a deadline.

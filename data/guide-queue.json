@@ -4232,7 +4232,9 @@
         "gap": 1,
         "pageImpressions": 0,
         "pagePosition": null
-      }
+      },
+      "status": "done",
+      "doneAt": "2027-01-01"
     },
     {
       "slug": "china-increasing-health-spending-to-reduce-financial-burden-on-citizen",
