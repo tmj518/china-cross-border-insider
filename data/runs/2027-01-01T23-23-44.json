@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01T01:20:59.235Z",
+  "at": "2027-01-01T23:21:15.644Z",
   "providers": [
     "volces",
     "deepseek"
@@ -13,7 +13,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "106 previous run(s), last 2026-12-31T01:21:06.198Z (REJECTED)"
+      "detail": "107 previous run(s), last 2027-01-01T01:20:59.235Z (REJECTED)"
     },
     {
       "name": "weekly ceiling",
@@ -28,7 +28,7 @@
     {
       "name": "research",
       "ok": true,
-      "detail": "proposed china-consumption-tax-retail-stage-five-categories-2027, 3 verified figure(s)"
+      "detail": "proposed china-consumption-tax-retail-stage-2027-importer, 3 verified figure(s)"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-five-categories-2027.md"
+      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-2027-importer.md"
     },
     {
       "name": "reviewer",
@@ -58,7 +58,7 @@
     {
       "name": "writer (revision 1)",
       "ok": true,
-      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-five-categories-2027.md"
+      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-2027-importer.md"
     },
     {
       "name": "reviewer (revision 1)",
@@ -73,7 +73,7 @@
     {
       "name": "writer (revision 2)",
       "ok": true,
-      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-five-categories-2027.md"
+      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-2027-importer.md"
     },
     {
       "name": "reviewer (revision 2)",
@@ -95,11 +95,11 @@
   "article": null,
   "commit": null,
   "usage": {
-    "calls": 14,
-    "failed": 8,
-    "usd": 0.0391,
-    "promptTokens": 96743,
-    "completionTokens": 11784
+    "calls": 8,
+    "failed": 2,
+    "usd": 0.0184,
+    "promptTokens": 101707,
+    "completionTokens": 10719
   },
   "route": "script",
   "categoryActivity": {
@@ -111,36 +111,36 @@
   },
   "uncoveredSections": [],
   "researchLog": [
-    "  skip  sta-news-article                0B  not usable",
-    "  skip  sta-news-article                0B  not usable",
+    "  ok    ndrc-briefing-article        5997B  article archived",
+    "  ok    ndrc-briefing-article        5721B  article archived",
+    "  ok    ndrc-briefing-article        6074B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
     "  ok    state-council-policy-article    34375B  article archived",
     "  ok    state-council-policy-article    25268B  article archived",
     "  ok    state-council-policy-article    20312B  article archived",
     "  ok    ndrc-article                26288B  article archived",
     "  ok    ndrc-article                16268B  article archived",
     "  ok    ndrc-article                 5997B  article archived",
-    "  ok    moe-en-article              20270B  article archived",
-    "  ok    moe-en-article              19107B  article archived",
-    "  fresh     : 0 article(s) dated today, newest 2026-12-31",
+    "  fresh     : 0 article(s) dated today, newest 2027-01-01",
     "  articles : 24 followed from the listings",
     "  ledger: 36 published subject(s) to avoid repeating",
     "  proposing a subject from 8 archived document(s)...",
+    "  stream      : SSE, 451 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 1434 characters but no document structure, trying the next one",
+    "  stream      : SSE, 457 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 1459 characters but no document structure, trying the next one",
     "  provider   : volces timed out - parked for the rest of this run",
-    "  stream      : SSE, 381 content delta(s)",
-    "  endpoint    : ep-20251220173606-gzxdg replied with 1520 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 821 content delta(s)",
-    "  endpoint    : ep-20251220175517-rjpsc replied with 3165 characters but no document structure, trying the next one",
-    "  provider   : volces is parked after a timeout - going straight to deepseek",
-    "  stream      : SSE, 783 content delta(s)",
-    "  endpoint    : ep-20261019161601-9k6dn replied with 3039 characters but no document structure, trying the next one",
-    "  spent   : ~0.0188  (ceiling 0.40)",
+    "  stream      : SSE, 804 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 3090 characters but no document structure, trying the next one",
+    "  spent   : ~0.0120  (ceiling 0.40)",
     "  model   : deepseek/deepseek-chat",
     "  feasible: true",
-    "  slug    : china-consumption-tax-retail-stage-five-categories-2027",
+    "  slug    : china-consumption-tax-retail-stage-2027-importer",
     "  keyword : China consumption tax retail stage 2027 importer",
     "  duplicate check: score 0",
-    "  slug    : china-consumption-tax-retail-stage-five-categories-2027",
+    "  slug    : china-consumption-tax-retail-stage-2027-importer",
     "  keyword : China consumption tax retail stage 2027 importer",
     "  category: trade-policy",
     "  figures : 4",
@@ -149,7 +149,7 @@
     "    verified         : 0",
     "    failed           : 0",
     "  wrote /data/directive.json",
-    "  spend this run: ~$0.0188",
+    "  spend this run: ~$0.0120",
     "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
   ],
   "attempts": [
@@ -201,5 +201,5 @@
       }
     }
   },
-  "seconds": 101
+  "seconds": 149
 }

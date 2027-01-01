@@ -63,6 +63,9 @@ When you change address, employer or visa status, tell the scheme and the insure
 Before any planned treatment, confirm with the scheme or insurer that you are still covered and that the hospital is still in network. Ask for the confirmation in writing or by message.
 Review your cover once a year against what you actually used. If you paid for a policy you never claimed on and your health has not changed, ask whether a cheaper arrangement fits. If you claimed heavily, check whether the limit will run out before the policy year ends.
 
+
+For the same subject from another angle, see [malawi china cooperation advances infrastructure health and trade in 2](/guide/malawi-china-cooperation-advances-infrastructure-health-and-trade-in-2/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2027-01-01; confirm the current rule with the authority named in each source above before you rely on a deadline.

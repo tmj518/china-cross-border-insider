@@ -62,6 +62,9 @@ If the refusal is about your name or identity documents, ask what proof of name 
 Keep every receipt, form and photocopy from the visit together. If you need to escalate, the office's own records of your application are the starting point, and having your copies makes that conversation shorter. Ask for the office's published complaint or enquiry channel rather than relying on a phone number you were given verbally.
 Finally, do not let the licence expire while you sort out a missing document. If you are close to expiry and something is missing, tell the clerk that directly and ask what can be done before the date passes. That question, asked early, is worth more than any amount of preparation afterwards.
 
+
+For the same subject from another angle, see [convert foreign driving licence](/guide/convert-foreign-driving-licence/) and [china rare earth export controls licence regime](/blog/china-rare-earth-export-controls-licence-regime/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2027-01-01; confirm the current rule with the authority named in each source above before you rely on a deadline.
