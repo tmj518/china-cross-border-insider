@@ -61,6 +61,8 @@ For the same subject from another angle, see [china emergency procurement rules 
 
 For the same question approached from another angle, see [china consumption tax collection shift](/blog/china-consumption-tax-collection-shift-2027/).
 
+For the same question approached from another angle, see [china consumption tax retail stage five categories](/blog/china-consumption-tax-retail-stage-five-categories-2027/).
+
 ## Confirm before you act
 
 Fees and processing times change. This page was checked on 2026-12-18; confirm the current rule with the authority named in each source above before you rely on a deadline.

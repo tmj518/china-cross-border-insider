@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2027-01-02",
   "instruments": [
     {
       "id": "european-commission-directorate-general-for-trade-and-econom",
@@ -4300,6 +4300,46 @@
       ],
       "articleSlugs": [
         "us-de-minimis-postal-route-closes-october-2026"
+      ],
+      "modelOutput": false
+    },
+    {
+      "id": "china-daily-article-china-s-consumption-tax-shift-to",
+      "source": "China Daily article 'China's consumption tax shift to have minimal impact on consumers'",
+      "figures": [
+        {
+          "articleSlug": "china-consumption-tax-retail-stage-five-categories-2027",
+          "articleNum": 549,
+          "value": "Jan 1, 2027",
+          "unit": "effective date",
+          "period": "starting Jan 1, 2027",
+          "source": "China Daily article 'China's consumption tax shift to have minimal impact on consumers'",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "articleSlug": "china-consumption-tax-retail-stage-five-categories-2027",
+          "articleNum": 549,
+          "value": "15",
+          "unit": "categories currently covered by consumption tax",
+          "period": "as of 2026",
+          "source": "China Daily article 'China's consumption tax shift to have minimal impact on consumers'",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "articleSlug": "china-consumption-tax-retail-stage-five-categories-2027",
+          "articleNum": 549,
+          "value": "1994",
+          "unit": "year consumption tax introduced",
+          "period": "since 1994",
+          "source": "China Daily article 'China's consumption tax shift to have minimal impact on consumers'",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "articleNums": [
+        549
+      ],
+      "articleSlugs": [
+        "china-consumption-tax-retail-stage-five-categories-2027"
       ],
       "modelOutput": false
     },

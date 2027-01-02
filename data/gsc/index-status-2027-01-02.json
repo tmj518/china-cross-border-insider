@@ -1,0 +1,42 @@
+{
+  "at": "2027-01-02T01:26:58.075Z",
+  "site": "sc-domain:landedmath.com",
+  "recentDays": 7,
+  "sampled": 5,
+  "counts": {
+    "URL is unknown to Google": 1,
+    "Discovered - currently not indexed": 4
+  },
+  "rows": [
+    {
+      "url": "https://www.landedmath.com/blog/china-consumption-tax-retail-stage-five-categories-2027/",
+      "state": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "lastCrawl": ""
+    },
+    {
+      "url": "https://www.landedmath.com/blog/china-2027-trade-in-policy-scope-subsidy-standards/",
+      "state": "Discovered - currently not indexed",
+      "verdict": "NEUTRAL",
+      "lastCrawl": ""
+    },
+    {
+      "url": "https://www.landedmath.com/blog/china-consumption-tax-collection-shift-2027/",
+      "state": "Discovered - currently not indexed",
+      "verdict": "NEUTRAL",
+      "lastCrawl": ""
+    },
+    {
+      "url": "https://www.landedmath.com/blog/xiaomo-port-vehicle-export-capacity-2026/",
+      "state": "Discovered - currently not indexed",
+      "verdict": "NEUTRAL",
+      "lastCrawl": ""
+    },
+    {
+      "url": "https://www.landedmath.com/blog/china-fuel-price-cut-december-2026/",
+      "state": "Discovered - currently not indexed",
+      "verdict": "NEUTRAL",
+      "lastCrawl": ""
+    }
+  ]
+}

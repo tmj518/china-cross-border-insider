@@ -6,7 +6,7 @@ Source: index-audit-2026-12-28.json - URL Inspection of 116 published pages. Do 
 
 - Indexed: 49 of 116
 - Indexed pages average 2100 words and 7 figure records
-- Unindexed pages average 1942 words and 6 figure records
+- Unindexed pages average 1944 words and 6 figure records
 - The newest page Google has indexed is dated 2026-11-05; anything after that is uncrawled, not rejected.
 
 ## Which sections Google took

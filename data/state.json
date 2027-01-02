@@ -1,14 +1,14 @@
 {
-  "lastRun": "2027-01-01T23:21:15.644Z",
-  "lastVerdict": "REJECTED",
-  "lastArticle": "china-2027-trade-in-policy-scope-subsidy-standards",
-  "runs": 108,
-  "published": 81,
+  "lastRun": "2027-01-02T01:21:01.261Z",
+  "lastVerdict": "PUBLISHED-DEGRADED",
+  "lastArticle": "china-consumption-tax-retail-stage-five-categories-2027",
+  "runs": 109,
+  "published": 82,
   "lastUsage": {
-    "calls": 8,
+    "calls": 10,
     "failed": 2,
-    "usd": 0.0184,
-    "promptTokens": 101707,
-    "completionTokens": 10719
+    "usd": 0.0221,
+    "promptTokens": 118070,
+    "completionTokens": 10640
   }
 }

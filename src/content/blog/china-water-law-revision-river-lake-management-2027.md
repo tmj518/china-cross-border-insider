@@ -110,6 +110,8 @@ The cost is not in the tariff schedule. It is in the capital you have sunk into 
 
 > Also read: [China's 2027 trade-in notice keeps equipment support but](/blog/china-2027-trade-in-policy-scope-subsidy-standards/)
 
+> Also read: [China Moves Consumption Tax on Five Product Categories](/blog/china-consumption-tax-retail-stage-five-categories-2027/)
+
 ## For you
 
 - **Importers with existing warehouses or yards near rivers or lakes:** audit your land-use permits and construction approvals against the new chapter's prohibitions before 22 March 2027. If your site sits on reclaimed land, document its history and prepare for a possible restoration order.

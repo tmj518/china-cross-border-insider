@@ -3,7 +3,7 @@ title: "China Cut the Refund on Finished Goods and Added a Tax on Raw Metal"
 subtitle: "China's 2026 export tax rebate removal and its new export duty on copper and aluminium: two opposite instruments on the same FOB price, and what each costs"
 description: "Export duty on copper cathode is 30% nominal, 10% provisional. The rebate loss on a battery line is 9 points of FOB. Both cut what the exporter keeps, both land on your quote, and neither is negotiable at the table."
 publishDate: 2026-10-07
-reviewBy: 2027-01-01
+reviewBy: 2027-07-01
 stakes: priced
 category: "sourcing"
 audience: "importer"

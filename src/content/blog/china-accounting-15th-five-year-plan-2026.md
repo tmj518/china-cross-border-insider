@@ -153,6 +153,8 @@ The article states no amount and no percentage.
 
 For the same question approached from another angle, see [china 7 year treasury reissue 1040 billion 1 49 percent december](/blog/china-7-year-treasury-reissue-1040-billion-1-49-percent-december-2026/).
 
+For the same question approached from another angle, see [china consumption tax retail stage five categories](/blog/china-consumption-tax-retail-stage-five-categories-2027/).
+
 ## The point
 
 China's 15th Five-Year Accounting Plan, issued 23 October 2026, sets the direction for accounting standards, digitalization and international alignment through 2030. It carries no price tag. For an importer, the cost is in preparation: request digital financial records now, confirm which audit standards your supplier's auditor applies, and note that penalty enforcement becomes more standardized on 1 January 2027. The plan tells you where Chinese accounting is going; it does not tell you what it costs to get there.

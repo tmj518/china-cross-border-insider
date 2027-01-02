@@ -1,0 +1,167 @@
+{
+  "at": "2027-01-02T01:21:01.261Z",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "108 previous run(s), last 2027-01-01T23:21:15.644Z (REJECTED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "3 of 15 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (5 sections)"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed china-consumption-tax-retail-stage-five-categories-2027, 3 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "3 sourced figure(s)"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-five-categories-2027.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": false,
+      "detail": "REJECTED: L1 1 gate failure(s): structural gates — dist rebuilt with the draft staged; L5 not run - an earlier layer failed"
+    },
+    {
+      "name": "inbound precheck",
+      "ok": true,
+      "detail": "every internal link resolves"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": true,
+      "detail": "draft at /data/drafts/china-consumption-tax-retail-stage-five-categories-2027.md"
+    },
+    {
+      "name": "reviewer (revision 1)",
+      "ok": true,
+      "detail": "APPROVED: L5 8 issue(s), 8 with a citation"
+    },
+    {
+      "name": "reviewer",
+      "ok": true,
+      "detail": "8 objection(s), advisory only - publishing"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/china-consumption-tax-retail-stage-five-categories-2027.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict PUBLISHED-DEGRADED"
+    }
+  ],
+  "verdict": "PUBLISHED-DEGRADED",
+  "reasons": [
+    "reviewer: 8 objection(s), advisory - published anyway"
+  ],
+  "article": "china-consumption-tax-retail-stage-five-categories-2027",
+  "commit": null,
+  "usage": {
+    "calls": 10,
+    "failed": 2,
+    "usd": 0.0221,
+    "promptTokens": 118070,
+    "completionTokens": 10640
+  },
+  "route": "script",
+  "categoryActivity": {
+    "logistics": 1,
+    "sourcing": 0,
+    "trade-policy": 2,
+    "supply-chain": 0,
+    "platforms": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  ok    china-daily-article         59258B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    sta-news-article           106658B  article archived",
+    "  ok    state-council-policy-article    34375B  article archived",
+    "  ok    state-council-policy-article    25268B  article archived",
+    "  ok    state-council-policy-article    20312B  article archived",
+    "  ok    ndrc-article                26288B  article archived",
+    "  ok    ndrc-article                16268B  article archived",
+    "  ok    ndrc-article                 5997B  article archived",
+    "  ok    moe-en-article              20270B  article archived",
+    "  ok    moe-en-article              19107B  article archived",
+    "  ok    moe-en-article              21188B  article archived",
+    "  fresh     : 0 article(s) dated today, newest 2027-01-01",
+    "  articles : 24 followed from the listings",
+    "  ledger: 36 published subject(s) to avoid repeating",
+    "  proposing a subject from 8 archived document(s)...",
+    "  stream      : SSE, 704 content delta(s)",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 2650 characters but no document structure, trying the next one",
+    "  stream      : SSE, 675 content delta(s)",
+    "  endpoint    : ep-20251220175517-rjpsc replied with 2584 characters but no document structure, trying the next one",
+    "  stream      : SSE, 706 content delta(s)",
+    "  endpoint    : ep-20261019161601-9k6dn replied with 2652 characters but no document structure, trying the next one",
+    "  spent   : ~0.0085  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : china-consumption-tax-retail-stage-five-categories-2027",
+    "  keyword : China consumption tax retail stage 2027 five categories importer",
+    "  duplicate check: score 0",
+    "  slug    : china-consumption-tax-retail-stage-five-categories-2027",
+    "  keyword : China consumption tax retail stage 2027 five categories importer",
+    "  category: trade-policy",
+    "  figures : 4",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0085",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "reviewAdvisory": [
+    "The draft asserts a separate, already-published shift on cars, jewelry and yachts that appears nowhere in the supplied figures or sources, and links to it as established fact.",
+    "The draft links to two prior articles on a consumption-tax collection shift, which means this piece is a second article about an event the publication has already covered.",
+    "The draft declares itself an explainer while carrying three figures and repeating 1994, 15 and Jan 1, 2027 throughout the body, which is the contradiction the explainer rule exists to prevent.",
+    "The article performs no calculation and says so in its own calculation block, so the declared information_gain value is false.",
+    "Every claim rests on one China Daily article and the draft never states in a single sentence that the entire piece is single-sourced and that the five categories are unverified.",
+    "The body uses the banned hedge 'can need' and repeats the same construction in the contract-terms paragraph."
+  ],
+  "seconds": 324
+}
